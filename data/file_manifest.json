@@ -1,0 +1,370 @@
+[
+  {
+    "path": "index.html",
+    "bytes": 3926
+  },
+  {
+    "path": "LICENSES.md",
+    "bytes": 2016
+  },
+  {
+    "path": "README.md",
+    "bytes": 381
+  },
+  {
+    "path": ".nojekyll",
+    "bytes": 0
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 10
+  },
+  {
+    "path": "DEPLOYMENT_INSTRUCTIONS.md",
+    "bytes": 5421
+  },
+  {
+    "path": "gpx/11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx",
+    "bytes": 88250
+  },
+  {
+    "path": "gpx/all_principal_circuits.zip",
+    "bytes": 263042
+  },
+  {
+    "path": "gpx/01e_Coniston_Old_Man_and_Dow_Crag_walking_bypass.gpx",
+    "bytes": 95332
+  },
+  {
+    "path": "gpx/03c_Crinkle_Gill_published_loop_Grade_2.gpx",
+    "bytes": 33555
+  },
+  {
+    "path": "gpx/15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+    "bytes": 86098
+  },
+  {
+    "path": "gpx/10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx",
+    "bytes": 57138
+  },
+  {
+    "path": "gpx/03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx",
+    "bytes": 115042
+  },
+  {
+    "path": "gpx/01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "bytes": 109426
+  },
+  {
+    "path": "gpx/09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+    "bytes": 105295
+  },
+  {
+    "path": "gpx/02e_Great_Gable_Breast_path_and_Beck_Head_walking_bypass.gpx",
+    "bytes": 83515
+  },
+  {
+    "path": "gpx/06e_Green_Gable_and_Great_Gable_via_Gillercomb_walking_bypass.gpx",
+    "bytes": 79332
+  },
+  {
+    "path": "gpx/05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "bytes": 67319
+  },
+  {
+    "path": "gpx/14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx",
+    "bytes": 78445
+  },
+  {
+    "path": "gpx/03e_Bowfell_via_The_Band_and_Rossett_Gill_walking_bypass.gpx",
+    "bytes": 106546
+  },
+  {
+    "path": "gpx/08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx",
+    "bytes": 110588
+  },
+  {
+    "path": "gpx/02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx",
+    "bytes": 83838
+  },
+  {
+    "path": "gpx/13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx",
+    "bytes": 95460
+  },
+  {
+    "path": "gpx/06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx",
+    "bytes": 84009
+  },
+  {
+    "path": "gpx/07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx",
+    "bytes": 71701
+  },
+  {
+    "path": "gpx/04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx",
+    "bytes": 117390
+  },
+  {
+    "path": "gpx/12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx",
+    "bytes": 56148
+  },
+  {
+    "path": "gpx/04e_Mosedale_western_approach_walking_bypass.gpx",
+    "bytes": 108879
+  },
+  {
+    "path": "gpx/04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "bytes": 110108
+  },
+  {
+    "path": "data/connections.json",
+    "bytes": 48394
+  },
+  {
+    "path": "data/source_register.json",
+    "bytes": 22181
+  },
+  {
+    "path": "data/technical_variants.csv",
+    "bytes": 4874
+  },
+  {
+    "path": "data/scramble_inventory.csv",
+    "bytes": 122348
+  },
+  {
+    "path": "data/source_register.csv",
+    "bytes": 16827
+  },
+  {
+    "path": "data/scrambles.json",
+    "bytes": 426976
+  },
+  {
+    "path": "data/circuits.json",
+    "bytes": 1871990
+  },
+  {
+    "path": "data/atlas.js",
+    "bytes": 2299004
+  },
+  {
+    "path": "data/connection_reviews.csv",
+    "bytes": 4566
+  },
+  {
+    "path": "data/access_checks.csv",
+    "bytes": 3434
+  },
+  {
+    "path": "data/circuit_comparison.csv",
+    "bytes": 11893
+  },
+  {
+    "path": "data/relief_bounds.json",
+    "bytes": 84
+  },
+  {
+    "path": "data/file_manifest.json",
+    "bytes": 7948
+  },
+  {
+    "path": "data/circuit_scrambling_log.csv",
+    "bytes": 42618
+  },
+  {
+    "path": "data/circuit_comparison.md",
+    "bytes": 7764
+  },
+  {
+    "path": "assets/leaflet.js",
+    "bytes": 147552
+  },
+  {
+    "path": "assets/topo_contours.json",
+    "bytes": 14558179
+  },
+  {
+    "path": "assets/topo_context.json",
+    "bytes": 19773014
+  },
+  {
+    "path": "assets/multidirectional_relief.png",
+    "bytes": 199748
+  },
+  {
+    "path": "assets/atlas.js",
+    "bytes": 19837
+  },
+  {
+    "path": "assets/leaflet.css",
+    "bytes": 14806
+  },
+  {
+    "path": "assets/Leaflet-LICENSE.txt",
+    "bytes": 1395
+  },
+  {
+    "path": "assets/atlas.css",
+    "bytes": 6291
+  },
+  {
+    "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
+    "bytes": 17499475
+  },
+  {
+    "path": "downloads/Lake_District_Scrambling_Field_Atlas_Phone.pdf",
+    "bytes": 8100372
+  },
+  {
+    "path": "downloads/Lake_District_Scrambling_Reference_Atlas.pdf",
+    "bytes": 85155921
+  },
+  {
+    "path": "downloads/circuits/13_Field_Circuit.pdf",
+    "bytes": 686300
+  },
+  {
+    "path": "downloads/circuits/12_Field_Circuit.pdf",
+    "bytes": 609004
+  },
+  {
+    "path": "downloads/circuits/11_Field_Circuit.pdf",
+    "bytes": 954542
+  },
+  {
+    "path": "downloads/circuits/14_Field_Circuit.pdf",
+    "bytes": 923479
+  },
+  {
+    "path": "downloads/circuits/08_Field_Circuit.pdf",
+    "bytes": 1477083
+  },
+  {
+    "path": "downloads/circuits/10_Field_Circuit.pdf",
+    "bytes": 616786
+  },
+  {
+    "path": "downloads/circuits/15_Field_Circuit.pdf",
+    "bytes": 1566102
+  },
+  {
+    "path": "downloads/circuits/09_Field_Circuit.pdf",
+    "bytes": 1567551
+  },
+  {
+    "path": "downloads/circuits/04b_Field_Circuit.pdf",
+    "bytes": 1426966
+  },
+  {
+    "path": "downloads/circuits/05_Field_Circuit.pdf",
+    "bytes": 980984
+  },
+  {
+    "path": "downloads/circuits/01_Field_Circuit.pdf",
+    "bytes": 605090
+  },
+  {
+    "path": "downloads/circuits/04_Field_Circuit.pdf",
+    "bytes": 1404199
+  },
+  {
+    "path": "downloads/circuits/02_Field_Circuit.pdf",
+    "bytes": 807998
+  },
+  {
+    "path": "downloads/circuits/07_Field_Circuit.pdf",
+    "bytes": 1165194
+  },
+  {
+    "path": "downloads/circuits/03_Field_Circuit.pdf",
+    "bytes": 973815
+  },
+  {
+    "path": "downloads/circuits/06_Field_Circuit.pdf",
+    "bytes": 1083585
+  },
+  {
+    "path": "downloads/reference_circuits/12_route_atlas.pdf",
+    "bytes": 5417474
+  },
+  {
+    "path": "downloads/reference_circuits/01e_backup_topographic.pdf",
+    "bytes": 2327643
+  },
+  {
+    "path": "downloads/reference_circuits/04_route_atlas.pdf",
+    "bytes": 8491494
+  },
+  {
+    "path": "downloads/reference_circuits/03_route_atlas.pdf",
+    "bytes": 8787520
+  },
+  {
+    "path": "downloads/reference_circuits/15_route_atlas.pdf",
+    "bytes": 9277787
+  },
+  {
+    "path": "downloads/reference_circuits/06e_backup_topographic.pdf",
+    "bytes": 4049044
+  },
+  {
+    "path": "downloads/reference_circuits/02_route_atlas.pdf",
+    "bytes": 8430696
+  },
+  {
+    "path": "downloads/reference_circuits/14_route_atlas.pdf",
+    "bytes": 6119911
+  },
+  {
+    "path": "downloads/reference_circuits/02e_backup_topographic.pdf",
+    "bytes": 4045616
+  },
+  {
+    "path": "downloads/reference_circuits/13_route_atlas.pdf",
+    "bytes": 7277976
+  },
+  {
+    "path": "downloads/reference_circuits/05_route_atlas.pdf",
+    "bytes": 7205303
+  },
+  {
+    "path": "downloads/reference_circuits/04e_backup_topographic.pdf",
+    "bytes": 4975455
+  },
+  {
+    "path": "downloads/reference_circuits/11_route_atlas.pdf",
+    "bytes": 6485627
+  },
+  {
+    "path": "downloads/reference_circuits/04b_route_atlas.pdf",
+    "bytes": 8853207
+  },
+  {
+    "path": "downloads/reference_circuits/08_route_atlas.pdf",
+    "bytes": 7515897
+  },
+  {
+    "path": "downloads/reference_circuits/07_route_atlas.pdf",
+    "bytes": 8429271
+  },
+  {
+    "path": "downloads/reference_circuits/10_route_atlas.pdf",
+    "bytes": 3649313
+  },
+  {
+    "path": "downloads/reference_circuits/09_route_atlas.pdf",
+    "bytes": 9076942
+  },
+  {
+    "path": "downloads/reference_circuits/03e_backup_topographic.pdf",
+    "bytes": 3644823
+  },
+  {
+    "path": "downloads/reference_circuits/06_route_atlas.pdf",
+    "bytes": 8822808
+  },
+  {
+    "path": "downloads/reference_circuits/01_route_atlas.pdf",
+    "bytes": 6020868
+  }
+]
