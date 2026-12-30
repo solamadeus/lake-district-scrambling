@@ -189,11 +189,11 @@
   },
   {
     "path": "assets/multidirectional_relief.png",
-    "bytes": 199748
+    "bytes": 199731
   },
   {
     "path": "assets/atlas.js",
-    "bytes": 19837
+    "bytes": 19841
   },
   {
     "path": "assets/leaflet.css",
@@ -205,7 +205,7 @@
   },
   {
     "path": "assets/atlas.css",
-    "bytes": 6291
+    "bytes": 6507
   },
   {
     "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
