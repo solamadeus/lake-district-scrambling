@@ -1,6 +1,6 @@
 {
   "phase": "1",
-  "state": "Validated publication candidate; live verification pending",
+  "state": "Published and live UI verified",
   "prepared_at_utc": "2026-12-31T09:07:17.851700+00:00",
   "baseline_review_commit": "64fa009",
   "stable_production_before_release": "108be4698523d509af2b7d4166c91af0f958ce1a",
@@ -21,5 +21,11 @@
   "rollback": "Tag stable v1 before fast-forward publishing; ordinary revert can restore previous production files.",
   "personal_komoot_mutations": 0,
   "paid_services": 0,
-  "remaining_work": "Phase2 long-connection terrain research;Phase3 circuit metrics/map-only plans;Phase4 dossier enrichment;later phases only after substantial scrambling improvement."
+  "remaining_work": "Phase2 long-connection terrain research;Phase3 circuit metrics/map-only plans;Phase4 dossier enrichment;later phases only after substantial scrambling improvement.",
+  "published_commit": "2faa09381c98bd5da3ece651f635a56112b4dc27",
+  "deployment_run": "https://github.com/solamadeus/lake-district-scrambling/actions/runs/52937100748",
+  "deployment_conclusion": "success",
+  "live_verified_at_utc": "2026-12-31T09:18:47.513917+00:00",
+  "live_ui": "Actual Pages site loaded all30plans and circuit24 selected by its map marker; availability, geometry limits, topography and downloads links visible.",
+  "rollback_tag": "atlas-v1-before-v2-2026-12-31"
 }

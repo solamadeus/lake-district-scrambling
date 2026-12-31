@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-31T09:12:16.273950+00:00",
+  "notice": {
+    "status": "closed access area / historical plan",
+    "closed": true,
+    "notice_date": "2025-09-23",
+    "effective_from": "2025-09-30",
+    "checked_at_utc": "2026-12-31T09:12:16.273950+00:00",
+    "source_id": "V238",
+    "source_url": "https://churchbeck.wordpress.com/",
+    "note": "Landowner access notice: Church Beck Access Area closed from 30 September 2025; no reopening established in the consulted notice. Do not enter the access area on the basis of this historical plan. Nearby public paths do not establish gorge access.",
+    "scope": "Church Beck Access Area; no inference about separate public walking paths"
+  },
+  "action": "Preserve original data/GPX/PDF bytes; mark current-access closure, suppress active GPX promotion,exclude circuit 11 from current collection; prepend access notice to new companion/regional PDF.",
+  "geometry_research": "Historical Miners Bridge exit could split the 1.78 km gap into a short technical/unknown section and documented walking. No new active GPX issued while closure applies. No technical line or reopening invented.",
+  "sources": [
+    "V238",
+    "V239",
+    "V240",
+    "V241"
+  ],
+  "original_files_preserved": true
+}

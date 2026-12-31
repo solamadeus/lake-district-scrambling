@@ -3813,8 +3813,13 @@
       "source_ids": "S01"
     },
     "onward": {
-      "status": "Source-specific onward anchors; do not assume confirmed crag exits",
+      "status": "Historical exit/continuation evidence; access area closed",
       "anchors": [
+        {
+          "name": "Miners Bridge / historical exit",
+          "grid": "SD2942398022",
+          "status": "Published named bridge locator V239/V240; not permission to enter closed gorge"
+        },
         {
           "name": "Levers Water Beck approach",
           "grid": "SD 28300 98800",
@@ -3862,8 +3867,8 @@
       "value": "gill",
       "status": "name-derived classification; not independently verified"
     },
-    "description": "Published start, grade and quality/gain facts are stored; an independent detailed route narrative has not yet been established. Consult the linked source/guide for technical ground.",
-    "description_status": "catalogue facts only; narrative research pending",
+    "description": "Historical lower-gorge objective with an avoidable harder upper waterfall. Miners Bridge is a described onward/exit landmark. Current landowner access notice closes the Church Beck Access Area, so historical descriptions do not establish present permission.",
+    "description_status": "independent factual synthesis with current primary access notice",
     "exposure_commitment": {
       "value": "High: watercourse choices and Grade 3- crag; mine workings nearby.",
       "status": "existing circuit-source context"
@@ -3873,16 +3878,36 @@
       "status": "unknown:no on-route escape asserted"
     },
     "access": {
-      "status": "Current restriction check required; existing exclusions remain binding",
+      "status": "closed access area / historical plan",
+      "closed": true,
+      "notice_date": "2025-09-23",
+      "effective_from": "2025-09-30",
+      "checked_at_utc": "2026-12-31T09:12:16.273950+00:00",
+      "source_id": "V238",
+      "source_url": "https://churchbeck.wordpress.com/",
+      "note": "Landowner access notice: Church Beck Access Area closed from 30 September 2025; no reopening established in the consulted notice. Do not enter the access area on the basis of this historical plan. Nearby public paths do not establish gorge access.",
+      "scope": "Church Beck Access Area; no inference about separate public walking paths",
       "environmental_exclusion": false,
       "source_ids": [
-        "source-specific BMC RAD/FRCC; master access_checks.csv"
+        "V238"
       ]
     },
     "sources": [
       {
         "source_id": "S01",
         "url": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+      },
+      {
+        "source_id": "V238",
+        "url": "https://churchbeck.wordpress.com/"
+      },
+      {
+        "source_id": "V239",
+        "url": "https://www.ukscrambles.com/lake-district-scrambles/church-beck-scramble/"
+      },
+      {
+        "source_id": "V240",
+        "url": "https://www.mudandroutes.com/routes/walk-up-old-man-of-coniston-from-coniston-via-church-beck/"
       }
     ],
     "associated_circuits": [

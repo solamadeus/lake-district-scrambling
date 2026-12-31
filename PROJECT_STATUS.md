@@ -1,5 +1,14 @@
 # Lake District Atlas - autonomous publication checkpoint
 
+## Published v2 and current access correction / 31 December 2026
+
+V2 commit 2faa093 is published on main. Pages run 52937100748 succeeded and the actual public site was checked: 30 plans, all/selected context controls, independent source locations, Fleetwith map-marker selection and availability/geometry panels. Rollback tag: atlas-v1-before-v2-2026-12-31.
+
+New primary evidence V238: Church Beck Access Area closed under a landowner notice effective 30 September 2025; no reopening established. Circuit 11 and SC083 now carry current-access metadata and prominent warnings. Circuit 11 remains a historical scrambling plan; its active GPX and Komoot links are suppressed. All original GPX/PDF bytes remain available as explicitly historical archives. Current principal GPX ZIP contains 21 files, excluding 11. Updated two-page companion and Coniston regional notice are distributed in current downloads. This is not a claim that separate public walking paths are closed. Sources V238–V243 bring the register to 99 entries. No geometry changed in this correction. 545 targeted preservation/access checks passed; companion and regional notice visually reviewed.
+
+Access correction publication follows this checkpoint; consult the latest report/git rather than assuming a pending build is live. No personal Komoot changes or purchases. Next highest-value work: evidence-based long-gap review, Blencathra metric correction, then map-only circuits. Do not rerun historical builders or p2_access.py: they can erase fixes or duplicate notices.
+
+
 Latest authority:user attachment7020004d-4199-40f6-92d0-c8a325cb6bc5 explicitly authorises tested publication to the existing GitHub Pages site and continued autonomous incremental work. No routine approval needed. No personal Komoot mutations, purchases, unrelated repositories or SeaSat work.
 
 ## Phase1 - publication candidate validated

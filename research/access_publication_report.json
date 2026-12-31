@@ -1,0 +1,14 @@
+{
+  "prepared_at_utc": "2026-12-31T09:18:47.513917+00:00",
+  "state": "Validated access correction, publication pending",
+  "baseline_live_commit": "2faa093",
+  "primary_source": "https://churchbeck.wordpress.com/",
+  "validation": "research/access_validation.json",
+  "checks_passed": 545,
+  "geometry_changes": false,
+  "original_gpx_pdf_bytes_preserved": true,
+  "current_principal_gpx_count": 21,
+  "browser_local_verified": true,
+  "personal_komoot_mutations": 0,
+  "purchases": 0
+}

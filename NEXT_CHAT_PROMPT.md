@@ -1,5 +1,12 @@
 # Continue autonomous Lake District Atlas work
 
+## Latest checkpoint / read first
+
+Initial v2 2faa093 is live and UI verified; Pages run 52937100748 succeeded. Main and development were fast-forwarded, rollback tag atlas-v1-before-v2-2026-12-31 preserved. An access correction is ready after 545 checks: Church Beck primary landowner notice closes the access area from 30 September 2025. Circuit 11 is historical, not an active route suggestion. Current collection excludes its GPX; original GPX/PDF files retained. Current field-sheet ZIP uses a bannered companion, regional Coniston bundle has a notice page (13 total). Sources V238–V243; total99. Current access metadata is additive; original source facts/geometry unchanged.
+
+Do not rerun p1_prepare/p1_finish/p1_docs/p1_pdf_links/p1_render_fields or p2_access.py blindly: they may reset closure labels or duplicate/prepend notices. p2_validate_access.py tests preservation against 2faa093; p2_finish_access.py was a one-time display repair, not a general pipeline. v2_asset_versions.py is safe after JS/CSS edits. Continue route-evidence work and sensible tested publication increments. Check current git and access publication report for newest commit/deployment.
+
+
 Master:/Users/solwhite/Documents/Codex/2026-12-30/new-chat/outputs/Lake_District_Scrambles/
 Development worktree:Development/atlas-v2 on development/atlas-discovery-v2; production checkout:Share_Web/main. Latest user brief is attachment7020004d-4199-40f6-92d0-c8a325cb6bc5. It explicitly authorises autonomous tested publication and continued work through10 ordered phases, with NO personal Komoot mutation or paid services, no SeaSat/unrelated repositories, no invented climbing geometry. Do not ask routine approval. Read PROJECT_STATUS, CHANGELOG, research/phase1_publication_report.json and latest publication report first to determine actual live state.
 

@@ -1,3 +1,7 @@
+## Access update:Church Beck
+
+Landowner access notice: Church Beck Access Area closed from 30 September 2025; no reopening established in the consulted notice. Do not enter the access area on the basis of this historical plan. Nearby public paths do not establish gorge access. [Primary notice](https://churchbeck.wordpress.com/). Circuit 11 is a historical plan; its GPX is excluded from the active collection. Original files are archived, and updated companions carry this notice.
+
 # Lake District Atlas v2 - evidence and limitations
 
 The v2 atlas contains documented planning circuits and useful incomplete plans. Publication is authorised; current live deployment status is recorded in research/phase1_publication_report.json. No personal Komoot account changes are made.

@@ -1,17 +1,5 @@
 [
   {
-    "path": ".DS_Store",
-    "bytes": 6148
-  },
-  {
-    "path": ".gitignore",
-    "bytes": 10
-  },
-  {
-    "path": ".nojekyll",
-    "bytes": 0
-  },
-  {
     "path": "CHANGELOG.md",
     "bytes": 725
   },
@@ -45,7 +33,7 @@
   },
   {
     "path": "assets/atlas.js",
-    "bytes": 19716
+    "bytes": 20787
   },
   {
     "path": "assets/climbing-v2.js",
@@ -53,7 +41,7 @@
   },
   {
     "path": "assets/discovery-v2.js",
-    "bytes": 10017
+    "bytes": 10069
   },
   {
     "path": "assets/dossiers-v2.js",
@@ -349,7 +337,7 @@
   },
   {
     "path": "data/atlas.js",
-    "bytes": 2687379
+    "bytes": 2694079
   },
   {
     "path": "data/circuit_comparison.csv",
@@ -365,7 +353,7 @@
   },
   {
     "path": "data/circuits.json",
-    "bytes": 2128818
+    "bytes": 2131479
   },
   {
     "path": "data/climbing_venues.json",
@@ -497,7 +485,7 @@
   },
   {
     "path": "data/dossiers/SC083.json",
-    "bytes": 3482
+    "bytes": 4458
   },
   {
     "path": "data/dossiers/SC086.json",
@@ -880,8 +868,12 @@
     "bytes": 2897
   },
   {
+    "path": "data/file_manifest.json",
+    "bytes": 29585
+  },
+  {
     "path": "data/priority_dossiers.json",
-    "bytes": 506468
+    "bytes": 507664
   },
   {
     "path": "data/regional_atlases.json",
@@ -893,19 +885,19 @@
   },
   {
     "path": "data/route_inventory_v2.csv",
-    "bytes": 13937
+    "bytes": 16934
   },
   {
     "path": "data/scramble_inventory.csv",
-    "bytes": 160022
+    "bytes": 174105
   },
   {
     "path": "data/scrambles.json",
-    "bytes": 558523
+    "bytes": 559122
   },
   {
     "path": "data/source_register.csv",
-    "bytes": 30847
+    "bytes": 33301
   },
   {
     "path": "data/source_register.json",
@@ -945,7 +937,7 @@
   },
   {
     "path": "docs/REVIEW_GUIDE.md",
-    "bytes": 7336
+    "bytes": 7820
   },
   {
     "path": "docs/V1_NEXT_CHAT_PROMPT.md",
@@ -965,7 +957,7 @@
   },
   {
     "path": "downloads/All_30_Review_Field_Sheets.zip",
-    "bytes": 25219132
+    "bytes": 25220756
   },
   {
     "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
@@ -982,6 +974,10 @@
   {
     "path": "downloads/Lake_District_V2_Review_Overview.pdf",
     "bytes": 893478
+  },
+  {
+    "path": "downloads/access/11_Access_Updated_Field_Sheet.pdf",
+    "bytes": 956623
   },
   {
     "path": "downloads/circuits/01_Field_Circuit.pdf",
@@ -1141,7 +1137,7 @@
   },
   {
     "path": "downloads/regions/Coniston_Fells_Review_Atlas.pdf",
-    "bytes": 4876469
+    "bytes": 4877452
   },
   {
     "path": "downloads/regions/Eskdale_Review_Atlas.pdf",
@@ -1332,6 +1328,10 @@
     "bytes": 41956
   },
   {
+    "path": "gpx/Available_Planning_Circuit_GPXs.zip",
+    "bytes": 280074
+  },
+  {
     "path": "gpx/all_principal_circuits.zip",
     "bytes": 263042
   },
@@ -1370,6 +1370,10 @@
   {
     "path": "research/audit_summary.json",
     "bytes": 554
+  },
+  {
+    "path": "research/church_beck_access_update.json",
+    "bytes": 1258
   },
   {
     "path": "research/circuit_decisions_evidence.csv",
