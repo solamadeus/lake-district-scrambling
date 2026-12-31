@@ -1,0 +1,25 @@
+{
+  "phase": "1",
+  "state": "Validated publication candidate; live verification pending",
+  "prepared_at_utc": "2026-12-31T09:07:17.851700+00:00",
+  "baseline_review_commit": "64fa009",
+  "stable_production_before_release": "108be4698523d509af2b7d4166c91af0f958ce1a",
+  "publication_authorisation": "User attachment7020004d-4199-40f6-92d0-c8a325cb6bc5; autonomous tested publication explicitly authorised",
+  "checks_report": "research/phase1_validation.json",
+  "browser_checks": [
+    "All-circuit overview plus independently selectable context routes",
+    "Selected route geometry and halo retain faded geographical circuit context",
+    "All/selected display and independent scramble-location controls",
+    "Region filter preserves rendered map transform/viewBox/scale",
+    "Route18 keyboard selection and map-source interactions",
+    "Compact route-specific3-day forecast retrieved with expandable hourly detail",
+    "Mobile layout and collapsed forecast; no material horizontal overflow",
+    "Original colours/type/map-led layout preserved"
+  ],
+  "pdf_checks": "32 unique new pages rendered and reviewed;92 combined new/regional pages bounds checked;303 absolute links checked;40 original PDFs unchanged",
+  "geometry_changes": "No track geometry changed in first publication. BNG audit independently reproduces90/17/6 original-circuit connection counts.",
+  "rollback": "Tag stable v1 before fast-forward publishing; ordinary revert can restore previous production files.",
+  "personal_komoot_mutations": 0,
+  "paid_services": 0,
+  "remaining_work": "Phase2 long-connection terrain research;Phase3 circuit metrics/map-only plans;Phase4 dossier enrichment;later phases only after substantial scrambling improvement."
+}

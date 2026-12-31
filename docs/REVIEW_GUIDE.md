@@ -1,10 +1,10 @@
-# Lake District Atlas v2 - review build
+# Lake District Atlas v2 - evidence and limitations
 
-This is an unpublished development review, not a fully verified new route collection. Production/main and the existing Komoot account have not been changed.
+The v2 atlas contains documented planning circuits and useful incomplete plans. Publication is authorised; current live deployment status is recorded in research/phase1_publication_report.json. No personal Komoot account changes are made.
 
 ## Open the review
 
-Serve the complete `atlas-v2` folder with a local HTTP server; opening index.html directly as a file will not load its JSON resources reliably. With Python installed, run `python3 -m http.server 8769 --directory /path/to/atlas-v2`, then open `http://127.0.0.1:8769/`.
+Use the published interactive atlas, or serve the complete `atlas-v2` folder with a local HTTP server for development; opening index.html directly as a file will not load its JSON resources reliably. With Python installed, run `python3 -m http.server 8769 --directory /path/to/atlas-v2`, then open `http://127.0.0.1:8769/`.
 
 Start with **All circuit plans**. Use **Search this map view**, the original grade/region/quality filters, and **More discovery filters**. Named summit/valley searching is in the main search box. Click a line, source locator or list card for its ordered log and evidence.
 
@@ -51,4 +51,4 @@ See `research/validation_checks.json`, `research/pdf_page_checks.csv`, `research
 
 The topography overview is1.56MB versus34.3MB previously loaded eagerly (95.5% smaller topography payload, not a claim about all website traffic).61 detail tiles load by view above zoom12. Low-data mode keeps overview only. A local terrain-only1Mbps/200ms-delay simulation checked usable route discovery before terrain finished; this is not a complete mobile-carrier/offline test.
 
-The review branch is local, unmerged and unpublished. Existing Pages deployment was not cancelled/restarted. No personal Komoot route was added, edited, commented on or deleted. New relative PDF website/GPX links require the review folder intact; new IDs are not live on production.
+Tested release increments are authorised for the existing GitHub Pages site. Stable production rollback is retained. No personal Komoot route was added, edited, commented on or deleted. New PDF website/GPX links use absolute published destinations. Route availability and evidence limits remain explicit.

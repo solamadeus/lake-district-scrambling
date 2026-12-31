@@ -1,0 +1,5283 @@
+{
+  "checks": [
+    {
+      "check": "389 records unchanged from review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Every circuit geometry unchanged in first publication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "30 principal plans",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:all_principal_circuits.zip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:01e_Coniston_Old_Man_and_Dow_Crag_walking_bypass.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:03c_Crinkle_Gill_published_loop_Grade_2.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:02e_Great_Gable_Breast_path_and_Beck_Head_walking_bypass.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:06e_Green_Gable_and_Great_Gable_via_Gillercomb_walking_bypass.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:03e_Bowfell_via_The_Band_and_Rossett_Gill_walking_bypass.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:04e_Mosedale_western_approach_walking_bypass.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original file preserved:04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:Lake_District_Scrambling_Field_Atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:Lake_District_Scrambling_Field_Atlas_Phone.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:Lake_District_Scrambling_Reference_Atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:13_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:12_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:11_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:14_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:08_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:10_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:15_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:09_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:04b_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:05_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:01_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:04_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:02_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:07_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:03_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:06_Field_Circuit.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:12_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:01e_backup_topographic.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:04_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:03_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:15_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:06e_backup_topographic.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:02_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:14_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:02e_backup_topographic.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:13_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:05_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:04e_backup_topographic.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:11_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:04b_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:08_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:07_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:10_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:09_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:03e_backup_topographic.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:06_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Original PDF preserved:01_route_atlas.pdf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "18_Scrambling_Circuit_v2_DRAFT.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "18_Scrambling_Circuit_v2_DRAFT.gpx single circuit track",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "01e_Coniston_Old_Man_and_Dow_Crag_walking_bypass.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "03c_Crinkle_Gill_published_loop_Grade_2.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "20_Scrambling_Circuit_v2_DRAFT.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "20_Scrambling_Circuit_v2_DRAFT.gpx single circuit track",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "21_Scrambling_Circuit_v2_DRAFT.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "21_Scrambling_Circuit_v2_DRAFT.gpx single circuit track",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "02e_Great_Gable_Breast_path_and_Beck_Head_walking_bypass.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "17_Scrambling_Circuit_v2_DRAFT.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "17_Scrambling_Circuit_v2_DRAFT.gpx single circuit track",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "06e_Green_Gable_and_Great_Gable_via_Gillercomb_walking_bypass.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "03e_Bowfell_via_The_Band_and_Rossett_Gill_walking_bypass.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "19_Scrambling_Circuit_v2_DRAFT.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "19_Scrambling_Circuit_v2_DRAFT.gpx single circuit track",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "22_Scrambling_Circuit_v2_DRAFT.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "22_Scrambling_Circuit_v2_DRAFT.gpx single circuit track",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04e_Mosedale_western_approach_walking_bypass.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx valid GPX",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "01 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "01 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "01 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "01 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "02 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "02 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "02 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "02 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "03 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "03 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "03 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "03 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "05 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "05 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "05 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "05 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "06 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "06 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "06 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "06 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "07 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "07 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "07 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "07 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "08 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "08 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "08 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "08 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "09 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "09 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "09 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "09 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "10 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "10 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "10 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "10 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "11 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "11 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "11 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "11 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "12 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "12 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "12 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "12 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "13 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "13 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "13 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "13 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "14 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "14 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "14 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "14 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "15 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "15 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "15 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "15 pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04b availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04b geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04b gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "04b pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "16 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "16 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "16 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "17 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "17 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "17 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "17 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "18 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "18 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "18 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "18 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "19 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "19 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "19 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "19 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "20 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "20 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "20 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "20 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "21 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "21 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "21 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "21 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "22 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "22 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "22 gpx local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "22 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "23 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "23 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "23 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "24 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "24 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "24 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "25 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "25 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "25 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "26 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "26 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "26 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "27 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "27 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "27 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "28 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "28 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "28 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "29 availability label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "29 geometry summary and limits",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "29 review_pdf local target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Independent90/17/6 connection audit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "planning-v2.js syntax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "discovery-v2.js syntax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "dossiers-v2.js syntax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "weather-v2.js syntax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "climbing-v2.js syntax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "topography-v2.js syntax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "atlas.js syntax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/leaflet.css?v=a783710282",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/atlas.css?v=6669881987",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:data/source_register.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:data/access_checks.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:data/connection_reviews.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/leaflet.js?v=db49d009c8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:data/atlas.js?v=735e9f0083",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/atlas.js?v=632dffcb46",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/dossiers-v2.js?v=9a8d1a2b7b",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/topography-v2.js?v=58c90072b5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/discovery-v2.js?v=af0bb40a4d",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/climbing-v2.js?v=3166067f4c",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/planning-v2.js?v=f52d27915b",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "HTML local asset:assets/weather-v2.js?v=9240c02398",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "27_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "27_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=4277"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mountain-journeys.co.uk/pillar-rock-guided-ascent/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=27"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=27"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "16_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "16_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/how-to-scramble-striding-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/how-to-scramble-striding-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/helvellyn-via-striding-edge-and-swirral-edge-p1222031"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/helvellyn-via-striding-edge-and-swirral-edge-p1222031"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/how-to-scramble-striding-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/helvellyn-via-striding-edge-and-swirral-edge-p1222031"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walkinginthewild.co.uk/scrambles/swirral-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.sportsshoes.com/advice/hiking-hub/trails-inspiration/the-north-face-discover-your-trail-komoot-collection-part-2-helvellyn-swirral-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.sportsshoes.com/advice/hiking-hub/trails-inspiration/the-north-face-discover-your-trail-komoot-collection-part-2-helvellyn-swirral-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/726073603"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=16"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=16"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/726073603"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "20_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "20_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/cam-crag-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/cam-crag-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://scramblingrambler.com/adventures/cam-crag-ridge-overnight"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thegreatoutdoorsmag.com/spot/hike-glaramara-bessyboot-route-guide/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://lakedistrictwalks.com/glaram.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://lakedistrictwalks.com/glaram.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=20"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=20"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/20_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/20_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "29_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "29_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.climb-scafell.co.uk/scafell-pike/broad-stand-other-scrambles/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=29"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=29"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "23_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "23_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_253.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_253.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walkinginthewild.co.uk/scrambles/steel-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_253.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.summitpost.org/wetherlam/835201"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=23"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=23"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "18_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "18_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/video-britains-mountain-challenges-jacks-rake-scrambling"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=18"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=18"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/18_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/18_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "24_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "24_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://fieldatlas.co.uk/scrambles/fleetwith-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_266.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_27.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://fieldatlas.co.uk/scrambles/fleetwith-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=24"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=24"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "25_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "25_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_27.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=25"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=25"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "19_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "19_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=19"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=19"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/19_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/19_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "22_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "22_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=22"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=22"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/22_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/22_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "28_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "28_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://anywhereweroam.com/lake-district-scrambles/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=28"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=28"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "21_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "21_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/the-bell/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/the-bell/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=21"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=21"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/21_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/21_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "17_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "17_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://grade1scrambler.org/2026/05/29/halls-fell-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://grade1scrambler.org/2026/05/29/halls-fell-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mudandroutes.com/routes/sharp-edge-scramble-up-blencathra/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mudandroutes.com/routes/sharp-edge-scramble-up-blencathra/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mudandroutes.com/routes/sharp-edge-scramble-up-blencathra/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://grade1scrambler.org/2026/05/29/halls-fell-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://thelakedistrictwalker.co.uk/blencathra-sharp-edge.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=17"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=17"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/17_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/17_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "26_Review_Field_Sheet.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "26_Review_Field_Sheet.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/high-stile-range-p1219541"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=26"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=26"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=02"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=02"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/threading-the-needle/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/threading-the-needle/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/threading-the-needle/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=02"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=02"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443177845"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thegreatoutdoorsmag.com/spot/hike-yewbarrow-route-guide/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443178452"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page5 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=10"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=10"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page6 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=10"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=10"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443182283"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page7 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04b"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04b"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page8 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thegreatoutdoorsmag.com/spot/hike-yewbarrow-route-guide/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.lakelandroutes.uk/western/route-27-kirk-fell-and-lingmell/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.lakelandroutes.uk/western/route-27-kirk-fell-and-lingmell/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04b"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=04b"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443179735"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page9 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Wasdale_Review_Atlas.pdf page10 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=4277"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mountain-journeys.co.uk/pillar-rock-guided-ascent/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=27"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=27"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443167822?share_token=aPb8sjHDAXg4PE4JIoHj1qS7wXwrenVi4n4xNxzHn4QTUXCJJD"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=11"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=11"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.outdooractive.com/en/route/hiking-trail/north-west-england/coniston-fells.-june-2016/46308594/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.outdooractive.com/en/route/hiking-trail/north-west-england/coniston-fells.-june-2016/46308594/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.outdooractive.com/en/route/hiking-trail/north-west-england/coniston-fells.-june-2016/46308594/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=11"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=11"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443178135"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page5 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=12"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=12"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page6 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=12"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=12"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443189932"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page7 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page8 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/the-bell/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/the-bell/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=21"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=21"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/21_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/21_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page9 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page10 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=22"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=22"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/22_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/22_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page11 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Coniston_Fells_Review_Atlas.pdf page12 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_253.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_253.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walkinginthewild.co.uk/scrambles/steel-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_253.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.summitpost.org/wetherlam/835201"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=23"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=23"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Borrowdale_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=06"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=06"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Borrowdale_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=06"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=06"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443180222"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Borrowdale_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=07"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=07"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Borrowdale_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/cam-crag-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=07"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=07"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443181503"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Borrowdale_Review_Atlas.pdf page5 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Borrowdale_Review_Atlas.pdf page6 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/cam-crag-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/cam-crag-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://scramblingrambler.com/adventures/cam-crag-ridge-overnight"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thegreatoutdoorsmag.com/spot/hike-glaramara-bessyboot-route-guide/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://lakedistrictwalks.com/glaram.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://lakedistrictwalks.com/glaram.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=20"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=20"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/20_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/20_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Northern_and_eastern_fells_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Northern_and_eastern_fells_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/how-to-scramble-striding-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/how-to-scramble-striding-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/helvellyn-via-striding-edge-and-swirral-edge-p1222031"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/helvellyn-via-striding-edge-and-swirral-edge-p1222031"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/how-to-scramble-striding-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/helvellyn-via-striding-edge-and-swirral-edge-p1222031"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walkinginthewild.co.uk/scrambles/swirral-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.sportsshoes.com/advice/hiking-hub/trails-inspiration/the-north-face-discover-your-trail-komoot-collection-part-2-helvellyn-swirral-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.sportsshoes.com/advice/hiking-hub/trails-inspiration/the-north-face-discover-your-trail-komoot-collection-part-2-helvellyn-swirral-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/726073603"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=16"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=16"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/726073603"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Northern_and_eastern_fells_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Northern_and_eastern_fells_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://grade1scrambler.org/2026/05/29/halls-fell-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://grade1scrambler.org/2026/05/29/halls-fell-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mudandroutes.com/routes/sharp-edge-scramble-up-blencathra/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mudandroutes.com/routes/sharp-edge-scramble-up-blencathra/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.mudandroutes.com/routes/sharp-edge-scramble-up-blencathra/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://grade1scrambler.org/2026/05/29/halls-fell-ridge/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://thelakedistrictwalker.co.uk/blencathra-sharp-edge.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=17"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=17"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/17_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/17_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "South_eastern_fells_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=05"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=05"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "South_eastern_fells_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://chechik.co.uk/Reports/2016/Link_Cove_2016/Link_Cove_2016_GB.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://chechik.co.uk/Reports/2016/Link_Cove_2016/Link_Cove_2016_GB.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=05"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=05"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443179986"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "South_eastern_fells_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=08"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=08"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "South_eastern_fells_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/pinnacle-ridge-st-sunday-crag/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=08"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=08"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443181677"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=03"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=03"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.lakelandroutes.uk/all-routes/route-30-crinkle-crags-via-crinkle-gill/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.lakelandroutes.uk/all-routes/route-30-crinkle-crags-via-crinkle-gill/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.lakelandroutes.uk/all-routes/route-30-crinkle-crags-via-crinkle-gill/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=03"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=03"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443177208?share_token=awlMVl9H3W45N2ObCCREffzOLBW5QIVeVWK2RUGoh5qaSfNrKm"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=13"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=13"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://services.thebmc.co.uk/how-to-scramble-jacks-rake"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://services.thebmc.co.uk/how-to-scramble-jacks-rake"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://services.thebmc.co.uk/how-to-scramble-jacks-rake"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=13"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=13"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443177555"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page5 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page6 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.thebmc.co.uk/en/video-britains-mountain-challenges-jacks-rake-scrambling"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=18"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=18"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/18_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/18_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page7 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page8 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=19"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=19"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/19_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/19_Scrambling_Circuit_v2_DRAFT.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page9 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Langdale_Review_Atlas.pdf page10 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.climb-scafell.co.uk/scafell-pike/broad-stand-other-scrambles/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=29"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=29"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Eskdale_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=09"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=09"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Eskdale_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://eskdale.info/walk.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://eskdale.info/walk.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=09"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=09"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443181910"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Eskdale_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=15"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=15"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Eskdale_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=15"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=15"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443182904"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Eskdale_Review_Atlas.pdf page5 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Eskdale_Review_Atlas.pdf page6 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://anywhereweroam.com/lake-district-scrambles/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=28"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=28"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=14"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=14"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.wainwrightroutes.co.uk/grasmoor_r2.htm"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=14"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=14"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/gpx/14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.komoot.com/tour/3443182587"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://fieldatlas.co.uk/scrambles/fleetwith-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_266.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_27.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://fieldatlas.co.uk/scrambles/fleetwith-edge"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=24"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=24"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page5 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page6 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.walklakes.co.uk/walk_27.html"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=25"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=25"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page7 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Buttermere_Ennerdale_Review_Atlas.pdf page8 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://www.visitlakedistrict.com/things-to-do/high-stile-range-p1219541"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=26"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/#circuit=26"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Lake_District_V2_Review_Overview.pdf page1 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Lake_District_V2_Review_Overview.pdf page2 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/01_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/01_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/02_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/02_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/03_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/03_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/04_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/04_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/05_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/05_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/06_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/06_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/07_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/07_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/08_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/08_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/09_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/09_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/10_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/10_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/11_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/11_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/12_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/12_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/13_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/13_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/14_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/14_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/15_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/15_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Lake_District_V2_Review_Overview.pdf page3 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/04b_Field_Circuit.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/04b_Field_Circuit.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/16_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/16_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/17_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/17_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/18_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/18_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/19_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/19_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/20_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/20_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/21_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/21_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/22_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/22_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/23_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/23_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/24_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/24_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/25_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/25_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/26_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/26_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/27_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/27_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/28_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/28_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/29_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/downloads/v2_circuits/29_Review_Field_Sheet.pdf"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Lake_District_V2_Review_Overview.pdf page4 bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/docs/REVIEW_GUIDE.md"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/docs/REVIEW_GUIDE.md"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Published absolute PDF URI",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/"
+    },
+    {
+      "check": "Published local PDF destination",
+      "pass": true,
+      "detail": "https://solamadeus.github.io/lake-district-scrambling/"
+    },
+    {
+      "check": "No relative launch links in published PDF",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Public UI omits internal decision warning",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "No eager34MB topography",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 1055,
+  "pages_checked": 92,
+  "absolute_links_checked": 303,
+  "browser_checks": "Documented in publication report after CUA desktop/mobile/map/filter/weather checks."
+}

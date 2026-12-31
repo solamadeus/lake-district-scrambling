@@ -1,20 +1,36 @@
-# New circuit proposals / review edition
+# Circuit availability and evidence
 
-A = existing public activity example (scope limitations stated); B = independently assembled single draft GPX; C = map/description only. None is uploaded to your Komoot account. Draft does not mean verified technical geometry.
+Planning GPXs contain source-supported pieces and explicit indicative sections. Map/notes plans have insufficient evidence for a complete circuit track. Public examples may differ from the intended itinerary; none of their geometry is copied.
 
-| ID | Proposed title | Decision | File / reason |
+|ID|Mountain day|Availability|Main limitation|
 |---|---|---|---|
-|16|Scramble – Striding Edge G1 + Swirral Edge G1 – Helvellyn|A|not supplied:public example link|
-|17|Scramble – Hall’s Fell Ridge G1 + Sharp Edge G1 – Blencathra|B|gpx/17_Scrambling_Circuit_v2_DRAFT.gpx|
-|18|Scramble – Jack’s Rake G1 – Pavey Ark short circuit|B|gpx/18_Scrambling_Circuit_v2_DRAFT.gpx|
-|19|Scramble – Tarn Crag Gill G2 + East Rib G2 + Jack’s Rake G1 – Langdale|B|gpx/19_Scrambling_Circuit_v2_DRAFT.gpx|
-|20|Scramble – Cam Crag Ridge G2 – short Rosthwaite Fell round|B|gpx/20_Scrambling_Circuit_v2_DRAFT.gpx|
-|21|Scramble – The Bell G1 – short Coniston rib circuit|B|gpx/21_Scrambling_Circuit_v2_DRAFT.gpx|
-|22|Scramble – Low Water Beck G3 – Old Man of Coniston short round|B|gpx/22_Scrambling_Circuit_v2_DRAFT.gpx|
-|23|Scramble – Steel Edge G1 + Wetherlam Edge G1− – Wetherlam|C|not supplied:evidence does not justify complete track|
-|24|Scramble – Fleetwith Edge G1 (source-dependent) – Fleetwith Pike|C|not supplied:evidence does not justify complete track|
-|25|Scramble – Warnscale Beck G2 – Haystacks planning circuit|C|not supplied:evidence does not justify complete track|
-|26|Scramble – Sourmilk Gill G2S – Buttermere and High Stile plan|C|not supplied:evidence does not justify complete track|
-|27|Scramble – Pisgah G1 – Pillar Rock approach (High Man excluded)|C|not supplied:evidence does not justify complete track|
-|28|Scramble – Cockly Pike Ridge G1 – Ill Crag and Scafell Pike plan|C|not supplied:evidence does not justify complete track|
-|29|Scramble – Ill Crag SE Face G3 – advanced Langdale plan|C|not supplied:evidence does not justify complete track|
+|01|Scramble – The Bell G1 + Low Water Beck G3 + Brim Fell Slabs G2 – Coniston|Planning GPX — approximate technical sections|Bell rib line; Low Water Beck avoidance of the 3S start; exact Brim Fell slab line and exits.|
+|02|Scramble – Threading the Needle G2 + Sphinx Ridge G2 + Westmorland Pinnacle Ridge G2 – Great Gable|Planning GPX — approximate technical sections|Needle Gap chimney/downstep; Sphinx Ridge; upper Westmorland Pinnacle Ridge; exact Kern Knotts Staircase connection.|
+|03|Scramble – Crinkle Gill G2− + Garden Path G1− + Bowfell Links G1 – Langdale|Planning GPX — approximate technical sections|Garden Path identification in published GPX; individual Bowfell Links buttress selection and exact line.|
+|04|Scramble – Stirrup Crag G1 – Mosedale Horseshoe|Planning GPX — approximate technical sections|Stirrup Crag exact downscramble needs guidebook terrain review before default GPX release.|
+|05|Scramble – Link Cove Gill G3S + Greenhow Dark Slabs G3 – Deepdale|Planning GPX — approximate technical sections|Grade 3/3S gill choice; Dark Slabs line; complete verified Light Slabs connection.|
+|06|Scramble – Sourmilk Gill G3 + Rabbit’s Trod G2 – The Gables|Planning GPX — approximate technical sections|Sourmilk Gill watercourse line; Rabbit's Trod ledges and connection back to Green Gable.|
+|07|Scramble – Cam Crag Ridge G2 – Glaramara|Planning GPX — approximate technical sections|Reliable exact top-out/path joins for the summit extension; grade-3 crest alternative. Start/finish175m apart within Stonethwaite: the source approach starts at a different village point. Final village link is not traced.|
+|08|Scramble – Pinnacle Ridge G3− – St Sunday Crag and Fairfield|Planning GPX — approximate technical sections|Grisedale approach-to-ridge connection; Hartsop/Deepdale road return validation.|
+|09|Scramble – Esk Gorge G2 + Cam Spout G3 – Scafell Pike|Planning GPX — approximate technical sections|Actual gorge and waterfall lines; confirmed Cam Spout-to-Mickledore path connection.|
+|10|Scramble – Iron and Goat Crag G3 + Pike Crag Ridge G2 – Middle Fell and Buckbarrow|Planning GPX — approximate technical sections|Intricate Iron/Goat Crag line and Pike Crag lower buttress.|
+|11|Scramble – Church Beck G1 + Levers Water Beck G1 + Great How G3− – Wetherlam|Planning GPX — approximate technical sections|Watercourse lines and exact Great How scramble rather than Original Route rock climb.|
+|12|Scramble – Tarn Beck G2 + Little Blake Rigg G2 – Grey Friar|Planning GPX — approximate technical sections|Tarn Beck obstacles and Little Blake Rigg actual line/top/exit remain untraced; onward access path and Grey Friar walking connection are supported.|
+|13|Scramble – Dungeon Ghyll G3S + Harrison SW Face G3 + Jack’s Rake G1 – Langdale Pikes|Planning GPX — approximate technical sections|Dungeon Ghyll lower/upper extent and exits; Jack's Rake and Harrison SW Face lines.|
+|14|Scramble – Lorton Gully G3 – Grasmoor|Planning GPX — approximate technical sections|Gully obstacles and exact high exit; lower approach to crag.|
+|15|Scramble – Lingcove Beck G2+ + Thor’s Buttress and Pen G3+ – Scafell Pike|Planning GPX — approximate technical sections|Lingcove Beck line; Thor's Buttress approach from head of beck; exact buttress and Pen continuation.|
+|04b|Scramble – Stirrup Crag G1 + Kirkfell Crags G1 – Extended Mosedale|Planning GPX — approximate technical sections|Identify the intended fence-post route versus loose gullies; obtain topo and original track. High Man excluded.|
+|16|Scramble – Striding Edge G1 + Swirral Edge G1 – Helvellyn|Public route example — scope differs|Public activity’s objectives/sequence confirmed signed out via waypoints and publisher. Exact geometry not fully visualised; treat as a public example, not exact equivalence or sole navigation evidence. No third-party GPX copied.|
+|17|Scramble – Hall’s Fell Ridge G1 + Sharp Edge G1 – Blencathra|Planning GPX — approximate technical sections|Exact technical lines and some exits are not surveyed; use source guide/topo. Sharp locator/first hands-on boundary and486m approach/ridge connection remain uncertain.|
+|18|Scramble – Jack’s Rake G1 – Pavey Ark short circuit|Planning GPX — approximate technical sections|Exact technical lines and some exits are not surveyed; use source guide/topo.|
+|19|Scramble – Tarn Crag Gill G2 + East Rib G2 + Jack’s Rake G1 – Langdale|Planning GPX — approximate technical sections|Exact technical lines and some exits are not surveyed; use source guide/topo.|
+|20|Scramble – Cam Crag Ridge G2 – short Rosthwaite Fell round|Planning GPX — approximate technical sections|Exact technical lines and some exits are not surveyed; use source guide/topo.|
+|21|Scramble – The Bell G1 – short Coniston rib circuit|Planning GPX — approximate technical sections|Exact technical lines and some exits are not surveyed; use source guide/topo.|
+|22|Scramble – Low Water Beck G3 – Old Man of Coniston short round|Planning GPX — approximate technical sections|Exact technical lines and some exits are not surveyed; use source guide/topo.|
+|23|Scramble – Steel Edge G1 + Wetherlam Edge G1− – Wetherlam|Map and notes — no complete GPX|Published round ascends Steel Edge and descends Wetherlam Edge. Steep wet rock and route choice matter. Steel locator is published; precise technical boundaries and Wetherlam descent controls need map/topo review before a useful independent GPX.|
+|24|Scramble – Fleetwith Edge G1 (source-dependent) – Fleetwith Pike|Map and notes — no complete GPX|The Gatesgarth/Low Raven Crag ascent and return through Dubs/upper Warnscale is documented. Secondary source locatorNY205140 does not agree well with the mapped north-west edge and is not adopted as an entry. Use the named OSM footway/WalkLakes itinerary for further review; no precise entry fabricated.|
+|25|Scramble – Warnscale Beck G2 – Haystacks planning circuit|Map and notes — no complete GPX|The300m gill objective is published; adjacent quarry paths and the Haystacks/Scarth Gap walking circuit are independently described. A path beside Warnscale Beck is not the beck scramble. Exact gill exit, intervening ground and water crossings remain unverified, so no complete GPX is issued.|
+|26|Scramble – Sourmilk Gill G2S – Buttermere and High Stile plan|Map and notes — no complete GPX|Distinguish this gill from Seathwaite Sourmilk. Published walking paths reach Bleaberry Tarn and the High Stile range, but they do not establish the slippery lower slabs or technical gill exit. The2S grade and serious wet-rock commitment remain; no bad-weather recommendation or continuous track is made.|
+|27|Scramble – Pisgah G1 – Pillar Rock approach (High Man excluded)|Map and notes — no complete GPX|A mountaineering approach via Black Sail/High Level Route and Robinson’s Cairn is documented. Pisgah is separate from High Man. Shamrock Traverse and loose downclimbs are consequential; Slab&Notch and Jordan Gap manoeuvres belong to a separate roped climbing objective. Exact Pisgah entry/exit and the complete return need guide review; no High Man line or default summit waypoint.|
+|28|Scramble – Cockly Pike Ridge G1 – Ill Crag and Scafell Pike plan|Map and notes — no complete GPX|The remote Eskdale/Great Moss approach and Ill Crag objective are independently described. Published lower entry NY228070 is distinct from the Grade3 SE Face. River crossings, approach off the valley path and ridge top-out need detailed source/topo review. Proposed return via the existing reviewed Little Narrowcove walking corridor is not proof of the intervening access.|
+|29|Scramble – Ill Crag SE Face G3 – advanced Langdale plan|Map and notes — no complete GPX|Approach via Esk Hause/Calf Cove context is documented, but the SE Face line and lower access are not supplied as geometry. Keep this advanced objective distinct from G1 Cockly Pike and the short NW Combe route. Broad Stand is not a connecting scramble. No forced technical track or continuous GPX.|

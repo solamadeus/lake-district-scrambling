@@ -1,0 +1,22 @@
+from pathlib import Path
+import json,math,csv
+import geopandas as gpd,rasterio
+from pyproj import Transformer
+P=Path('outputs/Lake_District_Scrambles');V=P/'Development/atlas-v2';R=json.loads((V/'data/circuits.json').read_text());SC=json.loads((V/'data/scrambles.json').read_text());B=Transformer.from_crs(4326,27700,always_xy=True);T=Transformer.from_crs(27700,4326,always_xy=True);ctx=gpd.read_file(P/'Data/open_data/topographic_context.gpkg');dem=rasterio.open(P/'Data/open_data/terrain50_lakes.tif');weather=json.loads((V/'data/weather_places.json').read_text());gaps=[]
+peaks={'01':'Old Man of Coniston','02':'Great Gable','03':'Bow Fell','04':'Pillar','04b':'Pillar','05':'Fairfield','06':'Great Gable','07':'Glaramara','08':'Fairfield','09':'Scafell Pike','10':'Middle Fell','11':'Wetherlam','12':'Grey Friar','13':'Harrison Stickle','14':'Grasmoor','15':'Scafell Pike','16':'Helvellyn','17':'Blencathra','18':'Pavey Ark','19':'Pavey Ark','20':'Bessyboot','21':'The Bell','22':'Old Man of Coniston','23':'Wetherlam','24':'Fleetwith Pike','25':'Haystacks','26':'High Stile','27':'Pillar Rock','28':'Ill Crag','29':'Ill Crag'}
+def size(seg):return sum(math.dist(B.transform(*a[:2]),B.transform(*b[:2]))for a,b in zip(seg['points'][:-1],seg['points'][1:]))
+def point(name):
+ q=ctx[(ctx.name==name)&ctx.geom_type.eq('Point')]
+ if q.empty:return None
+ p=q.iloc[0].geometry;lo,la=T.transform(p.x,p.y);return {'name':name,'role':'upper reference','latitude':round(la,5),'longitude':round(lo,5),'locator_dem_m':round(float(next(dem.sample([(p.x,p.y)]))[0])),'source':'Existing named OS/OSM map context; reference point, not crag weather'}
+for r in R:
+ lens=[(s,size(s))for s in r['segments']];supported=sum(l for s,l in lens if s['attributes']['role']=='supported');ind=[(s,l)for s,l in lens if s['attributes']['role']!='supported'];sources=sorted({x for s,l in lens for x in str(s['attributes'].get('sources','')).replace(',', ';').split(';')if x});r['geometry_summary']={'supported_km':round(supported/1000,3),'indicative_km':round(sum(l for s,l in ind)/1000,3),'longest_indicative_m':round(max([l for s,l in ind]or[0])),'unresolved_sections':len(ind),'sources':sources,'basis':'BNG projected lengths along stored polylines. Source-supported does not mean field verification. Indicative distance is not scramble length.','gpx_limit':r.get('missing','')}
+ r['availability_label']='Planning GPX — approximate technical sections'if r.get('gpx')and r['principal']else'Public route example — scope differs'if r.get('decision')=='A'else'Map and notes — no complete GPX'if r['principal']else'Optional walking backup'if r.get('variant_type')=='walking backup'else'Technical variant'
+ if r['principal']:
+  for i,(s,l)in enumerate(ind):gaps.append({'circuit_id':r['id'],'segment_index':r['segments'].index(s),'name':s['attributes']['name'],'grade':s['attributes']['grade'],'polyline_m':round(l,1),'endpoint_chord_m':round(math.dist(B.transform(*s['points'][0][:2]),B.transform(*s['points'][-1][:2])),1),'source_ids':s['attributes'].get('sources',''),'evidence_note':s['attributes'].get('note','')})
+  upper=point(peaks[r['id']]);start=next((s['points'][0][:2]for s in r['segments']if s['points']),None)or next(([l['entry'][1],l['entry'][0]]for l in r['logs']if l.get('entry')),None)
+  if upper and start:
+   valley=min([p for p in weather if p['role']=='valley'],key=lambda p:math.dist(B.transform(p['longitude'],p['latitude']),B.transform(*start)));r['weather_points']=[upper,{**valley,'role':'regional valley reference','source':'Named regional valley point; may differ from actual trailhead'}]
+(V/'data/circuits.json').write_text(json.dumps(R,ensure_ascii=False,separators=(',',':')));(V/'data/atlas.js').write_text('window.ATLAS='+json.dumps({'routes':R,'scrambles':SC},ensure_ascii=False,separators=(',',':'))+';')
+with(V/'research/current_indicative_connections.csv').open('w')as f:w=csv.DictWriter(f,fieldnames=gaps[0]);w.writeheader();w.writerows(sorted(gaps,key=lambda x:x['polyline_m'],reverse=True))
+orig=[x for x in gaps if int(x['circuit_id'].rstrip('b'))<=15];summary={'original_circuit_connections':len(orig),'over500m':sum(x['polyline_m']>500 for x in orig),'over1km':sum(x['polyline_m']>1000 for x in orig),'top_connections':sorted(orig,key=lambda x:x['polyline_m'],reverse=True)[:12],'method':'Lengths along current stored segment polylines in EPSG27700, not technical lengths or ascent. Original16 means01–15 plus04b.'};(V/'research/geometry_audit_phase2.json').write_text(json.dumps(summary,indent=2));print(summary)

@@ -1,11 +1,19 @@
 [
   {
+    "path": ".DS_Store",
+    "bytes": 6148
+  },
+  {
     "path": ".gitignore",
     "bytes": 10
   },
   {
     "path": ".nojekyll",
     "bytes": 0
+  },
+  {
+    "path": "CHANGELOG.md",
+    "bytes": 725
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -17,15 +25,15 @@
   },
   {
     "path": "NEXT_CHAT_PROMPT.md",
-    "bytes": 4033
+    "bytes": 4267
   },
   {
     "path": "PROJECT_STATUS.md",
-    "bytes": 4133
+    "bytes": 3607
   },
   {
     "path": "README.md",
-    "bytes": 1045
+    "bytes": 852
   },
   {
     "path": "assets/Leaflet-LICENSE.txt",
@@ -33,11 +41,11 @@
   },
   {
     "path": "assets/atlas.css",
-    "bytes": 7343
+    "bytes": 8761
   },
   {
     "path": "assets/atlas.js",
-    "bytes": 19602
+    "bytes": 19716
   },
   {
     "path": "assets/climbing-v2.js",
@@ -45,7 +53,7 @@
   },
   {
     "path": "assets/discovery-v2.js",
-    "bytes": 5591
+    "bytes": 10017
   },
   {
     "path": "assets/dossiers-v2.js",
@@ -329,11 +337,11 @@
   },
   {
     "path": "assets/topography-v2.js",
-    "bytes": 4149
+    "bytes": 4232
   },
   {
     "path": "assets/weather-v2.js",
-    "bytes": 5405
+    "bytes": 7031
   },
   {
     "path": "data/access_checks.csv",
@@ -341,7 +349,7 @@
   },
   {
     "path": "data/atlas.js",
-    "bytes": 2656846
+    "bytes": 2687379
   },
   {
     "path": "data/circuit_comparison.csv",
@@ -357,7 +365,7 @@
   },
   {
     "path": "data/circuits.json",
-    "bytes": 2098285
+    "bytes": 2128818
   },
   {
     "path": "data/climbing_venues.json",
@@ -917,7 +925,7 @@
   },
   {
     "path": "docs/CIRCUIT_PROPOSALS.md",
-    "bytes": 1990
+    "bytes": 8494
   },
   {
     "path": "docs/CLIMBING_AND_GEOLOGY.md",
@@ -937,7 +945,7 @@
   },
   {
     "path": "docs/REVIEW_GUIDE.md",
-    "bytes": 7164
+    "bytes": 7336
   },
   {
     "path": "docs/V1_NEXT_CHAT_PROMPT.md",
@@ -957,7 +965,7 @@
   },
   {
     "path": "downloads/All_30_Review_Field_Sheets.zip",
-    "bytes": 25218812
+    "bytes": 25219132
   },
   {
     "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
@@ -973,7 +981,7 @@
   },
   {
     "path": "downloads/Lake_District_V2_Review_Overview.pdf",
-    "bytes": 127971
+    "bytes": 893478
   },
   {
     "path": "downloads/circuits/01_Field_Circuit.pdf",
@@ -1125,27 +1133,27 @@
   },
   {
     "path": "downloads/regions/Borrowdale_Review_Atlas.pdf",
-    "bytes": 3722973
+    "bytes": 3723319
   },
   {
     "path": "downloads/regions/Buttermere_Ennerdale_Review_Atlas.pdf",
-    "bytes": 3461691
+    "bytes": 3461635
   },
   {
     "path": "downloads/regions/Coniston_Fells_Review_Atlas.pdf",
-    "bytes": 4875970
+    "bytes": 4876469
   },
   {
     "path": "downloads/regions/Eskdale_Review_Atlas.pdf",
-    "bytes": 4074542
+    "bytes": 4074526
   },
   {
     "path": "downloads/regions/Langdale_Review_Atlas.pdf",
-    "bytes": 4900921
+    "bytes": 4901422
   },
   {
     "path": "downloads/regions/Northern_and_eastern_fells_Review_Atlas.pdf",
-    "bytes": 2308631
+    "bytes": 2308957
   },
   {
     "path": "downloads/regions/South_eastern_fells_Review_Atlas.pdf",
@@ -1153,63 +1161,63 @@
   },
   {
     "path": "downloads/regions/Wasdale_Review_Atlas.pdf",
-    "bytes": 5276405
+    "bytes": 5276391
   },
   {
     "path": "downloads/v2_circuits/16_Review_Field_Sheet.pdf",
-    "bytes": 887764
+    "bytes": 887748
   },
   {
     "path": "downloads/v2_circuits/17_Review_Field_Sheet.pdf",
-    "bytes": 1423711
+    "bytes": 1424062
   },
   {
     "path": "downloads/v2_circuits/18_Review_Field_Sheet.pdf",
-    "bytes": 1150254
+    "bytes": 1150626
   },
   {
     "path": "downloads/v2_circuits/19_Review_Field_Sheet.pdf",
-    "bytes": 1156049
+    "bytes": 1156416
   },
   {
     "path": "downloads/v2_circuits/20_Review_Field_Sheet.pdf",
-    "bytes": 1476185
+    "bytes": 1476551
   },
   {
     "path": "downloads/v2_circuits/21_Review_Field_Sheet.pdf",
-    "bytes": 796624
+    "bytes": 796984
   },
   {
     "path": "downloads/v2_circuits/22_Review_Field_Sheet.pdf",
-    "bytes": 1024522
+    "bytes": 1024894
   },
   {
     "path": "downloads/v2_circuits/23_Review_Field_Sheet.pdf",
-    "bytes": 891707
+    "bytes": 891681
   },
   {
     "path": "downloads/v2_circuits/24_Review_Field_Sheet.pdf",
-    "bytes": 819349
+    "bytes": 819320
   },
   {
     "path": "downloads/v2_circuits/25_Review_Field_Sheet.pdf",
-    "bytes": 932965
+    "bytes": 932938
   },
   {
     "path": "downloads/v2_circuits/26_Review_Field_Sheet.pdf",
-    "bytes": 790139
+    "bytes": 790118
   },
   {
     "path": "downloads/v2_circuits/27_Review_Field_Sheet.pdf",
-    "bytes": 1023795
+    "bytes": 1023774
   },
   {
     "path": "downloads/v2_circuits/28_Review_Field_Sheet.pdf",
-    "bytes": 942676
+    "bytes": 942653
   },
   {
     "path": "downloads/v2_circuits/29_Review_Field_Sheet.pdf",
-    "bytes": 939513
+    "bytes": 939483
   },
   {
     "path": "gpx/01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx",
@@ -1333,7 +1341,7 @@
   },
   {
     "path": "index.html",
-    "bytes": 6817
+    "bytes": 6847
   },
   {
     "path": "research/17_geometry_review.png",
@@ -1376,6 +1384,14 @@
     "bytes": 1511
   },
   {
+    "path": "research/current_indicative_connections.csv",
+    "bytes": 13697
+  },
+  {
+    "path": "research/geometry_audit_phase2.json",
+    "bytes": 3821
+  },
+  {
     "path": "research/incomplete_records.csv",
     "bytes": 22991
   },
@@ -1392,12 +1408,52 @@
     "bytes": 1220
   },
   {
+    "path": "research/p1_docs.py",
+    "bytes": 13407
+  },
+  {
+    "path": "research/p1_finish.py",
+    "bytes": 4374
+  },
+  {
+    "path": "research/p1_map.py",
+    "bytes": 735
+  },
+  {
+    "path": "research/p1_pdf.py",
+    "bytes": 6847
+  },
+  {
+    "path": "research/p1_pdf_links.py",
+    "bytes": 1114
+  },
+  {
+    "path": "research/p1_prepare.py",
+    "bytes": 4536
+  },
+  {
+    "path": "research/p1_render_fields.py",
+    "bytes": 18212
+  },
+  {
+    "path": "research/p1_validate.py",
+    "bytes": 4008
+  },
+  {
     "path": "research/pdf_layout_checks.json",
-    "bytes": 2536
+    "bytes": 1654
   },
   {
     "path": "research/pdf_page_checks.csv",
     "bytes": 5691
+  },
+  {
+    "path": "research/phase1_publication_report.json",
+    "bytes": 1732
+  },
+  {
+    "path": "research/phase1_validation.json",
+    "bytes": 145105
   },
   {
     "path": "research/priority_record_research_queue.csv",
