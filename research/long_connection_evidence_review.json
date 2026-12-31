@@ -1,0 +1,94 @@
+{
+  "checked_at_utc": "2026-12-31T09:27:46.421261+00:00",
+  "scope": "Six longest original-circuit connections; geometry retained pending defensible technical boundaries. Blencathra revised separately.",
+  "reviews": [
+    {
+      "circuit_id": "15",
+      "checked_at_utc": "2026-12-31T09:27:46.421261+00:00",
+      "connection": "Lingcove Beck \u2192 Thor approach",
+      "mapped_indicative_m": 2927.5,
+      "status": "Mixed technical and connecting terrain; split not established",
+      "finding": "The guidebook\u2019s published Lingcove/Thor day supports the intended combination. The bridge sits at the Esk/Lingcove confluence: these are different watercourses, even though their catalogue starts share a100m cell. Historical walking descriptions locate falls above the bridge but do not establish the technical exit or the cross-valley walking link to Thor.",
+      "decision": "Retain the complete intended plan with this broad gap. Do not treat the chord as a gill or crossing line; next evidence needed is a source-specific Lingcove top-out and documented onward path.",
+      "source_ids": [
+        "S01",
+        "S03",
+        "V248"
+      ],
+      "geometry_changed": false
+    },
+    {
+      "circuit_id": "11",
+      "checked_at_utc": "2026-12-31T09:27:46.421261+00:00",
+      "connection": "Church Beck \u2192 Levers Water Beck",
+      "mapped_indicative_m": 1780.4,
+      "status": "Historical plan / access area closed",
+      "finding": "The primary landowner notice closes Church Beck Access Area from30 September2025. Historical sources locate an exit at Miners Bridge, SD2942398022, followed by ordinary Coppermines walking toward Levers Water Beck. That could separate the gap after access is resolved; it does not establish present permission.",
+      "decision": "No active geometry revision or route promotion. Retain the original as historical, current closure companion and primary source. Adjacent public paths are a separate access question.",
+      "source_ids": [
+        "V238",
+        "V239",
+        "V240",
+        "V241"
+      ],
+      "geometry_changed": false
+    },
+    {
+      "circuit_id": "05",
+      "checked_at_utc": "2026-12-31T09:27:46.421261+00:00",
+      "connection": "Dark Slabs \u2192 Fairfield",
+      "mapped_indicative_m": 1251.3,
+      "status": "Technical start-to-summit scope; top-out unknown",
+      "finding": "Independent Greenhow End descriptions continue from its rocky nose along a ridge toward Fairfield. That establishes broad onward terrain, but not the exact top of the Dark Slabs or the boundary between scrambling and walking. The easier guided Greenhow itinerary does not establish the Grade3 Dark Slabs line.",
+      "decision": "Retain the indicative connection. Do not manufacture a slab exit from published height gain or interpolate a technical profile.",
+      "source_ids": [
+        "S01",
+        "V243"
+      ],
+      "geometry_changed": false
+    },
+    {
+      "circuit_id": "09",
+      "checked_at_utc": "2026-12-31T09:27:46.421261+00:00",
+      "connection": "Esk Gorge \u2192 Great Moss",
+      "mapped_indicative_m": 1167.3,
+      "status": "Gorge exit/upper-valley boundary unknown",
+      "finding": "A local description documents the walking path beside Esk Gorge into Great Moss and an onward river crossing toward Cam Spout. This is useful continuation context, not a geometry source for scrambling in the river channel. Its Scafell/Foxes Tarn continuation differs from this Scafell Pike circuit.",
+      "decision": "Retain the gorge gap. Obtain a route-specific gorge exit before joining to mapped walking. Keep river crossings conditional on actual conditions and avoid conflating the two summit itineraries.",
+      "source_ids": [
+        "S01",
+        "V249"
+      ],
+      "geometry_changed": false
+    },
+    {
+      "circuit_id": "13",
+      "checked_at_utc": "2026-12-31T09:27:46.421261+00:00",
+      "connection": "Dungeon Ghyll \u2192 Stickle Tarn",
+      "mapped_indicative_m": 1128.1,
+      "status": "Lower/upper gill identity and finish unresolved",
+      "finding": "A historical club report links lower Dungeon Ghyll and Jack\u2019s Rake, with waterfall avoidance and a Grade1 description. That is a different scope from the catalogue Grade3S objective in circuit13. A broad ravine exit or nearby waterfall photo cannot locate the end of the3S line.",
+      "decision": "Preserve the intended3S objective and gap. Confirm the guidebook\u2019s exact gill section and top-out before adding an ordinary path to Stickle Tarn.",
+      "source_ids": [
+        "S01",
+        "V250"
+      ],
+      "geometry_changed": false
+    },
+    {
+      "circuit_id": "14",
+      "checked_at_utc": "2026-12-31T09:27:46.421261+00:00",
+      "connection": "Lorton Gully \u2192 Grasmoor",
+      "mapped_indicative_m": 1095.9,
+      "status": "Technical gully plus onward ridge; split point unknown",
+      "finding": "The Lorton description reports the left branch meeting the north-west ridge path; other documented Grasmoor End ascents pass above the gully. No reliably located gully exit is established. The mapped lower approach also overshoots the entry in elevation and remains under review.",
+      "decision": "Retain the gully gap rather than substitute the easier Grasmoor End ascent. A named ridge is insufficient to fix an exact top-out; review the entry approach as well.",
+      "source_ids": [
+        "S01",
+        "V242",
+        "V251"
+      ],
+      "geometry_changed": false
+    }
+  ]
+}

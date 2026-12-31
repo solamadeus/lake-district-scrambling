@@ -1,0 +1,13 @@
+{
+  "prepared_at_utc": "2026-12-31T09:31:42.454910+00:00",
+  "state": "Validated route-evidence release, publication pending",
+  "baseline_live_commit": "4ff4cff",
+  "validation": "research/route_review_validation.json",
+  "checks_passed": 415,
+  "browser_preview_verified": true,
+  "gpx_changed": "Only17: newv3 file; originals retained",
+  "sources": 107,
+  "personal_komoot_mutations": 0,
+  "purchases": 0,
+  "remaining": "Verify actual live release, then map-only Fleetwith/Steel/Wetherlam and remaining long-gap boundaries."
+}

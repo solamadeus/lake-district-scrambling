@@ -1,7 +1,7 @@
 [
   {
     "path": "CHANGELOG.md",
-    "bytes": 725
+    "bytes": 4211
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -13,11 +13,11 @@
   },
   {
     "path": "NEXT_CHAT_PROMPT.md",
-    "bytes": 4267
+    "bytes": 8439
   },
   {
     "path": "PROJECT_STATUS.md",
-    "bytes": 3607
+    "bytes": 8146
   },
   {
     "path": "README.md",
@@ -33,7 +33,7 @@
   },
   {
     "path": "assets/atlas.js",
-    "bytes": 20787
+    "bytes": 20982
   },
   {
     "path": "assets/climbing-v2.js",
@@ -41,7 +41,7 @@
   },
   {
     "path": "assets/discovery-v2.js",
-    "bytes": 10069
+    "bytes": 10836
   },
   {
     "path": "assets/dossiers-v2.js",
@@ -337,7 +337,7 @@
   },
   {
     "path": "data/atlas.js",
-    "bytes": 2694079
+    "bytes": 2697931
   },
   {
     "path": "data/circuit_comparison.csv",
@@ -353,7 +353,7 @@
   },
   {
     "path": "data/circuits.json",
-    "bytes": 2131479
+    "bytes": 2138771
   },
   {
     "path": "data/climbing_venues.json",
@@ -733,7 +733,7 @@
   },
   {
     "path": "data/dossiers/SC261.json",
-    "bytes": 3138
+    "bytes": 3974
   },
   {
     "path": "data/dossiers/SC264.json",
@@ -745,7 +745,7 @@
   },
   {
     "path": "data/dossiers/SC274.json",
-    "bytes": 2824
+    "bytes": 3611
   },
   {
     "path": "data/dossiers/SC275.json",
@@ -869,11 +869,11 @@
   },
   {
     "path": "data/file_manifest.json",
-    "bytes": 29585
+    "bytes": 29761
   },
   {
     "path": "data/priority_dossiers.json",
-    "bytes": 507664
+    "bytes": 389805
   },
   {
     "path": "data/regional_atlases.json",
@@ -885,7 +885,7 @@
   },
   {
     "path": "data/route_inventory_v2.csv",
-    "bytes": 16934
+    "bytes": 16866
   },
   {
     "path": "data/scramble_inventory.csv",
@@ -897,7 +897,7 @@
   },
   {
     "path": "data/source_register.csv",
-    "bytes": 33301
+    "bytes": 36937
   },
   {
     "path": "data/source_register.json",
@@ -917,7 +917,7 @@
   },
   {
     "path": "docs/CIRCUIT_PROPOSALS.md",
-    "bytes": 8494
+    "bytes": 8824
   },
   {
     "path": "docs/CLIMBING_AND_GEOLOGY.md",
@@ -957,7 +957,11 @@
   },
   {
     "path": "downloads/All_30_Review_Field_Sheets.zip",
-    "bytes": 25220756
+    "bytes": 25181138
+  },
+  {
+    "path": "downloads/Geometry_Review_Update.pdf",
+    "bytes": 12640
   },
   {
     "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
@@ -973,7 +977,7 @@
   },
   {
     "path": "downloads/Lake_District_V2_Review_Overview.pdf",
-    "bytes": 893478
+    "bytes": 893287
   },
   {
     "path": "downloads/access/11_Access_Updated_Field_Sheet.pdf",
@@ -1149,7 +1153,7 @@
   },
   {
     "path": "downloads/regions/Northern_and_eastern_fells_Review_Atlas.pdf",
-    "bytes": 2308957
+    "bytes": 2260493
   },
   {
     "path": "downloads/regions/South_eastern_fells_Review_Atlas.pdf",
@@ -1166,6 +1170,10 @@
   {
     "path": "downloads/v2_circuits/17_Review_Field_Sheet.pdf",
     "bytes": 1424062
+  },
+  {
+    "path": "downloads/v2_circuits/17_Reviewed_Field_Sheet_v3.pdf",
+    "bytes": 1375799
   },
   {
     "path": "downloads/v2_circuits/18_Review_Field_Sheet.pdf",
@@ -1304,6 +1312,10 @@
     "bytes": 86098
   },
   {
+    "path": "gpx/17_Scramble_Halls_Fell_Sharp_Edge_v3.gpx",
+    "bytes": 44037
+  },
+  {
     "path": "gpx/17_Scrambling_Circuit_v2_DRAFT.gpx",
     "bytes": 46843
   },
@@ -1329,7 +1341,7 @@
   },
   {
     "path": "gpx/Available_Planning_Circuit_GPXs.zip",
-    "bytes": 280074
+    "bytes": 280058
   },
   {
     "path": "gpx/all_principal_circuits.zip",
@@ -1337,7 +1349,7 @@
   },
   {
     "path": "gpx/v2_new_draft_circuits.zip",
-    "bytes": 32898
+    "bytes": 33281
   },
   {
     "path": "index.html",
@@ -1368,8 +1380,24 @@
     "bytes": 336252
   },
   {
+    "path": "research/access_live_http_validation.json",
+    "bytes": 2782
+  },
+  {
+    "path": "research/access_publication_report.json",
+    "bytes": 793
+  },
+  {
+    "path": "research/access_validation.json",
+    "bytes": 24613
+  },
+  {
     "path": "research/audit_summary.json",
     "bytes": 554
+  },
+  {
+    "path": "research/blencathra_revision.json",
+    "bytes": 3066
   },
   {
     "path": "research/church_beck_access_update.json",
@@ -1402,6 +1430,10 @@
   {
     "path": "research/indicative_connection_review.csv",
     "bytes": 2386
+  },
+  {
+    "path": "research/long_connection_evidence_review.json",
+    "bytes": 5504
   },
   {
     "path": "research/new_circuit_proposals.json",
@@ -1453,7 +1485,7 @@
   },
   {
     "path": "research/phase1_publication_report.json",
-    "bytes": 1732
+    "bytes": 2189
   },
   {
     "path": "research/phase1_validation.json",
@@ -1480,12 +1512,24 @@
     "bytes": 640
   },
   {
+    "path": "research/route_review_publication_report.json",
+    "bytes": 531
+  },
+  {
+    "path": "research/route_review_validation.json",
+    "bytes": 18551
+  },
+  {
     "path": "research/shared_grid_review.csv",
     "bytes": 6173
   },
   {
+    "path": "research/source_geometry/Blencathra_OSM_supplement.json",
+    "bytes": 329883
+  },
+  {
     "path": "research/source_register_v2.csv",
-    "bytes": 12010
+    "bytes": 17346
   },
   {
     "path": "research/stage_c_summary.json",
@@ -1538,6 +1582,10 @@
   {
     "path": "research/v2_last_fixes.py",
     "bytes": 2644
+  },
+  {
+    "path": "research/v2_metadata_corrections.json",
+    "bytes": 27201
   },
   {
     "path": "research/v2_package.py",

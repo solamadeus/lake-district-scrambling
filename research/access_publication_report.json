@@ -1,6 +1,6 @@
 {
   "prepared_at_utc": "2026-12-31T09:18:47.513917+00:00",
-  "state": "Validated access correction, publication pending",
+  "state": "Published; actual live UI and downloads verified",
   "baseline_live_commit": "2faa093",
   "primary_source": "https://churchbeck.wordpress.com/",
   "validation": "research/access_validation.json",
@@ -10,5 +10,9 @@
   "current_principal_gpx_count": 21,
   "browser_local_verified": true,
   "personal_komoot_mutations": 0,
-  "purchases": 0
+  "purchases": 0,
+  "published_commit": "4ff4cffc68cddc0f9f1c3383c88eec7ba4de8e08",
+  "deployment_run": "https://github.com/solamadeus/lake-district-scrambling/actions/runs/52938439148",
+  "deployment_conclusion": "success",
+  "live_ui": "Actual route11 displays closure and current companion; no GPX/Komoot action links."
 }

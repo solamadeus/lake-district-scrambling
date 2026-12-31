@@ -1,0 +1,352 @@
+[
+  {
+    "id": "16",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Striding Edge\", \"Swirral Edge descent\"]",
+      "summits": "[]",
+      "sources": "[\"V201\", \"V202\", \"V203\", \"V204\", \"V224\"]",
+      "source_links": "https://www.thebmc.co.uk/en/how-to-scramble-striding-edge; https://www.visitlakedistrict.com/things-to-do/helvellyn-via-striding-edge-and-swirral-edge-p1222031; https://www.walkinginthewild.co.uk/scrambles/swirral-edge; https://www.sportsshoes.com/advice/hiking-hub/trails-inspiration/the-north-face-discover-your-trail-komoot-collection-part-2-helvellyn-swirral-edge; https://www.komoot.com/tour/726073603",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=16",
+      "published_scramble_gain_m": "",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "17",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Hall’s Fell Ridge\", \"Sharp Edge\"]",
+      "summits": "[]",
+      "sources": "[\"V205\", \"V206\", \"V225\"]",
+      "source_links": "https://www.mudandroutes.com/routes/sharp-edge-scramble-up-blencathra/; https://grade1scrambler.org/2026/05/29/halls-fell-ridge/; https://thelakedistrictwalker.co.uk/blencathra-sharp-edge.html",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=17",
+      "published_scramble_gain_m": "394.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "18",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Jack’s Rake, Pavey Ark\"]",
+      "summits": "[]",
+      "sources": "[\"V207\", \"V208\"]",
+      "source_links": "https://www.thebmc.co.uk/en/video-britains-mountain-challenges-jacks-rake-scrambling; https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=18",
+      "published_scramble_gain_m": "150.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "19",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Tarn Crag Gill\", \"East Rib, Tarn Crag\", \"Jack’s Rake, Pavey Ark\"]",
+      "summits": "[]",
+      "sources": "[\"V208\", \"V209\", \"S01\"]",
+      "source_links": "https://www.ukscrambles.com/lake-district-scrambles/jacks-rake/; https://www.ukscrambles.com/lake-district-scrambles/tarn-crag-gill-scramble/; https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=19",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "20",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Cam Crag Ridge\"]",
+      "summits": "[]",
+      "sources": "[\"S21\", \"S22\", \"S52\", \"S53\"]",
+      "source_links": "https://www.ukscrambles.com/lake-district-scrambles/cam-crag-ridge/; https://scramblingrambler.com/adventures/cam-crag-ridge-overnight; https://www.thegreatoutdoorsmag.com/spot/hike-glaramara-bessyboot-route-guide/; https://lakedistrictwalks.com/glaram.html",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=20",
+      "published_scramble_gain_m": "200.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "21",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"The Bell\"]",
+      "summits": "[]",
+      "sources": "[\"V216\", \"S01\"]",
+      "source_links": "https://www.ukscrambles.com/lake-district-scrambles/the-bell/; https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=21",
+      "published_scramble_gain_m": "50.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "22",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Low Water Beck\"]",
+      "summits": "[]",
+      "sources": "[\"S05\", \"S01\"]",
+      "source_links": "https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=22",
+      "published_scramble_gain_m": "110.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "23",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Steel Edge\", \"Wetherlam Edge descent\"]",
+      "summits": "[]",
+      "sources": "[\"V213\", \"V214\", \"V226\"]",
+      "source_links": "https://www.walkinginthewild.co.uk/scrambles/steel-edge; https://www.walklakes.co.uk/walk_253.html; https://www.summitpost.org/wetherlam/835201",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=23",
+      "published_scramble_gain_m": "",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "24",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Fleetwith Edge\"]",
+      "summits": "[]",
+      "sources": "[\"V210\", \"V211\", \"V212\"]",
+      "source_links": "https://www.walklakes.co.uk/walk_266.html; https://www.walklakes.co.uk/walk_27.html; https://fieldatlas.co.uk/scrambles/fleetwith-edge",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=24",
+      "published_scramble_gain_m": "",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "25",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Warnscale Beck\"]",
+      "summits": "[]",
+      "sources": "[\"S01\", \"V211\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://www.walklakes.co.uk/walk_27.html",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=25",
+      "published_scramble_gain_m": "300.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "26",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Sourmilk Gill, Buttermere\"]",
+      "summits": "[]",
+      "sources": "[\"S01\", \"V215\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://www.visitlakedistrict.com/things-to-do/high-stile-range-p1219541",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=26",
+      "published_scramble_gain_m": "320.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "27",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Pisgah\"]",
+      "summits": "[]",
+      "sources": "[\"S01\", \"S18\", \"V219\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://services.thebmc.co.uk/modules/rad/view.aspx?id=4277; https://www.mountain-journeys.co.uk/pillar-rock-guided-ascent/",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=27",
+      "published_scramble_gain_m": "20.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "28",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Cockly Pike Ridge, Ill Crag\"]",
+      "summits": "[]",
+      "sources": "[\"S01\", \"V217\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://anywhereweroam.com/lake-district-scrambles/",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=28",
+      "published_scramble_gain_m": "400.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  },
+  {
+    "id": "29",
+    "before": {
+      "walks": "[[\"START\", \"The Bell\"], [\"Brim Fell\", \"The Old Man of Coniston\", \"Goat's Hause\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\", \"Walna Scar col\", \"START\"]]",
+      "scrambles": "[\"The Bell\", \"Low Water Beck\", \"Brim Fell Slabs\"]",
+      "summits": "[\"Brim Fell\", \"The Old Man of Coniston\", \"Dow Crag\", \"Buck Pike\", \"Brown Pike\"]",
+      "sources": "[\"S01\", \"S03\", \"S04\", \"S05\", \"S12\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://dam.cicerone.co.uk/book/1045/1045_scrambles-lake-district-south-web-pdf-2021.pdf; https://www.mountain-adventures.co.uk/documents/LakeDistrictScrambles.pdf; https://www.ukscrambles.com/lake-district-scrambles/low-water-beck/; https://services.thebmc.co.uk/modules/rad/view.aspx?id=959",
+      "parking": "Walna Scar designated car park at road end; confirm current signs, payment and capacity. No fee assumed.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=01",
+      "published_scramble_gain_m": "350.0",
+      "komoot_policy": "saved_private"
+    },
+    "after": {
+      "walks": "[]",
+      "scrambles": "[\"Ill Crag South East Face\"]",
+      "summits": "[]",
+      "sources": "[\"S01\", \"V218\"]",
+      "source_links": "https://filestore.cicerone.co.uk/assets/1046_scrambles-lake-district-database.pdf; https://www.climb-scafell.co.uk/scafell-pike/broad-stand-other-scrambles/",
+      "parking": "Use the named start and linked source directions; current parking permission, capacity and charges are not independently verified.",
+      "website_url": "https://solamadeus.github.io/lake-district-scrambling/#circuit=29",
+      "published_scramble_gain_m": "320.0",
+      "komoot_policy": "No personal account changes; public links or local planning files only"
+    }
+  }
+]

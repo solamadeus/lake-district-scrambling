@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-12-31T09:24:54.134604+00:00",
+  "previous_gpx": "gpx/17_Scrambling_Circuit_v2_DRAFT.gpx",
+  "revised_gpx": "gpx/17_Scramble_Halls_Fell_Sharp_Edge_v3.gpx",
+  "old_summary": {
+    "supported_km": 9.817,
+    "indicative_km": 2.136,
+    "longest_indicative_m": 963,
+    "unresolved_sections": 6,
+    "sources": [
+      " route description",
+      "S36",
+      "V205",
+      "V206",
+      "V225"
+    ],
+    "basis": "BNG projected lengths along stored polylines. Source-supported does not mean field verification. Indicative distance is not scramble length.",
+    "gpx_limit": "Exact technical lines and some exits are not surveyed; use source guide/topo. Sharp locator/first hands-on boundary and486m approach/ridge connection remain uncertain."
+  },
+  "new_summary": {
+    "supported_km": 7.659,
+    "indicative_km": 1.131,
+    "longest_indicative_m": 646,
+    "unresolved_sections": 5,
+    "sources": [
+      "S36",
+      "V205",
+      "V206",
+      "V244",
+      "V245",
+      "V246",
+      "V247"
+    ],
+    "basis": "BNG projected lengths along stored polylines. Source-supported does not mean field verification. Indicative distance is not scramble length.",
+    "gpx_limit": "Exact hands-on boundaries and technical climbing lines remain unsurveyed. Sharp lower-entry sources differ by about83m; Hall\u2019s lower-entry sources by about56m. The straight ridge links are planning connections only."
+  },
+  "old_planning_ranges": [
+    "12-16",
+    "1200-1600",
+    "7-10"
+  ],
+  "new_planning_ranges": [
+    "9-11",
+    "1000-1200",
+    "6-9"
+  ],
+  "cause": "Original54.64N extract boundary excluded Scales Tarn and northern paths; no data redownload.",
+  "walking_ways": [
+    [
+      111380812,
+      112326727,
+      446578116,
+      446578122,
+      1207562687,
+      1357168882
+    ],
+    [
+      446578124,
+      1545843951
+    ]
+  ],
+  "technical_line_invented": false,
+  "original_file_preserved": true,
+  "metrics_review": {
+    "checked_at_utc": "2026-12-31T09:24:54.134604+00:00",
+    "status": "Planning range revised after path-coverage correction",
+    "distance_km": [
+      9,
+      11
+    ],
+    "ascent_m": [
+      1000,
+      1200
+    ],
+    "hours": [
+      6,
+      9
+    ],
+    "basis": "Stored supported walking plus indicative technical connections; DEM endpoint rise and walking profiles used only as a plausibility check. No technical profile or chord-based ascent asserted.",
+    "comparison": "Scales Farm two-ascent/Scales Fell return card8.38km/903m/4h43; different start/return. WalkLakes Hall\u2019s-only/Blease return8.5km/750m/minimum2h57; one ascent. Neither source total is adopted as this circuit total.",
+    "source_ids": [
+      "V244",
+      "V245",
+      "V246",
+      "V247"
+    ],
+    "technical_time": "Hall\u2019s1\u20131.5h published V206; Sharp duration not independently established. Whole-day range includes time beyond minimum walking calculations."
+  },
+  "validation_correction": "Removed redundant3.5m summit join after mapped upper path already reached the shared descent node."
+}

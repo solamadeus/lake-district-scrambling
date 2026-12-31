@@ -1,3 +1,7 @@
+## Current release note
+
+Circuit17 has revised Scales Tarn walking geometry and metrics; use the current route inventory and v3 GPX. Circuit11 is historical because Church Beck Access Area is closed. Earlier proposal tables below are research history and may retain superseded metrics. No personal Komoot changes are authorised.
+
 # Circuit availability and evidence
 
 Planning GPXs contain source-supported pieces and explicit indicative sections. Map/notes plans have insufficient evidence for a complete circuit track. Public examples may differ from the intended itinerary; none of their geometry is copied.

@@ -1,0 +1,86 @@
+{
+  "verified_at_utc": "2026-12-31T09:21:14.253366+00:00",
+  "commit": "4ff4cff",
+  "requests": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 6847,
+      "matches_local": true,
+      "sha256": "a9c1666541486538ba8b19a9cb8770448b366ec174dec2f84c110fb4336e7b4a"
+    },
+    {
+      "path": "assets/atlas.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 20787,
+      "matches_local": true,
+      "sha256": "924c7ef0e523f3fe1d16a93b5c1cee0a30fe474cc968481d7b39e15de8943d31"
+    },
+    {
+      "path": "data/circuits.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2131479,
+      "matches_local": true,
+      "sha256": "565a6a2fe36f4e47e0148fda68c96cd3158d27bb3517e81c312738b593925f04"
+    },
+    {
+      "path": "data/atlas.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 2694079,
+      "matches_local": true,
+      "sha256": "bb41ce9df3f5a7b303982739ffb5895fbf927f839805fc1314e380a294c46e9f"
+    },
+    {
+      "path": "data/regional_atlases.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1550,
+      "matches_local": true,
+      "sha256": "cdee91050d980a1e457c5b16192bb3a012d0a2f349e7af38a277e95c1af19151"
+    },
+    {
+      "path": "downloads/Lake_District_V2_Review_Overview.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 893478,
+      "matches_local": true,
+      "sha256": "9eb2400d738b5a41c28c69c0edc6c9ecb804c19cb699a7ac6531abafcb6d2acf"
+    },
+    {
+      "path": "downloads/access/11_Access_Updated_Field_Sheet.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 956623,
+      "matches_local": true,
+      "sha256": "4d74112a545fc8dc73aff57424d8ab13f15584702fecc75041919f8213b76ee1"
+    },
+    {
+      "path": "gpx/Available_Planning_Circuit_GPXs.zip",
+      "status": 200,
+      "content_type": "application/x-zip-compressed",
+      "bytes": 280074,
+      "matches_local": true,
+      "sha256": "027595db92c0fbbaf1d956a711eff4622c72a30bd83dbdb4b3e5071dc0bd3339"
+    },
+    {
+      "path": "gpx/17_Scrambling_Circuit_v2_DRAFT.gpx",
+      "status": 200,
+      "content_type": "application/gpx+xml",
+      "bytes": 46843,
+      "matches_local": true,
+      "sha256": "e58bfb8fcdcb6d886c7a19b0b9b78d10641ac7a5a015a3cca30824448a6829f5"
+    },
+    {
+      "path": "downloads/v2_circuits/24_Review_Field_Sheet.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 819320,
+      "matches_local": true,
+      "sha256": "8e2a3f69a176738f6c72d329d47ccf824b87446503e7fb697ab99808e12ef13c"
+    }
+  ]
+}

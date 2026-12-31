@@ -1,5 +1,18 @@
 # Continue autonomous Lake District Atlas work
 
+## Route evidence release / 31 December 2026
+
+Published baseline: v2 2faa093 and Church Beck access correction 4ff4cff. Both Pages runs succeeded; actual public UI and ten download/data URLs were verified. Church Beck remains historical and excluded from the current GPX collection. Rollback tag atlas-v1-before-v2-2026-12-31 remains available.
+
+Blencathra17 now uses a small licensed path supplement extracted from the existing Cumbria PBF; no dataset redownload. The previous extract ended at54.64N, causing a long eastern detour and incomplete Sharp approach. New walking follows the described Scales Fell/Scales Tarn approach and the upper Atkinson Pike continuation. Technical ridge ways and north-side false paths are excluded from walking geometry. Both ridges remain indicative ascents. New single-file17_Scramble_Halls_Fell_Sharp_Edge_v3.gpx preserves the originalv2 GPX. Current plan:7.659km supported,1.130km indicative,646m longest,5 unresolved mapped connections;9–11km/1000–1200m/6–9h whole-day planning range. Comparator source totals have different starts/returns and are not adopted as exact circuit totals. Hall’s244m route-card gain has a different scope from the original catalogue110m; original facts unchanged.
+
+Six longest original gaps have source-specific reviews and a concise three-page Geometry_Review_Update.pdf. None was shortened without a defensible technical exit. In particular lower Dungeon Ghyll Grade1 descriptions do not establish the catalogue3S section, and adjacent gorge footpaths do not establish technical lines. Original90/17/6 baseline remains unchanged.14 newer entries had inherited Coniston metadata repaired (parking, objective arrays, URLs, source links, gain totals); no source-record facts changed.125 dossiers now include19 short independent syntheses and106 factual scaffolds. Source register107 unique entries, V248–V251 add the latest gap evidence.
+
+415 route/GPX/PDF/preservation checks passed, including GPX1.1 schema, mapped-edge integrity, exclusion of technical/false paths, connected planning anchors, four walking-only profiles, current ZIP counts/CRC, original file bytes, source IDs and96 absolute PDF links. Browser preview verified revised metrics, expandable comparison evidence and current GPX/PDF actions. Circuit17 sheet and updated overview/regional bundle reviewed; current30-sheetZIP and21-principalGPXZIP refreshed. No personal Komoot mutations or paid services.
+
+Next: verify this release live after commit/push, then address map-only24 Fleetwith and23 Steel/Wetherlam from documented ridge/return locations and existing walking data. Research public route examples before independently producing a new GPX. Keep one mountain day/one file; no invented technical line. Continue remaining gap boundaries and priority dossiers before expanding beyond30. Do not blindly rerun historical builders or p2/p3 one-time mutation scripts. Validation scripts describe the release state, not a generic rebuild pipeline.
+
+
 ## Latest checkpoint / read first
 
 Initial v2 2faa093 is live and UI verified; Pages run 52937100748 succeeded. Main and development were fast-forwarded, rollback tag atlas-v1-before-v2-2026-12-31 preserved. An access correction is ready after 545 checks: Church Beck primary landowner notice closes the access area from 30 September 2025. Circuit 11 is historical, not an active route suggestion. Current collection excludes its GPX; original GPX/PDF files retained. Current field-sheet ZIP uses a bannered companion, regional Coniston bundle has a notice page (13 total). Sources V238–V243; total99. Current access metadata is additive; original source facts/geometry unchanged.
