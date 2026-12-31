@@ -1,0 +1,24 @@
+route_id,segment,name,chord_m,water_polygon_intersection_m,review
+17,1,INDICATIVE access join,34,0,short source-supported planning connection; not physical line
+17,2,Hall’s Fell lower published entry > Blencathra summit,646,0,needs review
+17,3,INDICATIVE access join,3,0,short source-supported planning connection; not physical line
+17,5,INDICATIVE Scales approach / Sharp ridge access,486,0,needs review
+17,6,Sharp Edge > Foule Crag > Blencathra onward summit,963,0,needs review
+17,7,INDICATIVE access join,3,0,short source-supported planning connection; not physical line
+18,1,INDICATIVE access join,5,0,short source-supported planning connection; not physical line
+18,2,Jack’s Rake entry > Pavey Ark onward summit,146,0,short source-supported planning connection; not physical line
+18,3,INDICATIVE access join,47,0,short source-supported planning connection; not physical line
+19,1,INDICATIVE access join,34,0,short source-supported planning connection; not physical line
+19,2,Tarn Crag Gill > East Rib approach,316,0,short source-supported planning connection; not physical line
+19,3,East Rib > mapped Tarn Crag onward landmark,386,0,short source-supported planning connection; not physical line
+19,4,INDICATIVE access join,158,1,short source-supported planning connection; not physical line
+19,6,INDICATIVE access join,5,0,short source-supported planning connection; not physical line
+19,7,Jack’s Rake > Pavey Ark onward summit,146,0,short source-supported planning connection; not physical line
+19,8,INDICATIVE access join,47,0,short source-supported planning connection; not physical line
+20,2,Cam Crag top ONWARD > 07.1 onward > Rosthwaite Fell,111,0,short source-supported planning connection; not physical line
+21,1,START > 01.1 entry > The Bell ENTRY,253,0,short source-supported planning connection; not physical line
+21,2,The Bell ENTRY > Bell top ONWARD,205,0,short source-supported planning connection; not physical line
+21,3,Bell top ONWARD > 01.1 onward > 01.2 entry,48,0,short source-supported planning connection; not physical line
+22,1,INDICATIVE access join,237,0,short source-supported planning connection; not physical line
+22,2,Low Water Beck > Low Water outlet onward,338,0,short source-supported planning connection; not physical line
+22,3,INDICATIVE access join,39,0,short source-supported planning connection; not physical line

@@ -1,0 +1,24 @@
+{
+  "records": 385,
+  "areas": {
+    "Borrowdale": 38,
+    "Buttermere & Ennerdale": 39,
+    "Coniston Fells": 55,
+    "Eskdale": 39,
+    "Langdale": 75,
+    "Northern and eastern fells": 35,
+    "South eastern fells": 53,
+    "Wasdale": 51
+  },
+  "missing_guide": 179,
+  "missing_grade": 1,
+  "missing_gain": 3,
+  "missing_quality": 83,
+  "coordinate_quarantine": 5,
+  "environmental_exclusions": 3,
+  "rock_climbs": 67,
+  "existing_circuit_log_entries": 33,
+  "distinct_logged_objectives": 32,
+  "exact_duplicate_names": 0,
+  "shared_grid_groups": 33
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "region": "Coniston Fells",
+    "path": "downloads/regions/Coniston_Fells_Review_Atlas.pdf",
+    "circuit_ids": [
+      "01",
+      "11",
+      "12",
+      "21",
+      "22",
+      "23"
+    ],
+    "pages": 12
+  },
+  {
+    "region": "Wasdale",
+    "path": "downloads/regions/Wasdale_Review_Atlas.pdf",
+    "circuit_ids": [
+      "02",
+      "04",
+      "10",
+      "04b",
+      "27"
+    ],
+    "pages": 10
+  },
+  {
+    "region": "Langdale",
+    "path": "downloads/regions/Langdale_Review_Atlas.pdf",
+    "circuit_ids": [
+      "03",
+      "13",
+      "18",
+      "19",
+      "29"
+    ],
+    "pages": 10
+  },
+  {
+    "region": "South eastern fells",
+    "path": "downloads/regions/South_eastern_fells_Review_Atlas.pdf",
+    "circuit_ids": [
+      "05",
+      "08"
+    ],
+    "pages": 4
+  },
+  {
+    "region": "Borrowdale",
+    "path": "downloads/regions/Borrowdale_Review_Atlas.pdf",
+    "circuit_ids": [
+      "06",
+      "07",
+      "20"
+    ],
+    "pages": 6
+  },
+  {
+    "region": "Eskdale",
+    "path": "downloads/regions/Eskdale_Review_Atlas.pdf",
+    "circuit_ids": [
+      "09",
+      "15",
+      "28"
+    ],
+    "pages": 6
+  },
+  {
+    "region": "Buttermere & Ennerdale",
+    "path": "downloads/regions/Buttermere_Ennerdale_Review_Atlas.pdf",
+    "circuit_ids": [
+      "14",
+      "24",
+      "25",
+      "26"
+    ],
+    "pages": 8
+  },
+  {
+    "region": "Northern and eastern fells",
+    "path": "downloads/regions/Northern_and_eastern_fells_Review_Atlas.pdf",
+    "circuit_ids": [
+      "16",
+      "17"
+    ],
+    "pages": 4
+  }
+]

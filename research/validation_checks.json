@@ -1,0 +1,3725 @@
+[
+  {
+    "check": "389 unique stable scramble IDs",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "36 route entries /30 principal plans",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Original385 factual fields preserved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Original22 route objects preserved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Every existing PDF byte-preserved",
+    "pass": true,
+    "detail": {
+      "pdfs": 40,
+      "changed": []
+    }
+  },
+  {
+    "check": "Preserved original GPX/archive 11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive all_principal_circuits.zip",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 01e_Coniston_Old_Man_and_Dow_Crag_walking_bypass.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 03c_Crinkle_Gill_published_loop_Grade_2.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 02e_Great_Gable_Breast_path_and_Beck_Head_walking_bypass.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 06e_Green_Gable_and_Great_Gable_via_Gillercomb_walking_bypass.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 03e_Bowfell_via_The_Band_and_Rossett_Gill_walking_bypass.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 04e_Mosedale_western_approach_walking_bypass.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Preserved original GPX/archive 04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "A/B/C decisions1/6/7",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "01 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "01 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "02 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "02 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "03 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "03 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "04 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "04 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "05 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "05 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "06 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "06 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "07 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "07 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "08 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "08 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "09 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "09 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "10 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "10 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "11 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "11 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "12 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "12 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "13 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "13 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "14 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "14 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "15 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "15 pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "01e gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "01e pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "02e gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "02e pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "03e gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "03e pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "04e gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "04e pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "06e gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "06e pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "03c gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "03c pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "04b gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "04b pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "16 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "16 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 gpx link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "23 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "23 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "24 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "24 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "25 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "25 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "26 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "26 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "27 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "27 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "28 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "28 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "29 review_pdf link exists",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "29 title begins Scramble",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "16 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "16 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 one GPX track",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment count matches manifest",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment0 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment0 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment1 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment1 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment2 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment2 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment3 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment3 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment4 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment4 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment5 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment5 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment6 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment6 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment7 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment7 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment8 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 segment8 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 supported distance excludes indicative",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 profiles only supported pieces",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17 paired evidence waypoints",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 one GPX track",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment count matches manifest",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment0 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment0 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment1 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment1 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment2 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment2 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment3 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment3 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment4 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 segment4 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 supported distance excludes indicative",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 profiles only supported pieces",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18 paired evidence waypoints",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 one GPX track",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment count matches manifest",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment0 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment0 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment1 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment1 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment2 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment2 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment3 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment3 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment4 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment4 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment5 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment5 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment6 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment6 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment7 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment7 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment8 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment8 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment9 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 segment9 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 supported distance excludes indicative",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 profiles only supported pieces",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19 paired evidence waypoints",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 one GPX track",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment count matches manifest",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment0 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment0 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment1 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment1 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment2 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment2 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment3 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment3 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment4 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 segment4 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 supported distance excludes indicative",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 profiles only supported pieces",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20 paired evidence waypoints",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 one GPX track",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment count matches manifest",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment0 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment0 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment1 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment1 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment2 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment2 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment3 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment3 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment4 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 segment4 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 supported distance excludes indicative",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 profiles only supported pieces",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21 paired evidence waypoints",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 one GPX track",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment count matches manifest",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment0 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment0 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment1 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment1 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment2 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment2 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment3 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment3 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment4 role annotation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 segment4 coordinates faithful",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 supported distance excludes indicative",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 profiles only supported pieces",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22 paired evidence waypoints",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "23 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "23 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "24 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "24 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "25 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "25 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "26 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "26 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "27 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "27 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "28 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "28 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "29 all circuit source IDs resolved",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "29 no forced GPX",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "No Wetherlam lower entry marker invented",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Optional Catstycam not mandatory onward connection",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC001 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC001 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC001 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC003 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC003 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC003 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC004 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC004 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC004 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC005 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC005 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC005 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC006 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC006 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC006 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC009 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC009 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC009 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC011 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC011 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC011 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC013 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC013 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC013 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC016 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC016 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC016 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC017 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC017 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC017 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC027 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC027 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC027 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC029 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC029 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC029 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC033 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC033 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC033 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC034 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC034 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC034 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC035 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC035 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC035 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC036 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC036 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC036 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC037 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC037 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC037 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC040 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC040 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC040 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC045 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC045 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC045 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC050 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC050 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC050 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC055 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC055 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC055 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC057 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC057 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC057 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC060 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC060 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC060 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC066 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC066 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC066 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC067 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC067 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC067 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC069 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC069 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC069 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC071 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC071 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC071 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC076 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC076 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC076 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC078 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC078 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC078 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC083 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC083 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC083 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC086 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC086 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC086 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC089 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC089 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC089 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC090 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC090 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC090 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC096 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC096 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC096 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC099 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC099 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC099 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC104 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC104 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC104 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC105 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC105 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC105 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC107 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC107 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC107 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC108 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC108 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC108 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC110 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC110 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC110 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC117 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC117 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC117 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC118 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC118 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC118 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC125 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC125 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC125 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC126 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC126 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC126 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC127 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC127 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC127 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC136 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC136 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC136 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC138 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC138 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC138 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC141 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC141 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC141 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC142 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC142 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC142 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC143 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC143 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC143 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC144 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC144 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC144 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC147 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC147 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC147 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC148 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC148 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC148 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC150 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC150 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC150 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC153 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC153 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC153 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC156 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC156 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC156 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC157 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC157 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC157 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC158 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC158 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC158 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC159 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC159 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC159 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC160 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC160 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC160 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC163 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC163 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC163 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC169 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC169 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC169 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC170 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC170 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC170 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC172 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC172 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC172 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC173 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC173 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC173 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC174 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC174 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC174 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC175 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC175 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC175 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC177 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC177 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC177 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC178 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC178 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC178 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC180 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC180 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC180 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC183 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC183 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC183 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC184 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC184 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC184 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC185 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC185 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC185 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC187 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC187 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC187 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC188 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC188 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC188 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC190 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC190 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC190 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC201 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC201 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC201 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC205 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC205 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC205 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC207 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC207 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC207 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC218 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC218 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC218 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC231 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC231 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC231 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC234 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC234 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC234 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC235 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC235 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC235 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC237 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC237 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC237 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC238 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC238 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC238 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC244 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC244 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC244 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC247 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC247 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC247 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC248 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC248 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC248 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC249 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC249 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC249 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC251 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC251 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC251 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC257 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC257 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC257 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC261 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC261 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC261 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC264 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC264 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC264 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC266 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC266 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC266 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC274 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC274 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC274 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC275 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC275 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC275 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC278 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC278 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC278 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC286 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC286 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC286 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC288 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC288 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC288 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC298 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC298 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC298 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC301 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC301 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC301 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC305 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC305 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC305 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC306 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC306 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC306 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC307 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC307 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC307 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC309 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC309 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC309 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC311 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC311 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC311 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC313 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC313 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC313 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC319 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC319 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC319 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC329 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC329 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC329 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC338 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC338 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC338 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC343 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC343 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC343 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC347 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC347 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC347 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC349 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC349 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC349 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC352 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC352 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC352 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC353 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC353 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC353 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC365 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC365 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC365 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC366 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC366 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC366 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC368 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC368 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC368 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC370 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC370 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC370 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC376 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC376 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC376 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC380 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC380 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC380 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC386 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC386 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC386 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC387 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC387 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC387 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC388 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC388 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC388 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC389 lazy dossier identity",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC389 source URLs resolve metadata",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "SC389 DEM attribution and limit",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "125 dossiers /18 independent syntheses",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Combined dossier download matches lazy files",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "61 detailed topographic tiles present",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eager34MB topography loading removed",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "planning-v2.js syntax",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "discovery-v2.js syntax",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "dossiers-v2.js syntax",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "weather-v2.js syntax",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "climbing-v2.js syntax",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "topography-v2.js syntax",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "atlas.js syntax",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "27_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "27_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "27_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "16_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "16_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "16_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "20_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "29_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "29_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "29_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "23_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "23_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "23_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "18_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "24_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "24_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "24_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "25_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "25_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "25_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "19_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "22_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "28_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "28_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "28_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "21_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "17_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "26_Review_Field_Sheet.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "26_Review_Field_Sheet.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "26_Review_Field_Sheet.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page5 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page6 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page7 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page8 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page9 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Wasdale_Review_Atlas.pdf page10 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page5 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page6 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page7 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page8 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page9 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page10 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page11 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Coniston_Fells_Review_Atlas.pdf page12 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Borrowdale_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Borrowdale_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Borrowdale_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Borrowdale_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Borrowdale_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Borrowdale_Review_Atlas.pdf page5 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Borrowdale_Review_Atlas.pdf page6 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Northern_and_eastern_fells_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Northern_and_eastern_fells_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Northern_and_eastern_fells_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Northern_and_eastern_fells_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Northern_and_eastern_fells_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "South_eastern_fells_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "South_eastern_fells_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "South_eastern_fells_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "South_eastern_fells_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "South_eastern_fells_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page5 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page6 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page7 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page8 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page9 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Langdale_Review_Atlas.pdf page10 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eskdale_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eskdale_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eskdale_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eskdale_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eskdale_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eskdale_Review_Atlas.pdf page5 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Eskdale_Review_Atlas.pdf page6 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page5 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page6 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page7 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Buttermere_Ennerdale_Review_Atlas.pdf page8 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Lake_District_V2_Review_Overview.pdf PDF readable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Lake_District_V2_Review_Overview.pdf page1 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Lake_District_V2_Review_Overview.pdf page2 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Lake_District_V2_Review_Overview.pdf page3 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Lake_District_V2_Review_Overview.pdf page4 text in bounds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "All relative PDF resource links resolve",
+    "pass": true,
+    "detail": []
+  },
+  {
+    "check": "14 new sheets are2 pages",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Regional bundles cover30 plans once",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "check": "Production main checkout clean",
+    "pass": true,
+    "detail": ""
+  }
+]

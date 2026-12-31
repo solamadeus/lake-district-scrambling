@@ -1,0 +1,1171 @@
+[
+  {
+    "id": "CR001",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Grey Crag, Buttermere",
+    "region": "Buttermere & Ennerdale",
+    "latitude": 54.5217,
+    "longitude": -3.2794,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": "Broadly easy trad through VS; source examples disagree on individual grades",
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Club estimate about90min uphill from Gatesgarth; exact buttress access requires guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V221",
+      "V228",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V221",
+        "url": "https://keswickmountaineeringclub.com/locations/grey-crag-buttermere/"
+      },
+      {
+        "label": "V228",
+        "url": "https://rockfax.digital/crag/grey-crag-1402"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC042",
+        "name": "Chockstone Ridge",
+        "distance_m": 131,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC047",
+        "name": "Harrow Buttress",
+        "distance_m": 131,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC056",
+        "name": "Mitre Buttress Ordinary",
+        "distance_m": 131,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC063",
+        "name": "Rib & Wall",
+        "distance_m": 131,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC051",
+        "name": "January Crack",
+        "distance_m": 186,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC058",
+        "name": "Oxford & Cambridge Ordinary",
+        "distance_m": 186,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC068",
+        "name": "Slabs Chimney",
+        "distance_m": 186,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC073",
+        "name": "The Mole",
+        "distance_m": 348,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Birkness Combe venue; separate from Grisedale/Borrowdale crags. Chockstone Ridge is a distinct individual line. Club and Rockfax grades differ for Mitre Buttress Direct, so do not adopt a venue-wide scramble grade."
+  },
+  {
+    "id": "CR002",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Eagle Crag, Buttermere",
+    "region": "Buttermere & Ennerdale",
+    "latitude": 54.5189,
+    "longitude": -3.2792,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": "VS to low E grades (BMC broad selection)",
+    "rock_type": "Volcanic (BMC)",
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "BMC estimate about90min from Gatesgarth; follow specialist guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V220",
+      "V227",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V220",
+        "url": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=2762"
+      },
+      {
+        "label": "V227",
+        "url": "https://rockfax.digital/crag/eagle-crag-1393"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC070",
+        "name": "Stegosaurus",
+        "distance_m": 193,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC042",
+        "name": "Chockstone Ridge",
+        "distance_m": 233,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC047",
+        "name": "Harrow Buttress",
+        "distance_m": 233,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC056",
+        "name": "Mitre Buttress Ordinary",
+        "distance_m": 233,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC063",
+        "name": "Rib & Wall",
+        "distance_m": 233,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC073",
+        "name": "The Mole",
+        "distance_m": 314,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC051",
+        "name": "January Crack",
+        "distance_m": 368,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC058",
+        "name": "Oxford & Cambridge Ordinary",
+        "distance_m": 368,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Birkness Combe; not Eagle Crag Grisedale or Borrowdale. Wetness changes the undertaking; no dry/safe prediction is generated."
+  },
+  {
+    "id": "CR003",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Chapel Crags / Disco Buttress, Buttermere",
+    "region": "Buttermere & Ennerdale",
+    "latitude": 54.52249821526699,
+    "longitude": -3.2900185162925633,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": "E3–E6 in the published Disco sector; not a whole-crag inventory",
+    "rock_type": null,
+    "aspect": "West — published for Disco Buttress only",
+    "altitude_m": 700,
+    "approach": "Published about90min uphill from Buttermere via the path beside Sourmilk Gill, then crag access from above; use FRCC guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V222",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V222",
+        "url": "https://www.frcc.co.uk/wp-content/uploads/2023/09/Chapel-Crags-Disco-Buttress-A4-eBook.pdf"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC072",
+        "name": "Sunday Best, Chapel Crags",
+        "distance_m": 0,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC073",
+        "name": "The Mole",
+        "distance_m": 500,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC051",
+        "name": "January Crack",
+        "distance_m": 510,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC058",
+        "name": "Oxford & Cambridge Ordinary",
+        "distance_m": 510,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC068",
+        "name": "Slabs Chimney",
+        "distance_m": 510,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC043",
+        "name": "Co-Ed’s Chimney",
+        "distance_m": 539,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC062",
+        "name": "Raven’s Ramble",
+        "distance_m": 539,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC042",
+        "name": "Chockstone Ridge",
+        "distance_m": 632,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "NY166149 is a100m published Disco-sector locator. Do not apply sector aspect, grade range or descent to every Chapel Crags buttress."
+  },
+  {
+    "id": "CR004",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Dow Crag",
+    "region": "Coniston Fells",
+    "latitude": 54.3694,
+    "longitude": -3.1336,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S12",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S12",
+        "url": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=959"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC087",
+        "name": "E Buttress",
+        "distance_m": 50,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC088",
+        "name": "Easter Gully",
+        "distance_m": 50,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC090",
+        "name": "F Buttress",
+        "distance_m": 120,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC080",
+        "name": "C Ordinary",
+        "distance_m": 150,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC089",
+        "name": "Easy Terrace",
+        "distance_m": 175,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC092",
+        "name": "Giant’s Crawl",
+        "distance_m": 175,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC084",
+        "name": "Coniston Old Man, Goat Crag",
+        "distance_m": 525,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC111",
+        "name": "Low Water Crag East",
+        "distance_m": 944,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR005",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "The Napes",
+    "region": "Wasdale",
+    "latitude": 54.48,
+    "longitude": -3.2194,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S15",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S15",
+        "url": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=4970"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC368",
+        "name": "Pinnacle Ridge, Westmorland Crags",
+        "distance_m": 189,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC343",
+        "name": "Climbers’ Traverse and Sphinx Ridge",
+        "distance_m": 210,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC336",
+        "name": "Arrowhead Ridge Ordinary",
+        "distance_m": 268,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC345",
+        "name": "Eagle’s Nest Gully",
+        "distance_m": 268,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC363",
+        "name": "Needle Ridge",
+        "distance_m": 268,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC377",
+        "name": "The White Napes",
+        "distance_m": 389,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC014",
+        "name": "Gable Crag",
+        "distance_m": 598,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC015",
+        "name": "Gamma, Green Gable",
+        "distance_m": 685,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR006",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Pillar Rock",
+    "region": "Wasdale",
+    "latitude": 54.4975,
+    "longitude": -3.2812,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S18",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S18",
+        "url": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=4277"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC060",
+        "name": "Pisgah",
+        "distance_m": 193,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC067",
+        "name": "Slab and Notch",
+        "distance_m": 208,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC366",
+        "name": "Pinnacle Ridge, Great Doup",
+        "distance_m": 280,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC057",
+        "name": "Old West",
+        "distance_m": 303,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC077",
+        "name": "Waterfall Ledge, Pillar",
+        "distance_m": 392,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC384",
+        "name": "Wind Gap Edge, Pillar",
+        "distance_m": 444,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC385",
+        "name": "Wistow Crags, Mosedale",
+        "distance_m": 717,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC379",
+        "name": "Upper slabs, Black Crag",
+        "distance_m": 828,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR007",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Bowfell mountain crags",
+    "region": "Langdale",
+    "latitude": 54.4477,
+    "longitude": -3.1663,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S16",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S16",
+        "url": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=1899"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC172",
+        "name": "1st Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC173",
+        "name": "2nd Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC174",
+        "name": "3rd Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC175",
+        "name": "4th Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC176",
+        "name": "5th Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC177",
+        "name": "6th Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC178",
+        "name": "7th Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC179",
+        "name": "8th Tee, Bowfell Links",
+        "distance_m": 331,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR008",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Gillercombe Buttress",
+    "region": "Borrowdale",
+    "latitude": 54.5019,
+    "longitude": -3.2021,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S20",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S20",
+        "url": "https://services.thebmc.co.uk/modules/rad/view.aspx?id=983"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC027",
+        "name": "Rabbit’s Trod, Gillercomb Crag",
+        "distance_m": 49,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC019",
+        "name": "Grey Knotts Face",
+        "distance_m": 118,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC034",
+        "name": "Tapering Buttress, Gillercombe",
+        "distance_m": 119,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC035",
+        "name": "Tapering Buttress, Gillercombe (Right-Hand)",
+        "distance_m": 119,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC031",
+        "name": "Seathwaite Upper Slabs",
+        "distance_m": 587,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC046",
+        "name": "Grey Knotts",
+        "distance_m": 624,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC033",
+        "name": "Sourmilk Gill, Seathwaite",
+        "distance_m": 1093,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC002",
+        "name": "Base Brown from Taylor Gill Force",
+        "distance_m": 1683,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR009",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Gimmer Crag",
+    "region": "Langdale",
+    "latitude": 54.4531,
+    "longitude": -3.1153,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC209",
+        "name": "Loft Crag",
+        "distance_m": 21,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC229",
+        "name": "South East Gully, Gimmer",
+        "distance_m": 86,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC239",
+        "name": "Thorn Crag",
+        "distance_m": 314,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC231",
+        "name": "South West Face, Harrison Stickle",
+        "distance_m": 381,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC218",
+        "name": "Pike of Stickle Main Face",
+        "distance_m": 531,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC236",
+        "name": "The Grey Band, Pike of Stickle",
+        "distance_m": 531,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC195",
+        "name": "Gandalf Slab",
+        "distance_m": 579,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC212",
+        "name": "Merlin Slab",
+        "distance_m": 579,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR010",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Shepherd’s Crag",
+    "region": "Borrowdale",
+    "latitude": 54.5561,
+    "longitude": -3.1397,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC024",
+        "name": "Jackdaw Ridge, Shepherds Crag",
+        "distance_m": 114,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC247",
+        "name": "Ashness Gill",
+        "distance_m": 1551,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC025",
+        "name": "Nitting Haws",
+        "distance_m": 2376,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC016",
+        "name": "Gate Gill",
+        "distance_m": 2448,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC004",
+        "name": "Cat Gill",
+        "distance_m": 2656,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR011",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Wallowbarrow Crag",
+    "region": "Duddon",
+    "latitude": 54.3603,
+    "longitude": -3.1989,
+    "location_role": "Published approximate venue locator; not a route start or approach track",
+    "discipline": "trad",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "Not independently established here; use linked guide",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V229",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V229",
+        "url": "https://rockfax.digital/guide/lake-district-climbs-1084"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC154",
+        "name": "Hollin How and Basin Barrow",
+        "distance_m": 363,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC153",
+        "name": "Harter Fell by Brandy Crag",
+        "distance_m": 2173,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC086",
+        "name": "Crag Band Buttress",
+        "distance_m": 2259,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC127",
+        "name": "Throng Close Buttress",
+        "distance_m": 2320,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC125",
+        "name": "Tarn Beck",
+        "distance_m": 2377,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC131",
+        "name": "White Pike",
+        "distance_m": 2898,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC148",
+        "name": "Green Crag",
+        "distance_m": 2934,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC105",
+        "name": "Little Blake Rigg",
+        "distance_m": 2952,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Initial reference record only. Grade range, crag aspect, rock type and detailed approach remain unresearched here."
+  },
+  {
+    "id": "CR012",
+    "entity_type": "climbing_venue",
+    "schema_version": "2.0",
+    "country": "England",
+    "mountain_region": "Lake District",
+    "name": "Bowder Stone — approach parking locator",
+    "region": "Borrowdale",
+    "latitude": 54.54092882168922,
+    "longitude": -3.156120552131771,
+    "location_role": "NY253168 published approach CAR PARK; actual boulder position not independently established in this layer",
+    "discipline": "bouldering",
+    "broad_grade_range": null,
+    "rock_type": null,
+    "aspect": null,
+    "altitude_m": null,
+    "approach": "National Trust estimate about10min to the boulder; follow signed track, not a straight map connection",
+    "access": "Recheck BMC RAD/FRCC and local notices before travel. No current-season blanket clearance.",
+    "source_ids": [
+      "V231",
+      "V232",
+      "S35"
+    ],
+    "links": [
+      {
+        "label": "V231",
+        "url": "https://www.nationaltrust.org.uk/visit/lake-district/borrowdale-and-derwent-water/history-in-the-borrowdale-valley"
+      },
+      {
+        "label": "V232",
+        "url": "https://www.nationaltrust.org.uk/visit/lake-district/borrowdale-and-derwent-water/borger-dalr-geology-walk"
+      },
+      {
+        "label": "S35",
+        "url": "https://www.frcc.co.uk/bird-restrictions/"
+      }
+    ],
+    "nearby_scrambles": [
+      {
+        "scramble_id": "SC025",
+        "name": "Nitting Haws",
+        "distance_m": 600,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC016",
+        "name": "Gate Gill",
+        "distance_m": 608,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC024",
+        "name": "Jackdaw Ridge, Shepherds Crag",
+        "distance_m": 1887,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Rock climb"
+      },
+      {
+        "scramble_id": "SC061",
+        "name": "Pyramid Buttress, Eel Crags",
+        "distance_m": 2121,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC030",
+        "name": "Scaleclose Gill",
+        "distance_m": 2417,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      },
+      {
+        "scramble_id": "SC010",
+        "name": "Dale Head Pillar",
+        "distance_m": 2915,
+        "connection": "proximity only; intervening terrain unverified",
+        "record_type": "Scramble"
+      }
+    ],
+    "missing": [
+      "exact_entry",
+      "current_restrictions",
+      "route_topos"
+    ],
+    "notes": "Bouldering reference only; marker is explicitly the approach parking location. Woodland/geological SSSI context; follow local conservation notices. Grades and exact boulder coordinate unknown."
+  }
+]

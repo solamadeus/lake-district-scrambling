@@ -1,123 +1,903 @@
 [
   {
-    "path": "index.html",
-    "bytes": 3926
-  },
-  {
-    "path": "LICENSES.md",
-    "bytes": 2016
-  },
-  {
-    "path": "README.md",
-    "bytes": 381
+    "path": ".gitignore",
+    "bytes": 10
   },
   {
     "path": ".nojekyll",
     "bytes": 0
   },
   {
-    "path": ".gitignore",
-    "bytes": 10
-  },
-  {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
     "bytes": 5421
   },
   {
-    "path": "gpx/11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx",
-    "bytes": 88250
+    "path": "LICENSES.md",
+    "bytes": 2016
   },
   {
-    "path": "gpx/all_principal_circuits.zip",
-    "bytes": 263042
+    "path": "NEXT_CHAT_PROMPT.md",
+    "bytes": 4033
   },
   {
-    "path": "gpx/01e_Coniston_Old_Man_and_Dow_Crag_walking_bypass.gpx",
-    "bytes": 95332
+    "path": "PROJECT_STATUS.md",
+    "bytes": 4133
   },
   {
-    "path": "gpx/03c_Crinkle_Gill_published_loop_Grade_2.gpx",
-    "bytes": 33555
+    "path": "README.md",
+    "bytes": 1045
   },
   {
-    "path": "gpx/15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
-    "bytes": 86098
+    "path": "assets/Leaflet-LICENSE.txt",
+    "bytes": 1395
   },
   {
-    "path": "gpx/10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx",
-    "bytes": 57138
+    "path": "assets/atlas.css",
+    "bytes": 7343
   },
   {
-    "path": "gpx/03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx",
-    "bytes": 115042
+    "path": "assets/atlas.js",
+    "bytes": 19602
   },
   {
-    "path": "gpx/01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx",
-    "bytes": 109426
+    "path": "assets/climbing-v2.js",
+    "bytes": 2800
   },
   {
-    "path": "gpx/09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
-    "bytes": 105295
+    "path": "assets/discovery-v2.js",
+    "bytes": 5591
   },
   {
-    "path": "gpx/02e_Great_Gable_Breast_path_and_Beck_Head_walking_bypass.gpx",
-    "bytes": 83515
+    "path": "assets/dossiers-v2.js",
+    "bytes": 3348
   },
   {
-    "path": "gpx/06e_Green_Gable_and_Great_Gable_via_Gillercomb_walking_bypass.gpx",
-    "bytes": 79332
+    "path": "assets/leaflet.css",
+    "bytes": 14806
   },
   {
-    "path": "gpx/05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx",
-    "bytes": 67319
+    "path": "assets/leaflet.js",
+    "bytes": 147552
   },
   {
-    "path": "gpx/14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx",
-    "bytes": 78445
+    "path": "assets/multidirectional_relief.png",
+    "bytes": 199731
   },
   {
-    "path": "gpx/03e_Bowfell_via_The_Band_and_Rossett_Gill_walking_bypass.gpx",
-    "bytes": 106546
+    "path": "assets/planning-v2.js",
+    "bytes": 4898
   },
   {
-    "path": "gpx/08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx",
-    "bytes": 110588
+    "path": "assets/topo/-35_678.json",
+    "bytes": 18171
   },
   {
-    "path": "gpx/02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx",
-    "bytes": 83838
+    "path": "assets/topo/-35_679.json",
+    "bytes": 114705
   },
   {
-    "path": "gpx/13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx",
-    "bytes": 95460
+    "path": "assets/topo/-35_680.json",
+    "bytes": 169081
   },
   {
-    "path": "gpx/06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx",
-    "bytes": 84009
+    "path": "assets/topo/-35_681.json",
+    "bytes": 169003
   },
   {
-    "path": "gpx/07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx",
-    "bytes": 71701
+    "path": "assets/topo/-35_682.json",
+    "bytes": 57270
   },
   {
-    "path": "gpx/04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx",
-    "bytes": 117390
+    "path": "assets/topo/-35_683.json",
+    "bytes": 19495
   },
   {
-    "path": "gpx/12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx",
-    "bytes": 56148
+    "path": "assets/topo/-36_678.json",
+    "bytes": 61493
   },
   {
-    "path": "gpx/04e_Mosedale_western_approach_walking_bypass.gpx",
-    "bytes": 108879
+    "path": "assets/topo/-36_679.json",
+    "bytes": 876159
   },
   {
-    "path": "gpx/04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx",
-    "bytes": 110108
+    "path": "assets/topo/-36_680.json",
+    "bytes": 876624
+  },
+  {
+    "path": "assets/topo/-36_681.json",
+    "bytes": 849938
+  },
+  {
+    "path": "assets/topo/-36_682.json",
+    "bytes": 787412
+  },
+  {
+    "path": "assets/topo/-36_683.json",
+    "bytes": 145771
+  },
+  {
+    "path": "assets/topo/-37_678.json",
+    "bytes": 89480
+  },
+  {
+    "path": "assets/topo/-37_679.json",
+    "bytes": 1993876
+  },
+  {
+    "path": "assets/topo/-37_680.json",
+    "bytes": 1174234
+  },
+  {
+    "path": "assets/topo/-37_681.json",
+    "bytes": 1310333
+  },
+  {
+    "path": "assets/topo/-37_682.json",
+    "bytes": 712950
+  },
+  {
+    "path": "assets/topo/-37_683.json",
+    "bytes": 170732
+  },
+  {
+    "path": "assets/topo/-38_678.json",
+    "bytes": 91372
+  },
+  {
+    "path": "assets/topo/-38_679.json",
+    "bytes": 979609
+  },
+  {
+    "path": "assets/topo/-38_680.json",
+    "bytes": 1878834
+  },
+  {
+    "path": "assets/topo/-38_681.json",
+    "bytes": 1146031
+  },
+  {
+    "path": "assets/topo/-38_682.json",
+    "bytes": 597555
+  },
+  {
+    "path": "assets/topo/-38_683.json",
+    "bytes": 173582
+  },
+  {
+    "path": "assets/topo/-39_678.json",
+    "bytes": 104719
+  },
+  {
+    "path": "assets/topo/-39_679.json",
+    "bytes": 1284020
+  },
+  {
+    "path": "assets/topo/-39_680.json",
+    "bytes": 1602354
+  },
+  {
+    "path": "assets/topo/-39_681.json",
+    "bytes": 1011995
+  },
+  {
+    "path": "assets/topo/-39_682.json",
+    "bytes": 1389810
+  },
+  {
+    "path": "assets/topo/-39_683.json",
+    "bytes": 139271
+  },
+  {
+    "path": "assets/topo/-40_678.json",
+    "bytes": 95930
+  },
+  {
+    "path": "assets/topo/-40_679.json",
+    "bytes": 877998
+  },
+  {
+    "path": "assets/topo/-40_680.json",
+    "bytes": 1398052
+  },
+  {
+    "path": "assets/topo/-40_681.json",
+    "bytes": 1565532
+  },
+  {
+    "path": "assets/topo/-40_682.json",
+    "bytes": 2063228
+  },
+  {
+    "path": "assets/topo/-40_683.json",
+    "bytes": 243328
+  },
+  {
+    "path": "assets/topo/-41_678.json",
+    "bytes": 104779
+  },
+  {
+    "path": "assets/topo/-41_679.json",
+    "bytes": 797570
+  },
+  {
+    "path": "assets/topo/-41_680.json",
+    "bytes": 1336353
+  },
+  {
+    "path": "assets/topo/-41_681.json",
+    "bytes": 1388728
+  },
+  {
+    "path": "assets/topo/-41_682.json",
+    "bytes": 1072854
+  },
+  {
+    "path": "assets/topo/-41_683.json",
+    "bytes": 196257
+  },
+  {
+    "path": "assets/topo/-42_678.json",
+    "bytes": 60624
+  },
+  {
+    "path": "assets/topo/-42_679.json",
+    "bytes": 558817
+  },
+  {
+    "path": "assets/topo/-42_680.json",
+    "bytes": 933458
+  },
+  {
+    "path": "assets/topo/-42_681.json",
+    "bytes": 987818
+  },
+  {
+    "path": "assets/topo/-42_682.json",
+    "bytes": 963074
+  },
+  {
+    "path": "assets/topo/-42_683.json",
+    "bytes": 296763
+  },
+  {
+    "path": "assets/topo/-43_678.json",
+    "bytes": 21204
+  },
+  {
+    "path": "assets/topo/-43_679.json",
+    "bytes": 439877
+  },
+  {
+    "path": "assets/topo/-43_680.json",
+    "bytes": 402461
+  },
+  {
+    "path": "assets/topo/-43_681.json",
+    "bytes": 464174
+  },
+  {
+    "path": "assets/topo/-43_682.json",
+    "bytes": 529910
+  },
+  {
+    "path": "assets/topo/-43_683.json",
+    "bytes": 369323
+  },
+  {
+    "path": "assets/topo/-44_679.json",
+    "bytes": 112993
+  },
+  {
+    "path": "assets/topo/-44_680.json",
+    "bytes": 250649
+  },
+  {
+    "path": "assets/topo/-44_681.json",
+    "bytes": 280195
+  },
+  {
+    "path": "assets/topo/-44_682.json",
+    "bytes": 174553
+  },
+  {
+    "path": "assets/topo/-44_683.json",
+    "bytes": 142825
+  },
+  {
+    "path": "assets/topo/-45_682.json",
+    "bytes": 399
+  },
+  {
+    "path": "assets/topo/-45_683.json",
+    "bytes": 450
+  },
+  {
+    "path": "assets/topo/manifest.json",
+    "bytes": 3783
+  },
+  {
+    "path": "assets/topo/overview.json",
+    "bytes": 1557047
+  },
+  {
+    "path": "assets/topo_context.json",
+    "bytes": 19773014
+  },
+  {
+    "path": "assets/topo_contours.json",
+    "bytes": 14558179
+  },
+  {
+    "path": "assets/topography-v2.js",
+    "bytes": 4149
+  },
+  {
+    "path": "assets/weather-v2.js",
+    "bytes": 5405
+  },
+  {
+    "path": "data/access_checks.csv",
+    "bytes": 3434
+  },
+  {
+    "path": "data/atlas.js",
+    "bytes": 2656846
+  },
+  {
+    "path": "data/circuit_comparison.csv",
+    "bytes": 11893
+  },
+  {
+    "path": "data/circuit_comparison.md",
+    "bytes": 7764
+  },
+  {
+    "path": "data/circuit_scrambling_log.csv",
+    "bytes": 42618
+  },
+  {
+    "path": "data/circuits.json",
+    "bytes": 2098285
+  },
+  {
+    "path": "data/climbing_venues.json",
+    "bytes": 36682
+  },
+  {
+    "path": "data/connection_reviews.csv",
+    "bytes": 4566
   },
   {
     "path": "data/connections.json",
     "bytes": 48394
+  },
+  {
+    "path": "data/dossiers/SC001.json",
+    "bytes": 2991
+  },
+  {
+    "path": "data/dossiers/SC003.json",
+    "bytes": 3635
+  },
+  {
+    "path": "data/dossiers/SC004.json",
+    "bytes": 2358
+  },
+  {
+    "path": "data/dossiers/SC005.json",
+    "bytes": 3190
+  },
+  {
+    "path": "data/dossiers/SC006.json",
+    "bytes": 3164
+  },
+  {
+    "path": "data/dossiers/SC009.json",
+    "bytes": 3171
+  },
+  {
+    "path": "data/dossiers/SC011.json",
+    "bytes": 3166
+  },
+  {
+    "path": "data/dossiers/SC013.json",
+    "bytes": 3166
+  },
+  {
+    "path": "data/dossiers/SC016.json",
+    "bytes": 2512
+  },
+  {
+    "path": "data/dossiers/SC017.json",
+    "bytes": 3004
+  },
+  {
+    "path": "data/dossiers/SC027.json",
+    "bytes": 3338
+  },
+  {
+    "path": "data/dossiers/SC029.json",
+    "bytes": 3004
+  },
+  {
+    "path": "data/dossiers/SC033.json",
+    "bytes": 3528
+  },
+  {
+    "path": "data/dossiers/SC034.json",
+    "bytes": 3040
+  },
+  {
+    "path": "data/dossiers/SC035.json",
+    "bytes": 3040
+  },
+  {
+    "path": "data/dossiers/SC036.json",
+    "bytes": 3145
+  },
+  {
+    "path": "data/dossiers/SC037.json",
+    "bytes": 3181
+  },
+  {
+    "path": "data/dossiers/SC040.json",
+    "bytes": 3160
+  },
+  {
+    "path": "data/dossiers/SC045.json",
+    "bytes": 3161
+  },
+  {
+    "path": "data/dossiers/SC050.json",
+    "bytes": 2844
+  },
+  {
+    "path": "data/dossiers/SC055.json",
+    "bytes": 2706
+  },
+  {
+    "path": "data/dossiers/SC057.json",
+    "bytes": 3152
+  },
+  {
+    "path": "data/dossiers/SC060.json",
+    "bytes": 3320
+  },
+  {
+    "path": "data/dossiers/SC066.json",
+    "bytes": 3177
+  },
+  {
+    "path": "data/dossiers/SC067.json",
+    "bytes": 3149
+  },
+  {
+    "path": "data/dossiers/SC069.json",
+    "bytes": 2630
+  },
+  {
+    "path": "data/dossiers/SC071.json",
+    "bytes": 3167
+  },
+  {
+    "path": "data/dossiers/SC076.json",
+    "bytes": 3190
+  },
+  {
+    "path": "data/dossiers/SC078.json",
+    "bytes": 3420
+  },
+  {
+    "path": "data/dossiers/SC083.json",
+    "bytes": 3482
+  },
+  {
+    "path": "data/dossiers/SC086.json",
+    "bytes": 2837
+  },
+  {
+    "path": "data/dossiers/SC089.json",
+    "bytes": 3150
+  },
+  {
+    "path": "data/dossiers/SC090.json",
+    "bytes": 3147
+  },
+  {
+    "path": "data/dossiers/SC096.json",
+    "bytes": 2839
+  },
+  {
+    "path": "data/dossiers/SC099.json",
+    "bytes": 3447
+  },
+  {
+    "path": "data/dossiers/SC104.json",
+    "bytes": 3434
+  },
+  {
+    "path": "data/dossiers/SC105.json",
+    "bytes": 3379
+  },
+  {
+    "path": "data/dossiers/SC107.json",
+    "bytes": 3169
+  },
+  {
+    "path": "data/dossiers/SC108.json",
+    "bytes": 3169
+  },
+  {
+    "path": "data/dossiers/SC110.json",
+    "bytes": 3571
+  },
+  {
+    "path": "data/dossiers/SC117.json",
+    "bytes": 2990
+  },
+  {
+    "path": "data/dossiers/SC118.json",
+    "bytes": 3139
+  },
+  {
+    "path": "data/dossiers/SC125.json",
+    "bytes": 3316
+  },
+  {
+    "path": "data/dossiers/SC126.json",
+    "bytes": 3647
+  },
+  {
+    "path": "data/dossiers/SC127.json",
+    "bytes": 2838
+  },
+  {
+    "path": "data/dossiers/SC136.json",
+    "bytes": 3164
+  },
+  {
+    "path": "data/dossiers/SC138.json",
+    "bytes": 3513
+  },
+  {
+    "path": "data/dossiers/SC141.json",
+    "bytes": 3366
+  },
+  {
+    "path": "data/dossiers/SC142.json",
+    "bytes": 2683
+  },
+  {
+    "path": "data/dossiers/SC143.json",
+    "bytes": 3439
+  },
+  {
+    "path": "data/dossiers/SC144.json",
+    "bytes": 3110
+  },
+  {
+    "path": "data/dossiers/SC147.json",
+    "bytes": 3122
+  },
+  {
+    "path": "data/dossiers/SC148.json",
+    "bytes": 2528
+  },
+  {
+    "path": "data/dossiers/SC150.json",
+    "bytes": 3141
+  },
+  {
+    "path": "data/dossiers/SC153.json",
+    "bytes": 2524
+  },
+  {
+    "path": "data/dossiers/SC156.json",
+    "bytes": 3454
+  },
+  {
+    "path": "data/dossiers/SC157.json",
+    "bytes": 3124
+  },
+  {
+    "path": "data/dossiers/SC158.json",
+    "bytes": 2968
+  },
+  {
+    "path": "data/dossiers/SC159.json",
+    "bytes": 2535
+  },
+  {
+    "path": "data/dossiers/SC160.json",
+    "bytes": 3155
+  },
+  {
+    "path": "data/dossiers/SC163.json",
+    "bytes": 2828
+  },
+  {
+    "path": "data/dossiers/SC169.json",
+    "bytes": 2524
+  },
+  {
+    "path": "data/dossiers/SC170.json",
+    "bytes": 3493
+  },
+  {
+    "path": "data/dossiers/SC172.json",
+    "bytes": 3474
+  },
+  {
+    "path": "data/dossiers/SC173.json",
+    "bytes": 3163
+  },
+  {
+    "path": "data/dossiers/SC174.json",
+    "bytes": 3165
+  },
+  {
+    "path": "data/dossiers/SC175.json",
+    "bytes": 3164
+  },
+  {
+    "path": "data/dossiers/SC177.json",
+    "bytes": 3163
+  },
+  {
+    "path": "data/dossiers/SC178.json",
+    "bytes": 3163
+  },
+  {
+    "path": "data/dossiers/SC180.json",
+    "bytes": 3164
+  },
+  {
+    "path": "data/dossiers/SC183.json",
+    "bytes": 3143
+  },
+  {
+    "path": "data/dossiers/SC184.json",
+    "bytes": 3140
+  },
+  {
+    "path": "data/dossiers/SC185.json",
+    "bytes": 3170
+  },
+  {
+    "path": "data/dossiers/SC187.json",
+    "bytes": 3444
+  },
+  {
+    "path": "data/dossiers/SC188.json",
+    "bytes": 3471
+  },
+  {
+    "path": "data/dossiers/SC190.json",
+    "bytes": 3341
+  },
+  {
+    "path": "data/dossiers/SC201.json",
+    "bytes": 3224
+  },
+  {
+    "path": "data/dossiers/SC205.json",
+    "bytes": 3389
+  },
+  {
+    "path": "data/dossiers/SC207.json",
+    "bytes": 3797
+  },
+  {
+    "path": "data/dossiers/SC218.json",
+    "bytes": 3189
+  },
+  {
+    "path": "data/dossiers/SC231.json",
+    "bytes": 3510
+  },
+  {
+    "path": "data/dossiers/SC234.json",
+    "bytes": 3433
+  },
+  {
+    "path": "data/dossiers/SC235.json",
+    "bytes": 3477
+  },
+  {
+    "path": "data/dossiers/SC237.json",
+    "bytes": 3158
+  },
+  {
+    "path": "data/dossiers/SC238.json",
+    "bytes": 3188
+  },
+  {
+    "path": "data/dossiers/SC244.json",
+    "bytes": 3134
+  },
+  {
+    "path": "data/dossiers/SC247.json",
+    "bytes": 2380
+  },
+  {
+    "path": "data/dossiers/SC248.json",
+    "bytes": 2373
+  },
+  {
+    "path": "data/dossiers/SC249.json",
+    "bytes": 2530
+  },
+  {
+    "path": "data/dossiers/SC251.json",
+    "bytes": 3202
+  },
+  {
+    "path": "data/dossiers/SC257.json",
+    "bytes": 2680
+  },
+  {
+    "path": "data/dossiers/SC261.json",
+    "bytes": 3138
+  },
+  {
+    "path": "data/dossiers/SC264.json",
+    "bytes": 2528
+  },
+  {
+    "path": "data/dossiers/SC266.json",
+    "bytes": 2681
+  },
+  {
+    "path": "data/dossiers/SC274.json",
+    "bytes": 2824
+  },
+  {
+    "path": "data/dossiers/SC275.json",
+    "bytes": 3195
+  },
+  {
+    "path": "data/dossiers/SC278.json",
+    "bytes": 3238
+  },
+  {
+    "path": "data/dossiers/SC286.json",
+    "bytes": 2385
+  },
+  {
+    "path": "data/dossiers/SC288.json",
+    "bytes": 3207
+  },
+  {
+    "path": "data/dossiers/SC298.json",
+    "bytes": 3178
+  },
+  {
+    "path": "data/dossiers/SC301.json",
+    "bytes": 2373
+  },
+  {
+    "path": "data/dossiers/SC305.json",
+    "bytes": 2520
+  },
+  {
+    "path": "data/dossiers/SC306.json",
+    "bytes": 2684
+  },
+  {
+    "path": "data/dossiers/SC307.json",
+    "bytes": 2400
+  },
+  {
+    "path": "data/dossiers/SC309.json",
+    "bytes": 3366
+  },
+  {
+    "path": "data/dossiers/SC311.json",
+    "bytes": 2526
+  },
+  {
+    "path": "data/dossiers/SC313.json",
+    "bytes": 3536
+  },
+  {
+    "path": "data/dossiers/SC319.json",
+    "bytes": 3174
+  },
+  {
+    "path": "data/dossiers/SC329.json",
+    "bytes": 3364
+  },
+  {
+    "path": "data/dossiers/SC338.json",
+    "bytes": 2861
+  },
+  {
+    "path": "data/dossiers/SC343.json",
+    "bytes": 3492
+  },
+  {
+    "path": "data/dossiers/SC347.json",
+    "bytes": 3140
+  },
+  {
+    "path": "data/dossiers/SC349.json",
+    "bytes": 3194
+  },
+  {
+    "path": "data/dossiers/SC352.json",
+    "bytes": 3187
+  },
+  {
+    "path": "data/dossiers/SC353.json",
+    "bytes": 3043
+  },
+  {
+    "path": "data/dossiers/SC365.json",
+    "bytes": 3030
+  },
+  {
+    "path": "data/dossiers/SC366.json",
+    "bytes": 3138
+  },
+  {
+    "path": "data/dossiers/SC368.json",
+    "bytes": 3466
+  },
+  {
+    "path": "data/dossiers/SC370.json",
+    "bytes": 3168
+  },
+  {
+    "path": "data/dossiers/SC376.json",
+    "bytes": 2702
+  },
+  {
+    "path": "data/dossiers/SC380.json",
+    "bytes": 3180
+  },
+  {
+    "path": "data/dossiers/SC386.json",
+    "bytes": 3107
+  },
+  {
+    "path": "data/dossiers/SC387.json",
+    "bytes": 3272
+  },
+  {
+    "path": "data/dossiers/SC388.json",
+    "bytes": 3123
+  },
+  {
+    "path": "data/dossiers/SC389.json",
+    "bytes": 2897
+  },
+  {
+    "path": "data/priority_dossiers.json",
+    "bytes": 506468
+  },
+  {
+    "path": "data/regional_atlases.json",
+    "bytes": 1550
+  },
+  {
+    "path": "data/relief_bounds.json",
+    "bytes": 84
+  },
+  {
+    "path": "data/route_inventory_v2.csv",
+    "bytes": 13937
+  },
+  {
+    "path": "data/scramble_inventory.csv",
+    "bytes": 160022
+  },
+  {
+    "path": "data/scrambles.json",
+    "bytes": 558523
+  },
+  {
+    "path": "data/source_register.csv",
+    "bytes": 30847
   },
   {
     "path": "data/source_register.json",
@@ -128,84 +908,56 @@
     "bytes": 4874
   },
   {
-    "path": "data/scramble_inventory.csv",
-    "bytes": 122348
+    "path": "data/weather_places.json",
+    "bytes": 2036
   },
   {
-    "path": "data/source_register.csv",
-    "bytes": 16827
+    "path": "docs/AUDIT.md",
+    "bytes": 4170
   },
   {
-    "path": "data/scrambles.json",
-    "bytes": 426976
+    "path": "docs/CIRCUIT_PROPOSALS.md",
+    "bytes": 1990
   },
   {
-    "path": "data/circuits.json",
-    "bytes": 1871990
+    "path": "docs/CLIMBING_AND_GEOLOGY.md",
+    "bytes": 933
   },
   {
-    "path": "data/atlas.js",
-    "bytes": 2299004
+    "path": "docs/DATA_ARCHITECTURE.md",
+    "bytes": 2105
   },
   {
-    "path": "data/connection_reviews.csv",
-    "bytes": 4566
+    "path": "docs/Proposed_Komoot_Titles_and_Descriptions.md",
+    "bytes": 23529
   },
   {
-    "path": "data/access_checks.csv",
-    "bytes": 3434
+    "path": "docs/QA.md",
+    "bytes": 2821
   },
   {
-    "path": "data/circuit_comparison.csv",
-    "bytes": 11893
+    "path": "docs/REVIEW_GUIDE.md",
+    "bytes": 7164
   },
   {
-    "path": "data/relief_bounds.json",
-    "bytes": 84
+    "path": "docs/V1_NEXT_CHAT_PROMPT.md",
+    "bytes": 72290
   },
   {
-    "path": "data/file_manifest.json",
-    "bytes": 7948
+    "path": "docs/V1_PROJECT_STATUS.md",
+    "bytes": 6201
   },
   {
-    "path": "data/circuit_scrambling_log.csv",
-    "bytes": 42618
+    "path": "docs/V1_README.md",
+    "bytes": 381
   },
   {
-    "path": "data/circuit_comparison.md",
-    "bytes": 7764
+    "path": "docs/WEATHER_AND_PERSONAL_PLANNING.md",
+    "bytes": 1075
   },
   {
-    "path": "assets/leaflet.js",
-    "bytes": 147552
-  },
-  {
-    "path": "assets/topo_contours.json",
-    "bytes": 14558179
-  },
-  {
-    "path": "assets/topo_context.json",
-    "bytes": 19773014
-  },
-  {
-    "path": "assets/multidirectional_relief.png",
-    "bytes": 199731
-  },
-  {
-    "path": "assets/atlas.js",
-    "bytes": 19841
-  },
-  {
-    "path": "assets/leaflet.css",
-    "bytes": 14806
-  },
-  {
-    "path": "assets/Leaflet-LICENSE.txt",
-    "bytes": 1395
-  },
-  {
-    "path": "assets/atlas.css",
-    "bytes": 6507
+    "path": "downloads/All_30_Review_Field_Sheets.zip",
+    "bytes": 25218812
   },
   {
     "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
@@ -220,36 +972,24 @@
     "bytes": 85155921
   },
   {
-    "path": "downloads/circuits/13_Field_Circuit.pdf",
-    "bytes": 686300
+    "path": "downloads/Lake_District_V2_Review_Overview.pdf",
+    "bytes": 127971
   },
   {
-    "path": "downloads/circuits/12_Field_Circuit.pdf",
-    "bytes": 609004
+    "path": "downloads/circuits/01_Field_Circuit.pdf",
+    "bytes": 605090
   },
   {
-    "path": "downloads/circuits/11_Field_Circuit.pdf",
-    "bytes": 954542
+    "path": "downloads/circuits/02_Field_Circuit.pdf",
+    "bytes": 807998
   },
   {
-    "path": "downloads/circuits/14_Field_Circuit.pdf",
-    "bytes": 923479
+    "path": "downloads/circuits/03_Field_Circuit.pdf",
+    "bytes": 973815
   },
   {
-    "path": "downloads/circuits/08_Field_Circuit.pdf",
-    "bytes": 1477083
-  },
-  {
-    "path": "downloads/circuits/10_Field_Circuit.pdf",
-    "bytes": 616786
-  },
-  {
-    "path": "downloads/circuits/15_Field_Circuit.pdf",
-    "bytes": 1566102
-  },
-  {
-    "path": "downloads/circuits/09_Field_Circuit.pdf",
-    "bytes": 1567551
+    "path": "downloads/circuits/04_Field_Circuit.pdf",
+    "bytes": 1404199
   },
   {
     "path": "downloads/circuits/04b_Field_Circuit.pdf",
@@ -260,111 +1000,539 @@
     "bytes": 980984
   },
   {
-    "path": "downloads/circuits/01_Field_Circuit.pdf",
-    "bytes": 605090
-  },
-  {
-    "path": "downloads/circuits/04_Field_Circuit.pdf",
-    "bytes": 1404199
-  },
-  {
-    "path": "downloads/circuits/02_Field_Circuit.pdf",
-    "bytes": 807998
+    "path": "downloads/circuits/06_Field_Circuit.pdf",
+    "bytes": 1083585
   },
   {
     "path": "downloads/circuits/07_Field_Circuit.pdf",
     "bytes": 1165194
   },
   {
-    "path": "downloads/circuits/03_Field_Circuit.pdf",
-    "bytes": 973815
+    "path": "downloads/circuits/08_Field_Circuit.pdf",
+    "bytes": 1477083
   },
   {
-    "path": "downloads/circuits/06_Field_Circuit.pdf",
-    "bytes": 1083585
+    "path": "downloads/circuits/09_Field_Circuit.pdf",
+    "bytes": 1567551
   },
   {
-    "path": "downloads/reference_circuits/12_route_atlas.pdf",
-    "bytes": 5417474
+    "path": "downloads/circuits/10_Field_Circuit.pdf",
+    "bytes": 616786
+  },
+  {
+    "path": "downloads/circuits/11_Field_Circuit.pdf",
+    "bytes": 954542
+  },
+  {
+    "path": "downloads/circuits/12_Field_Circuit.pdf",
+    "bytes": 609004
+  },
+  {
+    "path": "downloads/circuits/13_Field_Circuit.pdf",
+    "bytes": 686300
+  },
+  {
+    "path": "downloads/circuits/14_Field_Circuit.pdf",
+    "bytes": 923479
+  },
+  {
+    "path": "downloads/circuits/15_Field_Circuit.pdf",
+    "bytes": 1566102
+  },
+  {
+    "path": "downloads/reference_circuits/01_route_atlas.pdf",
+    "bytes": 6020868
   },
   {
     "path": "downloads/reference_circuits/01e_backup_topographic.pdf",
     "bytes": 2327643
   },
   {
-    "path": "downloads/reference_circuits/04_route_atlas.pdf",
-    "bytes": 8491494
-  },
-  {
-    "path": "downloads/reference_circuits/03_route_atlas.pdf",
-    "bytes": 8787520
-  },
-  {
-    "path": "downloads/reference_circuits/15_route_atlas.pdf",
-    "bytes": 9277787
-  },
-  {
-    "path": "downloads/reference_circuits/06e_backup_topographic.pdf",
-    "bytes": 4049044
-  },
-  {
     "path": "downloads/reference_circuits/02_route_atlas.pdf",
     "bytes": 8430696
-  },
-  {
-    "path": "downloads/reference_circuits/14_route_atlas.pdf",
-    "bytes": 6119911
   },
   {
     "path": "downloads/reference_circuits/02e_backup_topographic.pdf",
     "bytes": 4045616
   },
   {
-    "path": "downloads/reference_circuits/13_route_atlas.pdf",
-    "bytes": 7277976
-  },
-  {
-    "path": "downloads/reference_circuits/05_route_atlas.pdf",
-    "bytes": 7205303
-  },
-  {
-    "path": "downloads/reference_circuits/04e_backup_topographic.pdf",
-    "bytes": 4975455
-  },
-  {
-    "path": "downloads/reference_circuits/11_route_atlas.pdf",
-    "bytes": 6485627
-  },
-  {
-    "path": "downloads/reference_circuits/04b_route_atlas.pdf",
-    "bytes": 8853207
-  },
-  {
-    "path": "downloads/reference_circuits/08_route_atlas.pdf",
-    "bytes": 7515897
-  },
-  {
-    "path": "downloads/reference_circuits/07_route_atlas.pdf",
-    "bytes": 8429271
-  },
-  {
-    "path": "downloads/reference_circuits/10_route_atlas.pdf",
-    "bytes": 3649313
-  },
-  {
-    "path": "downloads/reference_circuits/09_route_atlas.pdf",
-    "bytes": 9076942
+    "path": "downloads/reference_circuits/03_route_atlas.pdf",
+    "bytes": 8787520
   },
   {
     "path": "downloads/reference_circuits/03e_backup_topographic.pdf",
     "bytes": 3644823
   },
   {
+    "path": "downloads/reference_circuits/04_route_atlas.pdf",
+    "bytes": 8491494
+  },
+  {
+    "path": "downloads/reference_circuits/04b_route_atlas.pdf",
+    "bytes": 8853207
+  },
+  {
+    "path": "downloads/reference_circuits/04e_backup_topographic.pdf",
+    "bytes": 4975455
+  },
+  {
+    "path": "downloads/reference_circuits/05_route_atlas.pdf",
+    "bytes": 7205303
+  },
+  {
     "path": "downloads/reference_circuits/06_route_atlas.pdf",
     "bytes": 8822808
   },
   {
-    "path": "downloads/reference_circuits/01_route_atlas.pdf",
-    "bytes": 6020868
+    "path": "downloads/reference_circuits/06e_backup_topographic.pdf",
+    "bytes": 4049044
+  },
+  {
+    "path": "downloads/reference_circuits/07_route_atlas.pdf",
+    "bytes": 8429271
+  },
+  {
+    "path": "downloads/reference_circuits/08_route_atlas.pdf",
+    "bytes": 7515897
+  },
+  {
+    "path": "downloads/reference_circuits/09_route_atlas.pdf",
+    "bytes": 9076942
+  },
+  {
+    "path": "downloads/reference_circuits/10_route_atlas.pdf",
+    "bytes": 3649313
+  },
+  {
+    "path": "downloads/reference_circuits/11_route_atlas.pdf",
+    "bytes": 6485627
+  },
+  {
+    "path": "downloads/reference_circuits/12_route_atlas.pdf",
+    "bytes": 5417474
+  },
+  {
+    "path": "downloads/reference_circuits/13_route_atlas.pdf",
+    "bytes": 7277976
+  },
+  {
+    "path": "downloads/reference_circuits/14_route_atlas.pdf",
+    "bytes": 6119911
+  },
+  {
+    "path": "downloads/reference_circuits/15_route_atlas.pdf",
+    "bytes": 9277787
+  },
+  {
+    "path": "downloads/regions/Borrowdale_Review_Atlas.pdf",
+    "bytes": 3722973
+  },
+  {
+    "path": "downloads/regions/Buttermere_Ennerdale_Review_Atlas.pdf",
+    "bytes": 3461691
+  },
+  {
+    "path": "downloads/regions/Coniston_Fells_Review_Atlas.pdf",
+    "bytes": 4875970
+  },
+  {
+    "path": "downloads/regions/Eskdale_Review_Atlas.pdf",
+    "bytes": 4074542
+  },
+  {
+    "path": "downloads/regions/Langdale_Review_Atlas.pdf",
+    "bytes": 4900921
+  },
+  {
+    "path": "downloads/regions/Northern_and_eastern_fells_Review_Atlas.pdf",
+    "bytes": 2308631
+  },
+  {
+    "path": "downloads/regions/South_eastern_fells_Review_Atlas.pdf",
+    "bytes": 2457412
+  },
+  {
+    "path": "downloads/regions/Wasdale_Review_Atlas.pdf",
+    "bytes": 5276405
+  },
+  {
+    "path": "downloads/v2_circuits/16_Review_Field_Sheet.pdf",
+    "bytes": 887764
+  },
+  {
+    "path": "downloads/v2_circuits/17_Review_Field_Sheet.pdf",
+    "bytes": 1423711
+  },
+  {
+    "path": "downloads/v2_circuits/18_Review_Field_Sheet.pdf",
+    "bytes": 1150254
+  },
+  {
+    "path": "downloads/v2_circuits/19_Review_Field_Sheet.pdf",
+    "bytes": 1156049
+  },
+  {
+    "path": "downloads/v2_circuits/20_Review_Field_Sheet.pdf",
+    "bytes": 1476185
+  },
+  {
+    "path": "downloads/v2_circuits/21_Review_Field_Sheet.pdf",
+    "bytes": 796624
+  },
+  {
+    "path": "downloads/v2_circuits/22_Review_Field_Sheet.pdf",
+    "bytes": 1024522
+  },
+  {
+    "path": "downloads/v2_circuits/23_Review_Field_Sheet.pdf",
+    "bytes": 891707
+  },
+  {
+    "path": "downloads/v2_circuits/24_Review_Field_Sheet.pdf",
+    "bytes": 819349
+  },
+  {
+    "path": "downloads/v2_circuits/25_Review_Field_Sheet.pdf",
+    "bytes": 932965
+  },
+  {
+    "path": "downloads/v2_circuits/26_Review_Field_Sheet.pdf",
+    "bytes": 790139
+  },
+  {
+    "path": "downloads/v2_circuits/27_Review_Field_Sheet.pdf",
+    "bytes": 1023795
+  },
+  {
+    "path": "downloads/v2_circuits/28_Review_Field_Sheet.pdf",
+    "bytes": 942676
+  },
+  {
+    "path": "downloads/v2_circuits/29_Review_Field_Sheet.pdf",
+    "bytes": 939513
+  },
+  {
+    "path": "gpx/01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "bytes": 109426
+  },
+  {
+    "path": "gpx/01e_Coniston_Old_Man_and_Dow_Crag_walking_bypass.gpx",
+    "bytes": 95332
+  },
+  {
+    "path": "gpx/02_Great_Gable_and_the_Napes_PLANNING_WITH_GAPS.gpx",
+    "bytes": 83838
+  },
+  {
+    "path": "gpx/02e_Great_Gable_Breast_path_and_Beck_Head_walking_bypass.gpx",
+    "bytes": 83515
+  },
+  {
+    "path": "gpx/03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx",
+    "bytes": 115042
+  },
+  {
+    "path": "gpx/03c_Crinkle_Gill_published_loop_Grade_2.gpx",
+    "bytes": 33555
+  },
+  {
+    "path": "gpx/03e_Bowfell_via_The_Band_and_Rossett_Gill_walking_bypass.gpx",
+    "bytes": 106546
+  },
+  {
+    "path": "gpx/04_Mosedale_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "bytes": 110108
+  },
+  {
+    "path": "gpx/04b_Extended_Mosedale_Kirk_Fell_PLANNING_WITH_GAPS.gpx",
+    "bytes": 117390
+  },
+  {
+    "path": "gpx/04e_Mosedale_western_approach_walking_bypass.gpx",
+    "bytes": 108879
+  },
+  {
+    "path": "gpx/05_Deepdale_and_Greenhow_End_horseshoe_PLANNING_WITH_GAPS.gpx",
+    "bytes": 67319
+  },
+  {
+    "path": "gpx/06_Sourmilk_Gill_Rabbit_s_Trod_and_the_Gables_PLANNING_WITH_GAPS.gpx",
+    "bytes": 84009
+  },
+  {
+    "path": "gpx/06e_Green_Gable_and_Great_Gable_via_Gillercomb_walking_bypass.gpx",
+    "bytes": 79332
+  },
+  {
+    "path": "gpx/07_Cam_Crag_Ridge_and_Glaramara_PLANNING_WITH_GAPS.gpx",
+    "bytes": 71701
+  },
+  {
+    "path": "gpx/08_Pinnacle_Ridge_St_Sunday_Crag_and_Fairfield_PLANNING_WITH_GAPS.gpx",
+    "bytes": 110588
+  },
+  {
+    "path": "gpx/09_Esk_Gorge_Cam_Spout_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+    "bytes": 105295
+  },
+  {
+    "path": "gpx/10_Iron_Crag_Middle_Fell_and_Buckbarrow_PLANNING_WITH_GAPS.gpx",
+    "bytes": 57138
+  },
+  {
+    "path": "gpx/11_Church_Beck_Great_How_and_Wetherlam_PLANNING_WITH_GAPS.gpx",
+    "bytes": 88250
+  },
+  {
+    "path": "gpx/12_Seathwaite_Tarn_crags_and_Grey_Friar_PLANNING_WITH_GAPS.gpx",
+    "bytes": 56148
+  },
+  {
+    "path": "gpx/13_Dungeon_Ghyll_and_the_Langdale_Pikes_PLANNING_WITH_GAPS.gpx",
+    "bytes": 95460
+  },
+  {
+    "path": "gpx/14_Lorton_Gully_and_the_Grasmoor_ridge_PLANNING_WITH_GAPS.gpx",
+    "bytes": 78445
+  },
+  {
+    "path": "gpx/15_Lingcove_Beck_Thor_s_Buttress_and_Scafell_Pike_PLANNING_WITH_GAPS.gpx",
+    "bytes": 86098
+  },
+  {
+    "path": "gpx/17_Scrambling_Circuit_v2_DRAFT.gpx",
+    "bytes": 46843
+  },
+  {
+    "path": "gpx/18_Scrambling_Circuit_v2_DRAFT.gpx",
+    "bytes": 42266
+  },
+  {
+    "path": "gpx/19_Scrambling_Circuit_v2_DRAFT.gpx",
+    "bytes": 40095
+  },
+  {
+    "path": "gpx/20_Scrambling_Circuit_v2_DRAFT.gpx",
+    "bytes": 31061
+  },
+  {
+    "path": "gpx/21_Scrambling_Circuit_v2_DRAFT.gpx",
+    "bytes": 22063
+  },
+  {
+    "path": "gpx/22_Scrambling_Circuit_v2_DRAFT.gpx",
+    "bytes": 41956
+  },
+  {
+    "path": "gpx/all_principal_circuits.zip",
+    "bytes": 263042
+  },
+  {
+    "path": "gpx/v2_new_draft_circuits.zip",
+    "bytes": 32898
+  },
+  {
+    "path": "index.html",
+    "bytes": 6817
+  },
+  {
+    "path": "research/17_geometry_review.png",
+    "bytes": 410752
+  },
+  {
+    "path": "research/18_geometry_review.png",
+    "bytes": 296511
+  },
+  {
+    "path": "research/19_geometry_review.png",
+    "bytes": 305512
+  },
+  {
+    "path": "research/20_geometry_review.png",
+    "bytes": 329402
+  },
+  {
+    "path": "research/21_geometry_review.png",
+    "bytes": 192562
+  },
+  {
+    "path": "research/22_geometry_review.png",
+    "bytes": 336252
+  },
+  {
+    "path": "research/audit_summary.json",
+    "bytes": 554
+  },
+  {
+    "path": "research/circuit_decisions_evidence.csv",
+    "bytes": 5407
+  },
+  {
+    "path": "research/circuit_proposal_inventory.csv",
+    "bytes": 6288
+  },
+  {
+    "path": "research/climbing_evidence.csv",
+    "bytes": 1511
+  },
+  {
+    "path": "research/incomplete_records.csv",
+    "bytes": 22991
+  },
+  {
+    "path": "research/indicative_connection_review.csv",
+    "bytes": 2386
+  },
+  {
+    "path": "research/new_circuit_proposals.json",
+    "bytes": 226296
+  },
+  {
+    "path": "research/new_gpx_manifest.csv",
+    "bytes": 1220
+  },
+  {
+    "path": "research/pdf_layout_checks.json",
+    "bytes": 2536
+  },
+  {
+    "path": "research/pdf_page_checks.csv",
+    "bytes": 5691
+  },
+  {
+    "path": "research/priority_record_research_queue.csv",
+    "bytes": 24719
+  },
+  {
+    "path": "research/regional_coverage.csv",
+    "bytes": 1784
+  },
+  {
+    "path": "research/release_hashes.csv",
+    "bytes": 39691
+  },
+  {
+    "path": "research/route_evidence_register.csv",
+    "bytes": 3856
+  },
+  {
+    "path": "research/route_geometry_issues.csv",
+    "bytes": 640
+  },
+  {
+    "path": "research/shared_grid_review.csv",
+    "bytes": 6173
+  },
+  {
+    "path": "research/source_register_v2.csv",
+    "bytes": 12010
+  },
+  {
+    "path": "research/stage_c_summary.json",
+    "bytes": 193
+  },
+  {
+    "path": "research/topography_performance.json",
+    "bytes": 334
+  },
+  {
+    "path": "research/v2_asset_versions.py",
+    "bytes": 481
+  },
+  {
+    "path": "research/v2_audit.py",
+    "bytes": 12259
+  },
+  {
+    "path": "research/v2_build_routes.py",
+    "bytes": 25477
+  },
+  {
+    "path": "research/v2_checkpoint.py",
+    "bytes": 5060
+  },
+  {
+    "path": "research/v2_consistency.py",
+    "bytes": 3085
+  },
+  {
+    "path": "research/v2_enrich.py",
+    "bytes": 21490
+  },
+  {
+    "path": "research/v2_field_sheets.py",
+    "bytes": 16214
+  },
+  {
+    "path": "research/v2_fill_log_facts.py",
+    "bytes": 1255
+  },
+  {
+    "path": "research/v2_final_data.py",
+    "bytes": 1814
+  },
+  {
+    "path": "research/v2_geometry_review.py",
+    "bytes": 2742
+  },
+  {
+    "path": "research/v2_last_fixes.py",
+    "bytes": 2644
+  },
+  {
+    "path": "research/v2_package.py",
+    "bytes": 2358
+  },
+  {
+    "path": "research/v2_patch_preview.py",
+    "bytes": 4759
+  },
+  {
+    "path": "research/v2_prepare_review.py",
+    "bytes": 7192
+  },
+  {
+    "path": "research/v2_reduce_overview.py",
+    "bytes": 939
+  },
+  {
+    "path": "research/v2_refine_release.py",
+    "bytes": 2562
+  },
+  {
+    "path": "research/v2_render_review.py",
+    "bytes": 911
+  },
+  {
+    "path": "research/v2_review_docs.py",
+    "bytes": 15036
+  },
+  {
+    "path": "research/v2_stage_d.py",
+    "bytes": 3907
+  },
+  {
+    "path": "research/v2_stage_e.py",
+    "bytes": 7346
+  },
+  {
+    "path": "research/v2_stage_f.py",
+    "bytes": 3939
+  },
+  {
+    "path": "research/v2_tile_topo.py",
+    "bytes": 2361
+  },
+  {
+    "path": "research/v2_validate.py",
+    "bytes": 7096
+  },
+  {
+    "path": "research/validation_checks.json",
+    "bytes": 70567
+  },
+  {
+    "path": "research/walking_leg_review.json",
+    "bytes": 78645
   }
 ]

@@ -1,0 +1,5 @@
+# Weather and personal planning
+
+MWIS, Met Office and LDNPA Weatherline remain the mountain forecast/observation references. Optional Open-Meteo gridded point comparisons load only on request, cache for30min in page memory, show retrieval/valid times in UTC and provider grid elevation. Requests use public named places, no device GPS. Winds/gusts are10m above model terrain, not measured summit winds; temperature downscaling is not proof of realistic ridge wind. Null values remain unavailable. Sunrise/sunset are astronomical and ignore mountain horizons. No rock-drying, shelter or route suitability score. No stale forecast is silently substituted after failure. Free API terms checked for non-commercial use; no paid features/account.
+
+Favourites/todo/completed/compare are stored under lakeDistrictAtlas.planning.v2 in this browser. No backend. Shared links contain objective IDs only, not personal flags. JSON export preserves flags for backup; importing/merging backups and cross-device sync are not implemented. Shared selection opens without changing local flags.

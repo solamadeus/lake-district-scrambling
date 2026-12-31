@@ -1,0 +1,11 @@
+{
+  "original_topography_bytes": 34331193,
+  "overview_bytes": 1557047,
+  "manifest_bytes": 3783,
+  "detail_tile_count": 61,
+  "max_detail_tile_bytes": 2063228,
+  "detail_zoom_threshold": 12,
+  "low_data_option": "Overview only at all zoom levels; no detailed tiles",
+  "overview_features": 3512,
+  "initial_reduction_percent": 95.5
+}

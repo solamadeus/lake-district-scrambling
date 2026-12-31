@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Helvellyn",
+    "role": "summit",
+    "latitude": 54.52697,
+    "longitude": -3.01754,
+    "locator_dem_m": 940,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Scafell Pike",
+    "role": "summit",
+    "latitude": 54.45426,
+    "longitude": -3.21165,
+    "locator_dem_m": 974,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Blencathra",
+    "role": "summit",
+    "latitude": 54.63998,
+    "longitude": -3.04972,
+    "locator_dem_m": 864,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Old Man of Coniston",
+    "role": "summit",
+    "latitude": 54.37065,
+    "longitude": -3.12145,
+    "locator_dem_m": 800,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Great Gable",
+    "role": "summit",
+    "latitude": 54.48207,
+    "longitude": -3.21921,
+    "locator_dem_m": 894,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Coniston",
+    "role": "valley",
+    "latitude": 54.36893,
+    "longitude": -3.07554,
+    "locator_dem_m": 56,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Buttermere",
+    "role": "valley",
+    "latitude": 54.54093,
+    "longitude": -3.27624,
+    "locator_dem_m": 114,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Glenridding",
+    "role": "valley",
+    "latitude": 54.54429,
+    "longitude": -2.94988,
+    "locator_dem_m": 156,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Keswick",
+    "role": "valley",
+    "latitude": 54.60098,
+    "longitude": -3.13758,
+    "locator_dem_m": 82,
+    "source": "Existing OS/OSM named context; not device position"
+  },
+  {
+    "name": "Threlkeld",
+    "role": "valley",
+    "latitude": 54.61902,
+    "longitude": -3.05213,
+    "locator_dem_m": 152,
+    "source": "Existing OS/OSM named context; not device position"
+  }
+]
