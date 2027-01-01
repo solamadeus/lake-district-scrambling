@@ -1,3 +1,7 @@
+## Discovery and departure comparison /1January2027
+
+Adds six compact presets and a closed-access archive toggle;29 active-discovery entries by default, all30 retained. Desktop/phone cards and map tooltips show GPX availability/access. Adds per-circuit daylight comparison to local/shared planning selections with adjustable UK departure/reserve, duration/nominal finish ranges and explicit limits. Phone results use stacked cards. Existing maps, data, files and personal flags preserved. Weather release831d925 is live; successful Pages run53209420521 and actual8/8 public forecasts verified.
+
 ## Regional weather /1January2027
 
 Adds independent eight-area upper/valley comparison, seven forecast dates, sunset-based tomorrow default, UK civil timestamps, hourly graphs/readings, model24/48h rainfall context and radar/gauge links. Bounded deduplicated requests,20-minute session cache, manual refresh and per-point failure recovery. Adds route03 reference points only. Provider elevation/retrieval/limits and attribution displayed once per group. Phone table overflow contained. Tests cover clock changes, missing values, partial results and caching. Existing maps, route geometry, PDFs, GPXs and personal Komoot data unchanged.

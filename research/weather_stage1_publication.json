@@ -1,0 +1,8 @@
+{
+  "state": "Published and actual public regional forecasts verified",
+  "tested_commit": "831d92530a038dd42f2da55baaefd1f03db4b165",
+  "pages_run": "https://github.com/solamadeus/lake-district-scrambling/actions/runs/53209420521",
+  "conclusion": "success",
+  "browser": "Public #weather opens independently and8/8 reference forecasts loaded. Verified2027-01-01.",
+  "preservation": "All115 prior combined CSV references retained plus4 weather references;119 total. GPXs, PDFs, route geometry and personal Komoot unchanged."
+}

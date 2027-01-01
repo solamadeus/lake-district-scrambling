@@ -1,0 +1,31 @@
+{
+  "stage": 2,
+  "state": "Local QA passed; publication pending",
+  "baseline": "831d925",
+  "browser": [
+    "default29active/30retained",
+    "archive restores closed card and map entry",
+    "toggleoff hides closed entry",
+    "Short andClassicG1 andGrades2\u20133 presets",
+    "desktop GPXavailability cards",
+    "shared selection21/03 direct link",
+    "real per-point daylight",
+    "tomorrow at sunset",
+    "09:00 departure recalculation",
+    "390phone stacked daylight cards",
+    "844landscape no overflow",
+    "1280desktop restoration",
+    "no console errors",
+    "viewport reset"
+  ],
+  "tests": [
+    "tests/weather_core.cjs",
+    "tests/weather_transport.cjs",
+    "tests/discovery_planning.cjs",
+    "tests/preservation.py"
+  ],
+  "personal_flags_changed": false,
+  "personal_komoot_changes": 0,
+  "purchases": 0,
+  "gpx_pdf_geometry_changes": 0
+}

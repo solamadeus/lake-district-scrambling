@@ -1,3 +1,13 @@
+# Current continuation /1January2027
+
+Weather release831d925 published successfully (Pages53209420521); actual public #weather loaded8/8 forecasts. Discovery/daylight batch locally tested and awaiting publication. Read docs/DISCOVERY_AND_DAYLIGHT.md and research/stage2_validation.json. New tests are in tests/; all pass. Existing design/maps/desktop and Browse/Map/Route kept. No personal flags mutated during QA.
+
+Completed Stage1: independent eight-region upper/valley weather;7dates; tomorrow at sunset; UK DST; hourly graphs; model24/48h rainfall/radar; cache/failure/partial handling; route03weatherpoints; terms/attribution. Completed Stage2: six defined presets, archive toggle/default29 active entries, availability cards/tooltips, on-request departure/daylight comparison with duration ranges and phone cards. All30 IDs/23 available GPXs/389records/125dossiers preserved.119 combined source entries, all115prior entries intact. No geometry/GPX/PDF/Komoot URL changes.
+
+Next: commit/publish Stage2, verify actual Pages. Then Stage3 evidence on25–29 and six longest original gaps; Stage4 enrich106 factual scaffolds/125priority dossiers; Stage5 practical offline/PWA, backup/restore and optional summit linking. Continue in this order until near compute limit; checkpoint every successful batch. Existing licensed terrain/path data must be reused; do not rerun one-time mutation/revision scripts or rebuild databases. No personal Komoot changes, paid services, invented climbing geometry or unrelated repository work. Latest authority:e6266ab4-0334-4845-87d5-21fd32df72cb.
+
+Older checkpoint follows for provenance; latest block takes precedence.
+
 # Current autonomous continuation /1January2027
 
 Stage1 weather local QA passed; publication pending. Added eight-area regional comparison independent of circuit,7 forecast dates, UK civil time/DST, tomorrow at sunset, hourly graphs/readings, provider elevation/retrieval, recent model24/48h rainfall context, radar/gauge links,20min session cache, bounded/deduplicated requests and partial-failure recovery. Route03 weatherpoints additive only. Source register119entries;389records/125dossiers/30plans/23active principal GPXs unchanged. All geometry/GPX/PDF/Komoot links preserved.

@@ -1,0 +1,18 @@
+const A=require('node:assert/strict'),D=require('../assets/discovery-core.js'),P=require('../assets/planning-core.js'),W=require('../assets/weather-core.js'),routes=require('../data/circuits.json'),records=require('../data/scrambles.json');
+const route=id=>routes.find(r=>r.id===id),epoch=s=>Date.parse(s)/1000;
+A(D.closed(route('11')));A(!D.closed(route('01')));
+A(D.preset(route('21'),'short'));A(!D.preset(route('18'),'short'));A(!D.preset({hours:'unknown'},'short'));
+A(!D.preset(route('05'),'grades23'));A(!D.preset(route('26'),'grades23'));A(D.preset(route('03'),'grades23'));A(!D.preset({grade:'VD',is_rock_climb:true},'grades23'));
+A(D.preset(route('01'),'multiple'));A(!D.preset(route('21'),'multiple'));
+A(D.preset(route('01'),'confidence'));A(!D.preset(route('15'),'confidence'));A(!D.preset(route('25'),'confidence'));
+A(!D.preset({source_confidence:'High',coordinate_issue:'error'},'confidence'));A(D.preset(route('03'),'gill',records));
+A.deepEqual(P.localEpochs('2027-07-01','08:00'),[epoch('2027-07-01T07:00Z')]);
+A.equal(P.localEpochs('2027-03-28','01:30').length,0);A.equal(P.localEpochs('2027-10-31','01:30').length,2);A.equal(P.localEpochs('2027-01-01','25:00').length,0);
+let sun={rise:epoch('2027-07-01T04:00Z'),set:epoch('2027-07-01T20:00Z')},departure=epoch('2027-07-01T07:00Z');
+A.equal(P.daylight('3–5',departure,sun).status,'Both estimate endpoints within the window');
+A.equal(P.daylight('11–14',departure,sun).status,'Only the lower estimate endpoint within the window');
+A.equal(P.daylight('13–15',departure,sun).status,'Both estimate endpoints beyond the window');
+A.equal(P.daylight('2–3',sun.rise-3600,sun).status,'Departure before sunrise');A.equal(P.daylight('2–3',sun.set,sun).available,0);
+A.equal(P.daylight('unknown',departure,sun),null);A.equal(P.daylight('3–5',departure,{}),null);
+A.equal(P.daylight('3–5',departure,sun,30).available,12.5);A.equal(W.clock(P.daylight('3–5',departure,sun).end[0]).slice(0,5),'11:00');
+console.log('PASS discovery definitions, closure state, unknowns, grade variants, mapped evidence, UK departure/DST, duration endpoints and reserve/daylight calculations');
