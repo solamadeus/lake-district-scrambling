@@ -1,0 +1,23 @@
+{
+  "prepared_at_utc": "2026-12-31T09:46:16.792500+00:00",
+  "state": "Validated two-circuit release; publication pending",
+  "baseline_live_commit": "1b6cfc5",
+  "validation": "research/two_ridge_circuits_validation.json",
+  "checks_passed": 588,
+  "new_principal_gpxs": [
+    "23",
+    "24"
+  ],
+  "current_available_principal_gpxs": 23,
+  "map_only_remaining": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "29"
+  ],
+  "sources": 115,
+  "personal_komoot_mutations": 0,
+  "third_party_gpx_copied": false,
+  "purchases": 0
+}

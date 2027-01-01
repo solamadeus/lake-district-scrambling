@@ -1,6 +1,6 @@
 {
   "prepared_at_utc": "2026-12-31T09:31:42.454910+00:00",
-  "state": "Validated route-evidence release, publication pending",
+  "state": "Published; actual live UI and downloads verified",
   "baseline_live_commit": "4ff4cff",
   "validation": "research/route_review_validation.json",
   "checks_passed": 415,
@@ -9,5 +9,10 @@
   "sources": 107,
   "personal_komoot_mutations": 0,
   "purchases": 0,
-  "remaining": "Verify actual live release, then map-only Fleetwith/Steel/Wetherlam and remaining long-gap boundaries."
+  "remaining": "Verify actual live release, then map-only Fleetwith/Steel/Wetherlam and remaining long-gap boundaries.",
+  "published_commit": "1b6cfc5d4624f075ae191782dea2bba1d2339790",
+  "deployment_run": "https://github.com/solamadeus/lake-district-scrambling/actions/runs/52940245339",
+  "deployment_conclusion": "success",
+  "live_verified_at_utc": "2026-12-31T09:46:16.792500+00:00",
+  "live_ui": "Actual route17 shows9\u201311km/1000\u20131200m/6\u20139h, revised current GPX/PDF links and geometry summary."
 }

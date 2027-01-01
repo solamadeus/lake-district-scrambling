@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-12-31T09:35:53.363050+00:00",
+  "previous_availability": "Map and notes \u2014 no complete GPX",
+  "new_availability": "Planning GPX \u2014 approximate ridge corridor",
+  "gpx": "gpx/24_Scramble_Fleetwith_Edge_Grade_1_Planning.gpx",
+  "geometry_summary": {
+    "supported_km": 4.81,
+    "indicative_km": 1.21,
+    "longest_indicative_m": 1191,
+    "unresolved_sections": 3,
+    "sources": [
+      "S36",
+      "V210",
+      "V212",
+      "V253",
+      "V254",
+      "V255"
+    ],
+    "basis": "BNG lengths along stored geometry. Dashed Fleetwith Edge follows a licensed mapped footway corridor; this is not a trace of climbing moves or field verification. Indicative distance is not technical scramble length.",
+    "gpx_limit": "Exact hands-on boundaries, technical variants, technical-only gain/time and a guidebook page are not independently established. Grade1 is source-dependent: other descriptions call this steep walking with minor scrambling. No climbing line or technical profile is asserted."
+  },
+  "walking_osm_way_ids": [
+    [
+      31540499,
+      236121847,
+      492526957,
+      864132258,
+      1207715480
+    ],
+    [
+      56018756,
+      222005051,
+      291812652,
+      324588309,
+      516184734,
+      516184736
+    ],
+    [
+      31540499,
+      112012067,
+      236121847,
+      516184736,
+      864132258,
+      1188317080
+    ]
+  ],
+  "ridge_osm_way": 112012421,
+  "ridge_nodes": 173,
+  "long_connection_review": "The1.19km dashed ridge section follows the named OSM Fleetwith Edge public footway, not a straight connection across terrain. Independent descriptions match the Gatesgarth/Low Raven Crag ascent and summit. Walking returns via Dubs and the documented north side of Warnscale Beck. The entry is a mapped corridor endpoint, not the first hands-on move; the inconsistent secondaryNY205140 locator is not adopted.",
+  "mapped_total_km": 6.02,
+  "public_example": {
+    "url": "https://www.komoot.com/smarttour/704789",
+    "title": "Public longer Fleetwith/Haystacks example",
+    "scope": "Waypoint/highlight description supports the Fleetwith objective; includes Innominate Tarn/Scarth Gap. Exact geometry not verified or copied; no personal route saved."
+  },
+  "personal_komoot_mutations": 0,
+  "third_party_gpx_copied": false,
+  "original_map_only_record_preserved_in_git": true
+}

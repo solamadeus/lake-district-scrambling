@@ -1,7 +1,7 @@
 [
   {
     "path": "CHANGELOG.md",
-    "bytes": 4211
+    "bytes": 7371
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -13,11 +13,11 @@
   },
   {
     "path": "NEXT_CHAT_PROMPT.md",
-    "bytes": 8439
+    "bytes": 11599
   },
   {
     "path": "PROJECT_STATUS.md",
-    "bytes": 8146
+    "bytes": 11306
   },
   {
     "path": "README.md",
@@ -33,7 +33,7 @@
   },
   {
     "path": "assets/atlas.js",
-    "bytes": 20982
+    "bytes": 20984
   },
   {
     "path": "assets/climbing-v2.js",
@@ -41,7 +41,7 @@
   },
   {
     "path": "assets/discovery-v2.js",
-    "bytes": 10836
+    "bytes": 10865
   },
   {
     "path": "assets/dossiers-v2.js",
@@ -337,7 +337,7 @@
   },
   {
     "path": "data/atlas.js",
-    "bytes": 2697931
+    "bytes": 2751836
   },
   {
     "path": "data/circuit_comparison.csv",
@@ -353,7 +353,7 @@
   },
   {
     "path": "data/circuits.json",
-    "bytes": 2138771
+    "bytes": 2192676
   },
   {
     "path": "data/climbing_venues.json",
@@ -857,23 +857,23 @@
   },
   {
     "path": "data/dossiers/SC387.json",
-    "bytes": 3272
+    "bytes": 4006
   },
   {
     "path": "data/dossiers/SC388.json",
-    "bytes": 3123
+    "bytes": 3897
   },
   {
     "path": "data/dossiers/SC389.json",
-    "bytes": 2897
+    "bytes": 3831
   },
   {
     "path": "data/file_manifest.json",
-    "bytes": 29761
+    "bytes": 30781
   },
   {
     "path": "data/priority_dossiers.json",
-    "bytes": 389805
+    "bytes": 392247
   },
   {
     "path": "data/regional_atlases.json",
@@ -885,7 +885,7 @@
   },
   {
     "path": "data/route_inventory_v2.csv",
-    "bytes": 16866
+    "bytes": 17187
   },
   {
     "path": "data/scramble_inventory.csv",
@@ -897,7 +897,7 @@
   },
   {
     "path": "data/source_register.csv",
-    "bytes": 36937
+    "bytes": 40819
   },
   {
     "path": "data/source_register.json",
@@ -917,7 +917,7 @@
   },
   {
     "path": "docs/CIRCUIT_PROPOSALS.md",
-    "bytes": 8824
+    "bytes": 9168
   },
   {
     "path": "docs/CLIMBING_AND_GEOLOGY.md",
@@ -957,7 +957,7 @@
   },
   {
     "path": "downloads/All_30_Review_Field_Sheets.zip",
-    "bytes": 25181138
+    "bytes": 25636699
   },
   {
     "path": "downloads/Geometry_Review_Update.pdf",
@@ -977,7 +977,7 @@
   },
   {
     "path": "downloads/Lake_District_V2_Review_Overview.pdf",
-    "bytes": 893287
+    "bytes": 895615
   },
   {
     "path": "downloads/access/11_Access_Updated_Field_Sheet.pdf",
@@ -1137,11 +1137,11 @@
   },
   {
     "path": "downloads/regions/Buttermere_Ennerdale_Review_Atlas.pdf",
-    "bytes": 3461635
+    "bytes": 3736048
   },
   {
     "path": "downloads/regions/Coniston_Fells_Review_Atlas.pdf",
-    "bytes": 4877452
+    "bytes": 5170462
   },
   {
     "path": "downloads/regions/Eskdale_Review_Atlas.pdf",
@@ -1200,8 +1200,16 @@
     "bytes": 891681
   },
   {
+    "path": "downloads/v2_circuits/23_Reviewed_Field_Sheet_v3.pdf",
+    "bytes": 1182744
+  },
+  {
     "path": "downloads/v2_circuits/24_Review_Field_Sheet.pdf",
     "bytes": 819320
+  },
+  {
+    "path": "downloads/v2_circuits/24_Reviewed_Field_Sheet_v3.pdf",
+    "bytes": 1094087
   },
   {
     "path": "downloads/v2_circuits/25_Review_Field_Sheet.pdf",
@@ -1340,8 +1348,16 @@
     "bytes": 41956
   },
   {
+    "path": "gpx/23_Scramble_Steel_Edge_Wetherlam_Edge_Grade_1_Planning.gpx",
+    "bytes": 48312
+  },
+  {
+    "path": "gpx/24_Scramble_Fleetwith_Edge_Grade_1_Planning.gpx",
+    "bytes": 45500
+  },
+  {
     "path": "gpx/Available_Planning_Circuit_GPXs.zip",
-    "bytes": 280058
+    "bytes": 294011
   },
   {
     "path": "gpx/all_principal_circuits.zip",
@@ -1349,7 +1365,7 @@
   },
   {
     "path": "gpx/v2_new_draft_circuits.zip",
-    "bytes": 33281
+    "bytes": 47234
   },
   {
     "path": "index.html",
@@ -1418,6 +1434,14 @@
   {
     "path": "research/current_indicative_connections.csv",
     "bytes": 13697
+  },
+  {
+    "path": "research/fleetwith_revision.json",
+    "bytes": 2353
+  },
+  {
+    "path": "research/fleetwith_validation.json",
+    "bytes": 16122
   },
   {
     "path": "research/geometry_audit_phase2.json",
@@ -1512,8 +1536,12 @@
     "bytes": 640
   },
   {
+    "path": "research/route_review_live_http_validation.json",
+    "bytes": 3057
+  },
+  {
     "path": "research/route_review_publication_report.json",
-    "bytes": 531
+    "bytes": 922
   },
   {
     "path": "research/route_review_validation.json",
@@ -1529,7 +1557,7 @@
   },
   {
     "path": "research/source_register_v2.csv",
-    "bytes": 17346
+    "bytes": 20836
   },
   {
     "path": "research/stage_c_summary.json",
@@ -1538,6 +1566,14 @@
   {
     "path": "research/topography_performance.json",
     "bytes": 334
+  },
+  {
+    "path": "research/two_circuit_publication_report.json",
+    "bytes": 525
+  },
+  {
+    "path": "research/two_ridge_circuits_validation.json",
+    "bytes": 24343
   },
   {
     "path": "research/v2_asset_versions.py",
@@ -1642,5 +1678,9 @@
   {
     "path": "research/walking_leg_review.json",
     "bytes": 78645
+  },
+  {
+    "path": "research/wetherlam_revision.json",
+    "bytes": 2054
   }
 ]

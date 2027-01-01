@@ -1,5 +1,20 @@
 # Lake District Atlas - autonomous publication checkpoint
 
+## Two additional principal planning GPXs / 31 December 2026
+
+Blencathra evidence release1b6cfc5 is published: Pages run52940245339 succeeded; actual live route17 metrics/actions and11 public data/download files were checked byte-for-byte. The earlier Church Beck access correction4ff4cff remains live and retained.
+
+Circuits23 and24 now have one complete planning GPX each.23 follows the independently described Steel Edge ascent / Wetherlam Edge descent, with mapped walking approach, upper shoulder and Birk Fell/Dry Cove continuation. Technical ridge connections remain indicative between published/named landmarks; no hands-on line or technical profile invented.24 retains the173-node licensed Fleetwith Edge footway only as a dashed approximate ridge corridor and returns via Dubs/north-side Warnscale. The public Komoot example is a longer Haystacks/Scarth Gap outing; its geometry was not copied and no personal account was changed.
+
+Current inventory:30 principal entries,23 currently available principal planning GPXs,1 historical closed-access circuit11,1 public-example-only entry16,5 map-only proposals25–29. Eight additional planning GPXs17–24 sit alongside the retained original circuits. All original GPX files and detailed/compact atlases remain unchanged. Current30-field-sheetZIP, geographical overview, Coniston and Buttermere regional companions use the updated sheets.23:7–9km/650–800m/4–6h;24:6–8km/550–700m/3–5h are planning ranges, not measured complete totals. Original catalogue records remain unchanged;115 unique source-register entries,389 records,125 dossiers with19 source syntheses and106 scaffolds.
+
+588 checks passed: original GPX/PDF bytes, GPX1.1 schema, one track per day, role-labelled segments, no technical elevations, mapped-edge integrity/access flags, explicit ascent/descent direction, anchor continuity, walking-only profiles,23/8 GPX collection counts and CRC,30-sheetZIP, absolute PDF links and retained Church closure notice. Both new two-page sheets were visually inspected. Browser preview verified metrics, current GPX/PDF actions and keyboard map selection. All-circuits fitting now stops any in-progress zoom so rapid return to overview is reliable. Mobile/public release verification follows commit/push.
+
+Next highest-value work: evidence review of map-only25 Warnscale,26 Sourmilk/HighStile,27 Pisgah,28 CocklyPike and29 IllCragSE; preserve their unknown boundaries and climbing distinctions. Revisit original Coniston/Gable/Cam/Jack’s/Tarn logs and the remaining11 original connections>500m after the six longest review. Do not expand towards40–60 or broader Wainwright modules before substantial improvement of these existing plans. No personal Komoot mutations, purchases, unrelated repos or SeaSat work.
+
+One-time scripts work/p4_* mutate current proposals/registers/distributions; do not rerun apply scripts blindly (they assert old map-only status). atlas_route_util.py contains isolated pure length/profile/GPX helpers. Existing licensed OSM/DEM/context reused; no dataset redownload. Keep checkpoint and source provenance, then commit/publish/live-verify sensible batches.
+
+
 ## Route evidence release / 31 December 2026
 
 Published baseline: v2 2faa093 and Church Beck access correction 4ff4cff. Both Pages runs succeeded; actual public UI and ten download/data URLs were verified. Church Beck remains historical and excluded from the current GPX collection. Rollback tag atlas-v1-before-v2-2026-12-31 remains available.

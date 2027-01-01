@@ -1,0 +1,76 @@
+{
+  "checked_at_utc": "2026-12-31T09:41:49.226836+00:00",
+  "previous_availability": "Map and notes \u2014 no complete GPX",
+  "gpx": "gpx/23_Scramble_Steel_Edge_Wetherlam_Edge_Grade_1_Planning.gpx",
+  "geometry_summary": {
+    "supported_km": 4.948,
+    "indicative_km": 1.549,
+    "longest_indicative_m": 850,
+    "unresolved_sections": 6,
+    "sources": [
+      "S36",
+      "V213",
+      "V214",
+      "V226",
+      "V256",
+      "V257",
+      "V258",
+      "V259"
+    ],
+    "basis": "BNG lengths along stored geometry; source landmarks and mapped walking do not establish technical lines or field verification. Indicative distance is not scramble length.",
+    "gpx_limit": "Exact hands-on boundaries, descent line, technical-only gain/time and guidebook page remain unknown. Published locators are search areas/landmarks. The Birk Fell Hawse label is not a surveyed col or technical exit; retain the guide/topo for steep descending ground."
+  },
+  "walking_osm_way_ids": [
+    [
+      30280208,
+      30319827,
+      30320146,
+      30320201,
+      52481490,
+      60757789,
+      60757796,
+      118874681,
+      118874682,
+      234784379,
+      319928424,
+      648426313,
+      648426314,
+      648426315,
+      648426316,
+      957556253
+    ],
+    [
+      518350594,
+      518350595,
+      738139676
+    ],
+    [
+      30280208,
+      30319827,
+      30320146,
+      30320201,
+      52481490,
+      60757789,
+      60757796,
+      85667832,
+      118874681,
+      118874682,
+      124651515,
+      234784379,
+      319928424,
+      648426313,
+      648426314,
+      648426315,
+      648426316,
+      738139669,
+      738139670,
+      1147963085
+    ]
+  ],
+  "technical_line_invented": false,
+  "public_komoot_research": "Two focused public searches did not establish an objective-specific equivalent; no mountain-name-only tour adopted. Independent published rounds are linked instead.",
+  "direction": "Steel ascent / Wetherlam Edge descent",
+  "mapped_total_km": 6.497,
+  "personal_komoot_mutations": 0,
+  "third_party_gpx_copied": false
+}

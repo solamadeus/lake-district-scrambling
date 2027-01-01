@@ -1,3 +1,7 @@
+## Latest availability
+
+Circuits23 Steel/Wetherlam and24 Fleetwith now have independent single-file planning GPXs with explicit approximate technical sections/corridor. Five proposals25–29 remain map-only. The current route inventory supersedes earlier proposal tables. Church Beck11 is historical/closed access. No personal Komoot changes.
+
 ## Current release note
 
 Circuit17 has revised Scales Tarn walking geometry and metrics; use the current route inventory and v3 GPX. Circuit11 is historical because Church Beck Access Area is closed. Earlier proposal tables below are research history and may retain superseded metrics. No personal Komoot changes are authorised.
