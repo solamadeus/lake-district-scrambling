@@ -36,5 +36,6 @@
     "V262",
     "V263"
   ],
-  "sources_total": 60
+  "sources_total": 119,
+  "source_register_preservation": "Original115 CSV entries retained exactly; four additions. Base JSON and research register remain separate with shared weather references."
 }
