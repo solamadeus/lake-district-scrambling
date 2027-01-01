@@ -1,5 +1,10 @@
 # Changelog
 
+## Published831cab4 / 31 December2026
+
+Phone viewer corrected with persistent Browse/Map/Route navigation, separate full-height views, concise controls, readable notes/downloads, orientation fitting and restored map markers. Adds single-file23 Steel/Wetherlam and24 Fleetwith planning circuits and current field sheets/collections. Actual public phone flows and21 download/asset URLs verified. Main/development pushed; no personal Komoot changes or purchases.
+
+
 ## Phone viewer correction / 31 December 2026
 
 Latest user steering explicitly prioritises fixing the mobile viewer. Added persistent Browse/Map/Route navigation, separate full-height phone views, immediately visible search/results, collapsed filters/tools, collapsed map key/options, readable touch controls and route notes, GPX/PDF actions near the top, expandable save-list controls, section jumps and a selected-objective map preview. Selecting from Browse opens notes; selecting on the map retains map context and updates the preview. Orientation changes refit the selected objective after map sizing. Restored three missing official Leaflet marker images. Desktop layout/data/GPXs/PDFs unchanged by this UI increment.

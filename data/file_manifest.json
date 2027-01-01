@@ -1,7 +1,7 @@
 [
   {
     "path": "CHANGELOG.md",
-    "bytes": 9330
+    "bytes": 9792
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -13,11 +13,11 @@
   },
   {
     "path": "NEXT_CHAT_PROMPT.md",
-    "bytes": 13558
+    "bytes": 3921
   },
   {
     "path": "PROJECT_STATUS.md",
-    "bytes": 13265
+    "bytes": 5159
   },
   {
     "path": "README.md",
@@ -889,7 +889,7 @@
   },
   {
     "path": "data/file_manifest.json",
-    "bytes": 31671
+    "bytes": 32231
   },
   {
     "path": "data/priority_dossiers.json",
@@ -962,6 +962,10 @@
   {
     "path": "docs/REVIEW_GUIDE.md",
     "bytes": 7820
+  },
+  {
+    "path": "docs/ROUTE_INVENTORY_CURRENT.md",
+    "bytes": 13033
   },
   {
     "path": "docs/V1_NEXT_CHAT_PROMPT.md",
@@ -1488,8 +1492,16 @@
     "bytes": 5504
   },
   {
+    "path": "research/mobile_publication_report.json",
+    "bytes": 1395
+  },
+  {
+    "path": "research/mobile_release_live_http.json",
+    "bytes": 5955
+  },
+  {
     "path": "research/mobile_viewer_validation.json",
-    "bytes": 4672
+    "bytes": 4737
   },
   {
     "path": "research/new_circuit_proposals.json",
@@ -1601,7 +1613,7 @@
   },
   {
     "path": "research/two_circuit_publication_report.json",
-    "bytes": 525
+    "bytes": 814
   },
   {
     "path": "research/two_ridge_circuits_validation.json",

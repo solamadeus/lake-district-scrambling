@@ -1,0 +1,195 @@
+{
+  "verified_at_utc": "2027-01-01T22:01:45.920932+00:00",
+  "ui_route_release_commit": "831cab4",
+  "requests": [
+    {
+      "path": "index.html",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 6980,
+      "matches_local": true,
+      "sha256": "378f1609f47bd62710878f369e7e12b7c019c30ee748d7d0a9b1a03c984bcfd1"
+    },
+    {
+      "path": "assets/mobile.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 9914,
+      "matches_local": true,
+      "sha256": "7a641b79638e2b552380d103f99d564b949725c18aba4b2946b23bd9f6aba4ce"
+    },
+    {
+      "path": "assets/mobile.css",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 7825,
+      "matches_local": true,
+      "sha256": "e444fa2fc2f5b6d681916663aaa3d432b778cf8110516e33e2957114fdb7f86a"
+    },
+    {
+      "path": "assets/images/marker-icon.png",
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1466,
+      "matches_local": true,
+      "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437"
+    },
+    {
+      "path": "assets/images/marker-icon-2x.png",
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2464,
+      "matches_local": true,
+      "sha256": "00179c4c1ee830d3a108412ae0d294f55776cfeb085c60129a39aa6fc4ae2528"
+    },
+    {
+      "path": "assets/images/marker-shadow.png",
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 618,
+      "matches_local": true,
+      "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
+    },
+    {
+      "path": "data/circuits.json",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2192676,
+      "matches_local": true,
+      "sha256": "182647c065f8a1054b4f338d2b17e9f6ce2eb2cc3a8562e80facceb0b455655d"
+    },
+    {
+      "path": "data/route_inventory_v2.csv",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 17187,
+      "matches_local": true,
+      "sha256": "ea31a04cf3fe7628599a9e656d653d4fb2fd9a891839a102593a05ca23e5f9c9"
+    },
+    {
+      "path": "data/source_register.csv",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 40819,
+      "matches_local": true,
+      "sha256": "ae626aa222eeb50ed215f1a9802a412b2e0ea62a5b410f469026aa09c6921439"
+    },
+    {
+      "path": "gpx/Available_Planning_Circuit_GPXs.zip",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/x-zip-compressed",
+      "bytes": 294011,
+      "matches_local": true,
+      "sha256": "6940bb64d16bd2ff71951c98555f6b927e65731408f3feabdaf86f7451fb57b5"
+    },
+    {
+      "path": "gpx/23_Scramble_Steel_Edge_Wetherlam_Edge_Grade_1_Planning.gpx",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/gpx+xml",
+      "bytes": 48312,
+      "matches_local": true,
+      "sha256": "a63c17f38d8070e2c5fb091636a07699bba555a8b7b8f946f1b39f2e6c77a1c0"
+    },
+    {
+      "path": "gpx/24_Scramble_Fleetwith_Edge_Grade_1_Planning.gpx",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/gpx+xml",
+      "bytes": 45500,
+      "matches_local": true,
+      "sha256": "1a87b3428ed1503b3c32f7f85a696340a754288664959664bc4a30698265cdbc"
+    },
+    {
+      "path": "downloads/v2_circuits/23_Reviewed_Field_Sheet_v3.pdf",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1182744,
+      "matches_local": true,
+      "sha256": "7abeda81c6c99763f9b8ff2236652b253741b01bacc1a2f706162ea91e385e44"
+    },
+    {
+      "path": "downloads/v2_circuits/24_Reviewed_Field_Sheet_v3.pdf",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1094087,
+      "matches_local": true,
+      "sha256": "3913a538a7aed50553a2758d4e01795de05c4e43b1dd5f226d860efda868d47e"
+    },
+    {
+      "path": "downloads/Lake_District_V2_Review_Overview.pdf",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 895615,
+      "matches_local": true,
+      "sha256": "eb24607861cf0a3e286a475722e2d6b37db40428668d1847f73aed932d143ff0"
+    },
+    {
+      "path": "downloads/Geometry_Review_Update.pdf",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 12640,
+      "matches_local": true,
+      "sha256": "df445cbbda2bc4407f0a9315bc2add3530078db658d54a2f46f8aed46c4a69af"
+    },
+    {
+      "path": "downloads/All_30_Review_Field_Sheets.zip",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/x-zip-compressed",
+      "bytes": 25636699,
+      "matches_local": true,
+      "sha256": null
+    },
+    {
+      "path": "downloads/regions/Coniston_Fells_Review_Atlas.pdf",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 5170462,
+      "matches_local": true,
+      "sha256": null
+    },
+    {
+      "path": "downloads/regions/Buttermere_Ennerdale_Review_Atlas.pdf",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 3736048,
+      "matches_local": true,
+      "sha256": null
+    },
+    {
+      "path": "downloads/Lake_District_Scrambling_Reference_Atlas.pdf",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 85155921,
+      "matches_local": true,
+      "sha256": null
+    },
+    {
+      "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
+      "method": "HEAD",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 17499475,
+      "matches_local": true,
+      "sha256": null
+    }
+  ]
+}

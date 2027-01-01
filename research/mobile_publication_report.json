@@ -1,0 +1,35 @@
+{
+  "state": "Published; actual public phone UI and downloads verified",
+  "verified_at_utc": "2027-01-01T22:04:09.901363+00:00",
+  "tested_ui_route_commit": "831cab4bc9e68a607ca2495aedd393e7de5d67a7",
+  "github_pages_run": "https://github.com/solamadeus/lake-district-scrambling/actions/runs/53205923387",
+  "deployment_conclusion": "success",
+  "website": "https://solamadeus.github.io/lake-district-scrambling/",
+  "live_phone_checks": [
+    "390x844 actual Pages route24: full-height notes, Browse/Map/Route footer, current GPX/PDF links",
+    "Public Browse searchSteelEdge selects23 and opens its notes/current downloads",
+    "Map tab provides637px map with selected-objective preview and compact key/options",
+    "Returned to public overview and reset temporary viewport; desktop layout restored"
+  ],
+  "local_phone_scenarios": "research/mobile_viewer_validation.json",
+  "http_requests": 21,
+  "http_validation": "research/mobile_release_live_http.json",
+  "available_principal_gpxs": 23,
+  "principal_plans": 30,
+  "map_only": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "29"
+  ],
+  "historical_closed_access": [
+    "11"
+  ],
+  "public_example_only": [
+    "16"
+  ],
+  "personal_komoot_mutations": 0,
+  "purchases": 0,
+  "documentation_note": "A subsequent documentation-only commit may follow this tested UI/route commit. Read gitHEAD for the current documentation checkpoint."
+}

@@ -1,6 +1,6 @@
 {
   "prepared_at_utc": "2026-12-31T09:46:16.792500+00:00",
-  "state": "Validated two-circuit release; publication pending",
+  "state": "Published; actual public phone UI and downloads verified",
   "baseline_live_commit": "1b6cfc5",
   "validation": "research/two_ridge_circuits_validation.json",
   "checks_passed": 588,
@@ -19,5 +19,9 @@
   "sources": 115,
   "personal_komoot_mutations": 0,
   "third_party_gpx_copied": false,
-  "purchases": 0
+  "purchases": 0,
+  "published_ui_commit": "831cab4bc9e68a607ca2495aedd393e7de5d67a7",
+  "deployment_run": "https://github.com/solamadeus/lake-district-scrambling/actions/runs/53205923387",
+  "deployment_conclusion": "success",
+  "live_verification_report": "research/mobile_publication_report.json"
 }

@@ -1,7 +1,7 @@
 {
   "checked_at_utc": "2027-01-01T21:58:42.443116+00:00",
   "baseline_route_commit": "40a3c91",
-  "state": "Validated phone viewer; publication pending",
+  "state": "Published and public phone flows verified",
   "automated_checks": [
     {
       "check": "mobile.js syntax",
@@ -152,5 +152,6 @@
   ],
   "limitations": "Viewport/browser checks, not a claim of testing every physical phone/browser. Existing desktop colours/type/map identity retained.",
   "personal_komoot_mutations": 0,
-  "purchases": 0
+  "purchases": 0,
+  "publication_report": "research/mobile_publication_report.json"
 }
