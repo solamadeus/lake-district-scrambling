@@ -1,0 +1,156 @@
+{
+  "checked_at_utc": "2027-01-01T21:58:42.443116+00:00",
+  "baseline_route_commit": "40a3c91",
+  "state": "Validated phone viewer; publication pending",
+  "automated_checks": [
+    {
+      "check": "mobile.js syntax",
+      "passed": true
+    },
+    {
+      "check": "leaflet.js syntax",
+      "passed": true
+    },
+    {
+      "check": "planning-v2.js syntax",
+      "passed": true
+    },
+    {
+      "check": "discovery-v2.js syntax",
+      "passed": true
+    },
+    {
+      "check": "dossiers-v2.js syntax",
+      "passed": true
+    },
+    {
+      "check": "weather-v2.js syntax",
+      "passed": true
+    },
+    {
+      "check": "atlas.js syntax",
+      "passed": true
+    },
+    {
+      "check": "climbing-v2.js syntax",
+      "passed": true
+    },
+    {
+      "check": "topography-v2.js syntax",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/leaflet.css?v=a783710282",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/atlas.css?v=6669881987",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/mobile.css?v=e444fa2fc2",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:data/source_register.csv",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:data/access_checks.csv",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:data/connection_reviews.csv",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/leaflet.js?v=db49d009c8",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:data/atlas.js?v=6d9ac8f030",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/atlas.js?v=a9b3026fca",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/dossiers-v2.js?v=9a8d1a2b7b",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/topography-v2.js?v=58c90072b5",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/discovery-v2.js?v=0a01a74d8d",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/climbing-v2.js?v=3166067f4c",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/planning-v2.js?v=f52d27915b",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/weather-v2.js?v=9240c02398",
+      "passed": true
+    },
+    {
+      "check": "HTML local asset:assets/mobile.js?v=7a641b7963",
+      "passed": true
+    },
+    {
+      "check": "No GPX/PDF/data changed for mobile viewer",
+      "passed": true
+    },
+    {
+      "check": "Restored Leaflet image:marker-icon.png",
+      "passed": true
+    },
+    {
+      "check": "Restored Leaflet image:marker-icon-2x.png",
+      "passed": true
+    },
+    {
+      "check": "Restored Leaflet image:marker-shadow.png",
+      "passed": true
+    }
+  ],
+  "browser_checks": [
+    {
+      "viewport": "390x844 portrait",
+      "result": "Route permalink opens full-height notes with GPX/PDF actions, save-list collapsed, log/day-notes/source jumps and persistent footer. No horizontal overflow."
+    },
+    {
+      "viewport": "390x844 portrait map",
+      "result": "637px map in initial review, selected route fitted after reveal. Map options and key collapsed, preview below map; all/selected controls retain their events."
+    },
+    {
+      "viewport": "320x568 portrait",
+      "result": "Browse/expanded filters remain320px wide;16px form controls, visible result cards and footer. SearchFleetwith selects one result and opens its route."
+    },
+    {
+      "viewport": "844x390 landscape",
+      "result": "230px map; after orientation-width fix the whole selected circuit fits instead of remaining offscreen. Controls collapse and preview/footer remain reachable."
+    },
+    {
+      "viewport": "1280px desktop restoration",
+      "result": "Phone views removed; filters restored to original navigation; mobile footer hidden; original map/detail interface retained."
+    },
+    {
+      "viewport": "functional flows",
+      "result": "Browse search \u2192 select24 \u2192 Route; log jump scrolls notes; Downloads dialog opens/closes; Map tab shows fitted objective; Selected only/All controls work; Save-to-list expands existing buttons. No local planning flags changed."
+    },
+    {
+      "viewport": "marker/error checks",
+      "result": "Missing marker icons restored from official Leaflet1.9.4 package. Loaded marker2x natural width50px and shadow41px. Browser console error list empty."
+    }
+  ],
+  "limitations": "Viewport/browser checks, not a claim of testing every physical phone/browser. Existing desktop colours/type/map identity retained.",
+  "personal_komoot_mutations": 0,
+  "purchases": 0
+}

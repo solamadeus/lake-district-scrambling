@@ -1,0 +1,23 @@
+[
+  {
+    "file": "assets/images/marker-icon.png",
+    "url": "https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png",
+    "bytes": 1466,
+    "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437",
+    "licence": "Leaflet BSD-2-Clause; existing LICENSES.md attribution applies"
+  },
+  {
+    "file": "assets/images/marker-icon-2x.png",
+    "url": "https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png",
+    "bytes": 2464,
+    "sha256": "00179c4c1ee830d3a108412ae0d294f55776cfeb085c60129a39aa6fc4ae2528",
+    "licence": "Leaflet BSD-2-Clause; existing LICENSES.md attribution applies"
+  },
+  {
+    "file": "assets/images/marker-shadow.png",
+    "url": "https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png",
+    "bytes": 618,
+    "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da",
+    "licence": "Leaflet BSD-2-Clause; existing LICENSES.md attribution applies"
+  }
+]

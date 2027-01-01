@@ -1,5 +1,16 @@
 # Lake District Atlas - autonomous publication checkpoint
 
+## Phone viewer correction / 31 December 2026
+
+Latest user steering explicitly prioritises fixing the mobile viewer. Added persistent Browse/Map/Route navigation, separate full-height phone views, immediately visible search/results, collapsed filters/tools, collapsed map key/options, readable touch controls and route notes, GPX/PDF actions near the top, expandable save-list controls, section jumps and a selected-objective map preview. Selecting from Browse opens notes; selecting on the map retains map context and updates the preview. Orientation changes refit the selected objective after map sizing. Restored three missing official Leaflet marker images. Desktop layout/data/GPXs/PDFs unchanged by this UI increment.
+
+Browser-tested390x844 portrait,320x568,844x390 landscape and1280px desktop restoration. Search/select, route/log jumps, downloads modal, map toggles, save-list expansion and marker loading verified; no console errors. No planning flags changed. QA:research/mobile_viewer_validation.json. Phone viewport override reset after testing. No claim of testing every physical phone/Safari version.
+
+The preceding route commit40a3c91 adds23 Steel/Wetherlam and24 Fleetwith. It is committed locally and will be published with this tested phone fix. Main/live currently1b6cfc5 until this batch is merged/pushed. Current inventory30plans/23 available principal GPXs/5 map-only/1 historical closed-access plan/1 public-example-only plan. Sources115, records389, dossiers125. Original detailed/compact atlases and every prior GPX preserved. No personal Komoot changes or purchases.
+
+Next step: commit phone fix, fast-forward main, push main and development branch, verify actual public phone UI and current GPX/PDF downloads. Record the deployment/run/HTTP results. Then remaining25–29 evidence, original Coniston/Gable/Cam/Jack’s/Tarn logs and unreviewed connections>500m; no premature expansion beyond30 or unrelated Outdoor Atlas modules.
+
+
 ## Two additional principal planning GPXs / 31 December 2026
 
 Blencathra evidence release1b6cfc5 is published: Pages run52940245339 succeeded; actual live route17 metrics/actions and11 public data/download files were checked byte-for-byte. The earlier Church Beck access correction4ff4cff remains live and retained.

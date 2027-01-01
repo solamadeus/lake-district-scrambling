@@ -1,7 +1,7 @@
 [
   {
     "path": "CHANGELOG.md",
-    "bytes": 7371
+    "bytes": 9330
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -13,11 +13,11 @@
   },
   {
     "path": "NEXT_CHAT_PROMPT.md",
-    "bytes": 11599
+    "bytes": 13558
   },
   {
     "path": "PROJECT_STATUS.md",
-    "bytes": 11306
+    "bytes": 13265
   },
   {
     "path": "README.md",
@@ -33,7 +33,7 @@
   },
   {
     "path": "assets/atlas.js",
-    "bytes": 20984
+    "bytes": 20988
   },
   {
     "path": "assets/climbing-v2.js",
@@ -48,12 +48,32 @@
     "bytes": 3348
   },
   {
+    "path": "assets/images/marker-icon-2x.png",
+    "bytes": 2464
+  },
+  {
+    "path": "assets/images/marker-icon.png",
+    "bytes": 1466
+  },
+  {
+    "path": "assets/images/marker-shadow.png",
+    "bytes": 618
+  },
+  {
     "path": "assets/leaflet.css",
     "bytes": 14806
   },
   {
     "path": "assets/leaflet.js",
     "bytes": 147552
+  },
+  {
+    "path": "assets/mobile.css",
+    "bytes": 7825
+  },
+  {
+    "path": "assets/mobile.js",
+    "bytes": 9914
   },
   {
     "path": "assets/multidirectional_relief.png",
@@ -869,7 +889,7 @@
   },
   {
     "path": "data/file_manifest.json",
-    "bytes": 30781
+    "bytes": 31671
   },
   {
     "path": "data/priority_dossiers.json",
@@ -926,6 +946,10 @@
   {
     "path": "docs/DATA_ARCHITECTURE.md",
     "bytes": 2105
+  },
+  {
+    "path": "docs/MOBILE_VIEWER.md",
+    "bytes": 978
   },
   {
     "path": "docs/Proposed_Komoot_Titles_and_Descriptions.md",
@@ -1369,7 +1393,7 @@
   },
   {
     "path": "index.html",
-    "bytes": 6847
+    "bytes": 6980
   },
   {
     "path": "research/17_geometry_review.png",
@@ -1456,8 +1480,16 @@
     "bytes": 2386
   },
   {
+    "path": "research/leaflet_marker_assets.json",
+    "bytes": 938
+  },
+  {
     "path": "research/long_connection_evidence_review.json",
     "bytes": 5504
+  },
+  {
+    "path": "research/mobile_viewer_validation.json",
+    "bytes": 4672
   },
   {
     "path": "research/new_circuit_proposals.json",
