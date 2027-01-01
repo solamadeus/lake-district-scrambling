@@ -28,7 +28,7 @@
  const baseOverview=showOverview;showOverview=function(fit=true){current=null;needsFit=false;view='map';if(!phone.matches)return baseOverview(fit);baseOverview(false);setView('map',{fit});updatePreview()};
  const basePlanning=showPlanningList;showPlanningList=function(...args){basePlanning(...args);view='route';if(phone.matches){setView('route',{reset:true});enhanceDetail()}};
  const baseCrag=showCrag;showCrag=function(id){baseCrag(id);view='route';current={kind:'crag',id};needsFit=true;if(phone.matches){setView('route',{reset:true});updatePreview()}};
- $('cragDiscovery')?.addEventListener('click',()=>{if(phone.matches)setView('route',{reset:true})});$('weatherContext')?.addEventListener('click',()=>{if(phone.matches)setView('route')});
+ $('cragDiscovery')?.addEventListener('click',()=>{if(phone.matches)setView('route',{reset:true})});$('weatherContext')?.addEventListener('click',()=>{if(phone.matches&&!$('weatherDialog')?.open)setView('route')});
  phone.addEventListener('change',()=>{if(phone.matches){desktopCollapsed=document.body.classList.contains('collapsed');enter()}else leave()});let resizeTimer,lastWidth=innerWidth;window.addEventListener('resize',()=>{const widthChanged=Math.abs(innerWidth-lastWidth)>40;lastWidth=innerWidth;clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>resizeMap(widthChanged),100)});
  const hash=new URLSearchParams(location.hash.slice(1));if(hash.has('circuit')){current={kind:'circuit',id:hash.get('circuit')};view='route';needsFit=true}else if(hash.has('scramble')){current={kind:'scramble',id:hash.get('scramble')};view='route';needsFit=true}else if(hash.has('selection')||hash.has('crag'))view='route';updatePreview();if(phone.matches)enter();
 })();

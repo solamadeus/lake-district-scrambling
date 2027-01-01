@@ -1,3 +1,13 @@
+# Current autonomous continuation /1January2027
+
+Stage1 weather local QA passed; publication pending. Added eight-area regional comparison independent of circuit,7 forecast dates, UK civil time/DST, tomorrow at sunset, hourly graphs/readings, provider elevation/retrieval, recent model24/48h rainfall context, radar/gauge links,20min session cache, bounded/deduplicated requests and partial-failure recovery. Route03 weatherpoints additive only. Source register119entries;389records/125dossiers/30plans/23active principal GPXs unchanged. All geometry/GPX/PDF/Komoot links preserved.
+
+Read docs/WEATHER_AND_PERSONAL_PLANNING.md and research/weather_stage1_validation.json. Reproducible tests in tests/weather_core.cjs and weather_transport.cjs. Local-only fixtures/captured forecast stay under workspace work/, never published. Actual browser verified8/8 regional and2/2route03, failure7/8 fixture, phone table overflow fix and responsive layout.
+
+Next: commit/publish/test actual Pages Stage1, then Stage2 quick presets, archived closure hidden by default, card/map availability and comparison with adjustable departure/daylight. Then Stage3 existing25–29/gap research,Stage4priority dossiers,Stage5offline/backup. User latest authority attachment e6266ab4-0334-4845-87d5-21fd32df72cb authorizes autonomous tested batches until compute nearly exhausted. Preserve design/mobile navigation. No personal Komoot mutations/purchases/technical-line invention/unrelated repositories.
+
+Previous publication/source/route checkpoint follows for continuity.
+
 # Continue the Lake District Atlas from this checkpoint
 
 Read PROJECT_STATUS.md and research/mobile_publication_report.json first. Tested public UI/route release831cab4 is live; Pages run53205923387 succeeded. Both main and development/atlas-discovery-v2 were pushed. A documentation-only checkpoint may be newer:check gitHEAD. Production checkoutShare_Web/main; development worktreeDevelopment/atlas-v2. Master outputs under /Users/solwhite/Documents/Codex/2026-12-30/new-chat/outputs/Lake_District_Scrambles/.

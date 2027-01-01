@@ -1,3 +1,7 @@
+## Regional weather /1January2027
+
+Adds independent eight-area upper/valley comparison, seven forecast dates, sunset-based tomorrow default, UK civil timestamps, hourly graphs/readings, model24/48h rainfall context and radar/gauge links. Bounded deduplicated requests,20-minute session cache, manual refresh and per-point failure recovery. Adds route03 reference points only. Provider elevation/retrieval/limits and attribution displayed once per group. Phone table overflow contained. Tests cover clock changes, missing values, partial results and caching. Existing maps, route geometry, PDFs, GPXs and personal Komoot data unchanged.
+
 # Changelog
 
 ## Published831cab4 / 31 December2026

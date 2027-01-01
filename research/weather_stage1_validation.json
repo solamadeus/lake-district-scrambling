@@ -1,0 +1,40 @@
+{
+  "stage": 1,
+  "state": "Local QA passed; publication pending",
+  "checked_at_utc": "2027-01-01T22:27:00Z",
+  "base_commit": "97dddd228feb70b4dcb183a0993dcb5e668de878",
+  "calculation_checks": 11,
+  "transport_checks": [
+    "deduplication",
+    "fresh cache",
+    "max3 concurrency",
+    "7/8 partial success",
+    "refresh failure",
+    "cached recovery",
+    "force refresh"
+  ],
+  "browser": [
+    "actual8/8 regional upper",
+    "actual8/8 valley",
+    "actual2/2 route03",
+    "tomorrow default after sunset",
+    "future day selection",
+    "hourly charts/readings",
+    "recent model24/48h context",
+    "local-only7/8 failure fixture",
+    "retained-data refresh failure warning",
+    "320phone no dialog overflow",
+    "844landscape",
+    "1280desktop",
+    "no console errors"
+  ],
+  "geometry_changes": 0,
+  "gpx_pdf_changes": 0,
+  "new_source_ids": [
+    "V260",
+    "V261",
+    "V262",
+    "V263"
+  ],
+  "sources_total": 60
+}

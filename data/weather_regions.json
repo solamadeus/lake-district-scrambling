@@ -1,0 +1,178 @@
+[
+  {
+    "region": "Coniston",
+    "circuit_reference": "01",
+    "points": [
+      {
+        "name": "Old Man of Coniston",
+        "role": "upper reference",
+        "latitude": 54.37065,
+        "longitude": -3.12145,
+        "locator_dem_m": 800,
+        "source": "Existing named OS/OSM map context; reference point, not crag weather"
+      },
+      {
+        "name": "Walna Scar / approach",
+        "role": "circuit approach reference",
+        "latitude": 54.36343,
+        "longitude": -3.09602,
+        "locator_dem_m": 232,
+        "source": "Source-supported circuit GPX start; public approach point, not device position"
+      }
+    ]
+  },
+  {
+    "region": "Langdale",
+    "circuit_reference": "03",
+    "points": [
+      {
+        "name": "Bowfell",
+        "role": "upper reference",
+        "latitude": 54.44783,
+        "longitude": -3.16624,
+        "locator_dem_m": 893,
+        "source": "Existing named OSM peak and OS Terrain50; sourceS36/S37, reference point not crag weather"
+      },
+      {
+        "name": "Old Dungeon Ghyll / approach",
+        "role": "circuit approach reference",
+        "latitude": 54.4452,
+        "longitude": -3.10261,
+        "locator_dem_m": 97,
+        "source": "Source-supported circuit03 GPX start; public approach point, not device position"
+      }
+    ]
+  },
+  {
+    "region": "Borrowdale",
+    "circuit_reference": "07",
+    "points": [
+      {
+        "name": "Glaramara",
+        "role": "upper reference",
+        "latitude": 54.48385,
+        "longitude": -3.16535,
+        "locator_dem_m": 780,
+        "source": "Existing named OS/OSM map context; reference point, not crag weather"
+      },
+      {
+        "name": "Stonethwaite / approach",
+        "role": "circuit approach reference",
+        "latitude": 54.51249,
+        "longitude": -3.13925,
+        "locator_dem_m": 102,
+        "source": "Source-supported circuit GPX start; public approach point, not device position"
+      }
+    ]
+  },
+  {
+    "region": "Buttermere",
+    "circuit_reference": "26",
+    "points": [
+      {
+        "name": "High Stile",
+        "role": "upper reference",
+        "latitude": 54.52158,
+        "longitude": -3.2877,
+        "locator_dem_m": 800,
+        "source": "Existing named OS/OSM map context; reference point, not crag weather"
+      },
+      {
+        "name": "Buttermere",
+        "role": "named valley / approach reference",
+        "latitude": 54.54093,
+        "longitude": -3.27624,
+        "locator_dem_m": 114,
+        "source": "Existing named map context; not an exact technical entry"
+      }
+    ]
+  },
+  {
+    "region": "Wasdale",
+    "circuit_reference": "02",
+    "points": [
+      {
+        "name": "Great Gable",
+        "role": "upper reference",
+        "latitude": 54.48207,
+        "longitude": -3.21921,
+        "locator_dem_m": 894,
+        "source": "Existing named OS/OSM map context; reference point, not crag weather"
+      },
+      {
+        "name": "Wasdale Head / approach",
+        "role": "circuit approach reference",
+        "latitude": 54.46558,
+        "longitude": -3.25653,
+        "locator_dem_m": 76,
+        "source": "Source-supported circuit GPX start; public approach point, not device position"
+      }
+    ]
+  },
+  {
+    "region": "Eskdale",
+    "circuit_reference": "09",
+    "points": [
+      {
+        "name": "Scafell Pike",
+        "role": "upper reference",
+        "latitude": 54.45426,
+        "longitude": -3.21165,
+        "locator_dem_m": 974,
+        "source": "Existing named OS/OSM map context; reference point, not crag weather"
+      },
+      {
+        "name": "Brotherilkeld / approach",
+        "role": "circuit approach reference",
+        "latitude": 54.39925,
+        "longitude": -3.21339,
+        "locator_dem_m": 115,
+        "source": "Source-supported circuit GPX start; public approach point, not device position"
+      }
+    ]
+  },
+  {
+    "region": "Helvellyn",
+    "circuit_reference": "16",
+    "points": [
+      {
+        "name": "Helvellyn",
+        "role": "upper reference",
+        "latitude": 54.52697,
+        "longitude": -3.01754,
+        "locator_dem_m": 940,
+        "source": "Existing named OS/OSM map context; reference point, not crag weather"
+      },
+      {
+        "name": "Glenridding",
+        "role": "named valley / approach reference",
+        "latitude": 54.54429,
+        "longitude": -2.94988,
+        "locator_dem_m": 156,
+        "source": "Existing named map context; not an exact technical entry"
+      }
+    ]
+  },
+  {
+    "region": "Blencathra",
+    "circuit_reference": "17",
+    "points": [
+      {
+        "name": "Blencathra",
+        "role": "upper reference",
+        "latitude": 54.63998,
+        "longitude": -3.04972,
+        "locator_dem_m": 864,
+        "source": "Existing named OS/OSM map context; reference point, not crag weather"
+      },
+      {
+        "name": "Threlkeld (NY322254) / approach",
+        "role": "circuit approach reference",
+        "latitude": 54.61915,
+        "longitude": -3.05159,
+        "locator_dem_m": 152,
+        "source": "Source-supported circuit GPX start; public approach point, not device position"
+      }
+    ]
+  }
+]
