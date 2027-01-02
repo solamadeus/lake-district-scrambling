@@ -1,3 +1,7 @@
+## Guide-reference preservation correction /2January2027
+
+Restores Esk Gorge’s established South2021 page226 after evidence annotation incorrectly labelled it supplementary. Adds a regression check preserving every existing numeric guide page. No geometry or original file change.
+
 ## Local planning restore /2January2027
 
 Adds local schema2 JSON preview/merge to the existing export, with known-ID/boolean/size validation and preservation of existing selected flags. Browser and pure-function error/merge checks pass; no personal selections changed in QA. No backend/account or offline-PWA claim.

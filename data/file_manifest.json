@@ -1,7 +1,7 @@
 [
   {
     "path": "CHANGELOG.md",
-    "bytes": 11641
+    "bytes": 12242
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -81,7 +81,7 @@
   },
   {
     "path": "assets/planning-v2.js",
-    "bytes": 9594
+    "bytes": 11377
   },
   {
     "path": "assets/topo/-35_678.json",
@@ -357,7 +357,7 @@
   },
   {
     "path": "data/atlas.js",
-    "bytes": 2768787
+    "bytes": 2768756
   },
   {
     "path": "data/circuit_comparison.csv",
@@ -373,7 +373,7 @@
   },
   {
     "path": "data/circuits.json",
-    "bytes": 2208724
+    "bytes": 2208693
   },
   {
     "path": "data/climbing_venues.json",
@@ -585,7 +585,7 @@
   },
   {
     "path": "data/dossiers/SC143.json",
-    "bytes": 4332
+    "bytes": 4446
   },
   {
     "path": "data/dossiers/SC144.json",
@@ -893,7 +893,7 @@
   },
   {
     "path": "data/priority_dossiers.json",
-    "bytes": 404319
+    "bytes": 404433
   },
   {
     "path": "data/regional_atlases.json",
@@ -981,7 +981,7 @@
   },
   {
     "path": "docs/WEATHER_AND_PERSONAL_PLANNING.md",
-    "bytes": 3438
+    "bytes": 4506
   },
   {
     "path": "downloads/All_30_Review_Field_Sheets.zip",

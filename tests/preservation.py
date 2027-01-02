@@ -21,6 +21,7 @@ assert set(changed)<= {'downloads/Route_Evidence_Update_2027-01-01.pdf'},changed
 for a,b in zip(old,r):
  assert len(a['logs'])==len(b['logs'])
  for x,y in zip(a['logs'],b['logs']):
+  if str(x.get('guidebook_page','')).isdigit():assert str(x['guidebook_page'])==str(y.get('guidebook_page')), (a['id'],x['name'],'lost established page')
   x=dict(x);y=dict(y)
   for k in ['guidebook','guidebook_page','online_description']:x.pop(k,None);y.pop(k,None)
   assert x==y,a['id']
