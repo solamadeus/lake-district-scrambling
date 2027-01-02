@@ -1,0 +1,24 @@
+{
+  "stage": "2\u20133 interactive scramble discovery",
+  "checked_on": "2027-01-02",
+  "browser_checks": [
+    "1280 desktop circuit-log preview",
+    "390 portrait dossier \u2192 map preview return",
+    "844 landscape fixed close/name/footer and internally scrolling details",
+    "SVG source marker pointer and keyboard activation",
+    "Nearby radius/type/quality/grade controls; no connecting lines",
+    "Full dossier circuit titles and metrics",
+    "No browser console errors during final interactions"
+  ],
+  "fixes": [
+    "Highlight SVG renderer avoids empty Canvas intercepting source clicks",
+    "Map size invalidation and captured centre restoration",
+    "Bell source-specific route URL corrected in UI; original raw log retained"
+  ],
+  "limits": [
+    "No Scottish region data yet",
+    "Nearby is proximity only",
+    "No connection geometry generated or modified"
+  ],
+  "preservation": "389 catalogue records and protected route/GPX/PDF bytes unchanged"
+}

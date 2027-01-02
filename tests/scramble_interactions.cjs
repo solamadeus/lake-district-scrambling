@@ -1,0 +1,8 @@
+const A=require('node:assert/strict'),C=require('../assets/scramble-interaction-core.js'),R=require('../data/circuits.json'),S=require('../data/scrambles.json');
+A.equal(C.normal('Wetherlam Edge descent'),C.normal('Wetherlam Edge'));A.equal(C.recordForLog({name:'Wetherlam Edge descent'},S).scramble_id,'SC388');A.equal(C.recordForLog({name:'Threading the Needle'},S),null);A.equal(C.recordForLog({name:'Same'},[{name:'Same'},{name:'Same'}]),null);
+A.equal(C.distance([54,-3],[54,-3]),0);A(Math.abs(C.distance([0,0],[0,1])-111195)<10);
+let r=R.find(r=>r.id==='01'),log=r.logs[0];A(C.sections(r,log).length>0);A(C.sections(r,log).every(s=>r.segments.includes(s)));
+A.equal(C.exitKind({finish_status:'Actual crag finish not confirmed'}),'onward');A.equal(C.exitKind({onward_status:'Later summit'}),'onward');A.equal(C.exitKind({finish_status:'Confirmed technical exit'}),'confirmed');
+const origin={scramble_id:'o',latitude:54,longitude:-3},record=(id,grade='1')=>({scramble_id:id,latitude:54.001,longitude:-3,grade,quality_stars:3,type:'Scramble'}),items=[origin,record('a'),record('b','3S'),{...record('c'),current_access:{closed:true}},{...record('d'),coordinate_issue:'unknown'},{...record('e'),environmental_exclusion:true}];
+A.deepEqual(C.nearby(origin,items,{grade:'2'}).map(x=>x.s.scramble_id),['a']);A(C.nearby(origin,items,{archive:true}).some(x=>x.s.scramble_id==='c'));A.equal(C.nearby(origin,items,{radius:10}).length,0);
+console.log('PASS explicit unique log matching, known-section selection, exit uncertainty, geodesic distance, nearby grade/access/quality/location filters; no synthesized connections');

@@ -1,3 +1,7 @@
+# Interactive scramble previews /2 January2027
+
+Map markers and ordered circuit logs open compact, expandable map previews with source confidence, entry/onward roles, full dossiers, descriptive circuit choices, planning/share actions and radius/grade/quality/type nearby discovery. Existing circuit remains in context; highlighted lines are selected from stored geometry only. Nearby points never imply a connection. Confirmed exits require explicit evidence. Bell source link now points to its own route description; raw historic log is preserved. Tested desktop,390portrait,844landscape, marker pointer/keyboard and dossier return. See research/scramble_interaction_validation.json.
+
 ## Final phone cleanup and checkpoint /2January2027
 
 Route-only section jumps no longer appear on shared planning lists after in-page navigation. Browser regression checked. Saved current route inventory, compact field pack, publication/validation reports and targeted GIS continuation notes. No original route files or personal selections changed.
