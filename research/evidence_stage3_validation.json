@@ -1,0 +1,31 @@
+{
+  "state": "Local evidence/record QA passed; publication pending",
+  "checked_on": "2027-01-01",
+  "prior_release": "37ed918ebeded0a486c12768bb672f658a70158a",
+  "evidence_report": "research/route_evidence_jan2027.json",
+  "geometry_changes": 0,
+  "new_gpxs": 0,
+  "original_gpx_pdf_changes": 0,
+  "dossiers_refined": 12,
+  "independent_syntheses_total": 26,
+  "factual_scaffolds": 99,
+  "combined_sources": 127,
+  "pdf_pages": 4,
+  "absolute_pdf_links": 31,
+  "pdf_visual_review": "All4 pages rendered and reviewed; final long-warning pages3/4 reviewed again, no clipping/overlap.",
+  "browser": [
+    "phone26 evidence expansion and guidepage144",
+    "SC205 source-specific alternate entry/aspect/guidepage149",
+    "no console errors",
+    "prior37ed918 live phone daylight and29/30 browse verified"
+  ],
+  "tests": [
+    "weather_core.cjs",
+    "weather_transport.cjs",
+    "discovery_planning.cjs",
+    "preservation.py"
+  ],
+  "gis": "Cockly candidate1 rejected for absent-path tag. Candidate2 excludes flagged legal alignment; remaining access/river and summit-transition map review pending.",
+  "personal_komoot_changes": 0,
+  "purchases": 0
+}

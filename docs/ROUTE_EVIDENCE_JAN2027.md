@@ -1,0 +1,15 @@
+# Route evidence review /1January2027
+
+Reviewed25–29 and long connections15/05/09/13/14/12. Sources V264–V271 added to the combined127-entry register; all115 original entries retained. Publisher previews reused locally without downloading again: Buttermere Sourmilk North144; IllCragSE South149; LittleBlake South184; DarkSlabs South53; fullDungeon South103; Lorton North123; Lingcove South238. Three supplementary database entries25/27/28 have no established2021 volume/page and no longer display an invented blank book title in their circuit logs.
+
+Cockly evidence distinguishes the optionalG2 summit tower and lower/northern summit from later IllCrag landmark. TheSEFace source’s alternativeNY226069 cell is stored separately from catalogueNY226068; source400m gain does not overwrite catalogue320m. Source-supported south-east aspect is separate from DEM estimates. YRC Winter2009 printed53/PDF54 places GreyFriar before descent to SeathwaiteTarn, then LittleBlakeRigg and access-track return: it does not prove the desired LittleBlake-to-GreyFriar transition.
+
+The five map-and-notes circuits remain available. No actual technical line, crossing, exit coordinate or higher-confidence false path was manufactured. Source-specific findings are shown in expandable route notes; a four-page evidence PDF companion links all eleven reviewed circuits and sources. Original maps/GPXs/PDFs are unchanged. Current source/missing-information inventory updated.
+
+Twelve dossiers refined; seven factual scaffolds upgraded.125 dossiers now comprise26 independent syntheses (23 short,3 fuller),99 scaffolds. Guide references, optional variants, aspect and commitment are source-specific. Lingcove, Dungeon and DarkSlabs no longer inherit unrelated technical commitment from later/earlier sections of the whole circuit. Unknown lengths, exits, geology and escape routes remain explicit.
+
+GIS review reused existing OSM/DEM. Cockly candidate1 used way517891075, tagged in the retained extract as a PROW absent on the ground; rejected. Candidate2 avoids it:3538m upper-valley walking,155m to entry search cell,1299m mapped upper continuation and114m summit-to-path displacement. These are working pieces, not a reviewed circuit or new GPX. Inspect approach crossings, local terrain and lower/northern summit transition next. Work candidates live under workspace work/.
+
+The tagged legal alignment also overlaps stored walking sections of09/15 (11/10 shared coordinates). Both route pages and companion now show a prominent quality warning. This is a local data-quality finding, not a current field survey. Existing files/metrics preserved pending a separately reviewed revision. A separate smoothness=impassable tag on13’s rough foot=yes climbers path was not incorrectly equated with foot impassability.
+
+QA: research/evidence_stage3_validation.json; tests/preservation.py protects all original catalogue facts, geometry/metrics, GPX/PDF bytes and115source entries while allowing the intentional evidence/log annotations. Small companion4pages/31absolute links rendered and inspected. No personal Komoot changes or purchases.

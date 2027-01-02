@@ -1,5 +1,19 @@
 # Current continuation /1January2027
 
+Stage1 weather831d925 and Stage2 discovery/daylight37ed918 are published and actual public browser verified. Successful Pages runs53209420521 and53210929869. Latest evidence/dossier batch locally tested, publication pending. Read docs/ROUTE_EVIDENCE_JAN2027.md, research/route_evidence_jan2027.json and evidence_stage3_validation.json. All original GPX/PDF/geometry/catalogue facts retained.
+
+Current inventory30 plans;23 available principal GPXs;5 map-only25–29;1 historical closed-access11;1 public-example-only16.389records,125dossiers now26independent syntheses (23short+3fuller),99scaffolds.127combined source entries preserve all115originals. Weather/phone/presets/archive/daylight comparison complete; no personal flags or Komoot account mutations/purchases.
+
+New findings:26North144;29South149 and alternateNY226069 search cell;25/27/28 supplementary records have no established2021 guidebook page.12YRC2009 describes GreyFriar before tarn/LittleBlake and does not establish reverse top-out link. See4-page Route_Evidence_Update_2027-01-01.pdf with31absolute links.
+
+GIS: work/p5_cockly_candidate_v2.py and cockly_walking_candidates_v2.json reuse existing dataset. First candidate rejected way517891075 tagged PROW absent on ground; second uses3538m mapped approach and1299m upper continuation, plus155m entry/114m summit-path displacements. Need actual map/river/terrain and lower-summit transition review before exporting circuit28. **09/15 stored walking also overlaps that legal alignment**; visible warnings added, files retained. Do not equate smoothness=impassable with foot impassability (false positive on13).
+
+Next: finish evidence batch publication/HTTP/public UI verification and current field pack. Then complete GIS28/current09/15 walking quality revision, remaining25/26/27/29 boundaries, deepen remaining99scaffolds. Stage5offline/PWA and JSONrestore not yet implemented; existing PDF/GPX packs and JSONexport remain usable. Avoid broad new modules. Userlatest e6266ab4 authorizes autonomous tested publication until near allowance. No personal Komoot or paid services, no invented climbing line, no dataset rebuild/download, preserve design and mobile Browse/Map/Route.
+
+Older checkpoint follows; current block takes precedence.
+
+# Current continuation /1January2027
+
 Weather release831d925 published successfully (Pages53209420521); actual public #weather loaded8/8 forecasts. Discovery/daylight batch locally tested and awaiting publication. Read docs/DISCOVERY_AND_DAYLIGHT.md and research/stage2_validation.json. New tests are in tests/; all pass. Existing design/maps/desktop and Browse/Map/Route kept. No personal flags mutated during QA.
 
 Completed Stage1: independent eight-region upper/valley weather;7dates; tomorrow at sunset; UK DST; hourly graphs; model24/48h rainfall/radar; cache/failure/partial handling; route03weatherpoints; terms/attribution. Completed Stage2: six defined presets, archive toggle/default29 active entries, availability cards/tooltips, on-request departure/daylight comparison with duration ranges and phone cards. All30 IDs/23 available GPXs/389records/125dossiers preserved.119 combined source entries, all115prior entries intact. No geometry/GPX/PDF/Komoot URL changes.

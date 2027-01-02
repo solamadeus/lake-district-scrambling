@@ -1,3 +1,7 @@
+## Evidence and source-specific dossiers /1January2027
+
+Adds twelve dossier refinements, seven new factual syntheses, confirmed guide references, optional variant/entry distinctions and eleven circuit evidence notes. Small four-page companion retains original field maps. Source register127 entries;26 independent dossiers/99 scaffolds. GIS rejects an absent-on-ground legal alignment and flags its overlap in09/15. Cockly candidate saved for further crossing/summit map review. No technical geometry or GPX/PDF archive altered. Discovery/daylight37ed918 is published and verified in the actual public phone viewer.
+
 ## Discovery and departure comparison /1January2027
 
 Adds six compact presets and a closed-access archive toggle;29 active-discovery entries by default, all30 retained. Desktop/phone cards and map tooltips show GPX availability/access. Adds per-circuit daylight comparison to local/shared planning selections with adjustable UK departure/reserve, duration/nominal finish ranges and explicit limits. Phone results use stacked cards. Existing maps, data, files and personal flags preserved. Weather release831d925 is live; successful Pages run53209420521 and actual8/8 public forecasts verified.

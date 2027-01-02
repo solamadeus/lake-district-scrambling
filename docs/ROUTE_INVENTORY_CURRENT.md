@@ -4,6 +4,8 @@
 
 Current principal GPXs:23. Church Beck11 is historical/closed access;16 links a public example without copied geometry;25–29 remain map-and-notes plans. Original detailed/compact atlases remain archived; current access updates take precedence.
 
+Evidence update1January2027: guide references and technical variants refined for25–29 and original long-gap plans. Read the [four-page evidence companion](https://solamadeus.github.io/lake-district-scrambling/downloads/Route_Evidence_Update_2027-01-01.pdf). **09/15 warning:** retained GreatMoss walking alignment overlaps an OSM legal path tagged absent on the ground; the stored line is not a verified physical path. All original GPX files are preserved.
+
 | Circuit | Maximum grade | km / ascent m / hours | Availability | Files |
 |---|---|---|---|---|
 | [01 / Coniston scrambling horseshoe](https://solamadeus.github.io/lake-district-scrambling/#circuit=01) | 3 | 12-15 / 1000-1400 / 8-11 | Planning GPX — approximate technical sections | [GPX](https://solamadeus.github.io/lake-district-scrambling/gpx/01_Coniston_scrambling_horseshoe_PLANNING_WITH_GAPS.gpx) · [Field sheet](https://solamadeus.github.io/lake-district-scrambling/downloads/circuits/01_Field_Circuit.pdf) |

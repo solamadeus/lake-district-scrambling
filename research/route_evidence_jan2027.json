@@ -1,0 +1,142 @@
+{
+  "checked_on": "2027-01-01",
+  "geometry_changed": false,
+  "new_gpxs": 0,
+  "source_ids": [
+    "V264",
+    "V265",
+    "V266",
+    "V267",
+    "V268",
+    "V269",
+    "V270",
+    "V271"
+  ],
+  "routes": [
+    {
+      "id": "25",
+      "title": "Warnscale Beck: entry and upper-watercourse scope",
+      "finding": "NY 200 136 remains a published 100 m search cell. Dubs Bottom is an upper watercourse landmark, not a verified technical exit. No source-specific scramble top-out/crossing was found; the mapped quarry paths are walking context. No 2021 guide volume/page is established for this supplementary database entry.",
+      "source_ids": [
+        "V269"
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Buttermere Sourmilk: guide page and commitment",
+      "finding": "North 2021 page 144 is confirmed in the publisher preview. Retain 2S and its explicit slippery-slab/accident warning. Bleaberry Tarn and its stepped path are onward walking context, not a located gill exit. Precise technical top-out is still missing.",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Pisgah: separate the small summit from High Man",
+      "finding": "Independent guiding evidence reaches the neck beside Pisgah by the consequential High Level/Shamrock approach. It does not locate a Grade 1 entry/top-out coordinate. Nearby loose downclimbs and Slab&Notch belong to separate roped objectives; High Man remains excluded. No specific 2021 Pisgah page is established.",
+      "source_ids": [
+        "V219"
+      ]
+    },
+    {
+      "id": "28",
+      "title": "Cockly Pike: optional harder finish and summit identity",
+      "finding": "Independent description distinguishes the broad pathlessG1 ridge from an optionalG2 summit tower. The northern/lower top is distinct from the main Ill Crag summit; the stored Ill Crag marker stays a later landmark, not a confirmedG1 exit. Eskdale approach and onward saddle are described, but crossing/approach transition and top-out remain unlocated. Broad Stand recommendations in a general article are not adopted.",
+      "source_ids": [
+        "V264",
+        "V265",
+        "V266"
+      ]
+    },
+    {
+      "id": "29",
+      "title": "Ill Crag SE Face: page and alternative start",
+      "finding": "South 2021 page 149 confirms 3(2),three stars. A separate description gives NY 226 069 versus catalogue NY 226 068: retain both as source-specific 100 m search cells. Its 400 m gain and Grade 3 refer to its chosen scope; catalogue 320 m remains unchanged. Summit finish is described, but exact lower access/technical exit coordinate is not surveyed.",
+      "source_ids": [
+        "S03",
+        "V265",
+        "V266"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Little Blake Rigg: historical approach, onward gap retained",
+      "finding": "The 2009 club report places Grey Friar before descent to Seathwaite Tarn, then approaches Little Blake Rigg from the dam and returns by the access track. It supports tarn-to-buttress context, not the reverse top-out-to-Grey Friar transition. South 2021 page 184 is an exact index reference; retain the existing unresolved planning gap.",
+      "source_ids": [
+        "S03",
+        "V267"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Dark Slabs: distinguish the walkers rake",
+      "finding": "Independent Greenhow End account separates the Grade 3 slab objective from the grass-rake walk. Broad onward ridge context does not locate the slab top-out. South 2021 page 53 is confirmed; retain the 1251 m mixed technical/onward gap.",
+      "source_ids": [
+        "S03",
+        "V268"
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Esk Gorge: aquatic trip is a different scope",
+      "finding": "A primary Tongue Pot activity account describes an east-bank exit at its own high point without a grid reference. It cannot establish the catalogue gorge top-out or the onward crossing toward Cam Spout. Retain the gorge gap and separate mountain plan. Existing mapped walking geometry overlaps OSM way517891075, tagged in the retained dataset as a public right-of-way alignment absent on the ground. This is not a verified physical path. Review the Great Moss crossing/continuation with the guide and current map; do not assume the stored alignment is visible underfoot. Original GPX and geometry retained pending a separately reviewed revision.",
+      "source_ids": [
+        "V270",
+        "V271"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Dungeon Ghyll: full 3S objective retained",
+      "finding": "The publisher index confirms South 2021 page 103 and 3S. Lower-gill Grade 1 accounts remain a different scope. No defensible full-gill finish coordinate was found; keep the intended technical objective and indicative gap.",
+      "source_ids": [
+        "S03"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Lorton Gully: left branch and ridge boundary",
+      "finding": "The independent instructor describes the left branch reaching the NW ridge path, but gives no georeferenced gully top-out. North 2021 page 123 confirms the objective. Retain the gully and longer onward link, with approach overshoot still unresolved.",
+      "source_ids": [
+        "S02",
+        "V242"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Lingcove Beck: keep two watercourses distinct",
+      "finding": "South 2021 itinerary 24 links Lingcove Beck and Thor’s Buttress (pages 238/239), supporting the intended mountain day. The shared lower start cell with Esk Gorge is a search-area coincidence, not the same stream. No defensible gill top-out/onward crossing boundary was located; retain the long mixed gap. Existing mapped walking geometry overlaps OSM way517891075, tagged in the retained dataset as a public right-of-way alignment absent on the ground. This is not a verified physical path. Review the Great Moss crossing/continuation with the guide and current map; do not assume the stored alignment is visible underfoot. Original GPX and geometry retained pending a separately reviewed revision.",
+      "source_ids": [
+        "S03",
+        "V271"
+      ]
+    }
+  ],
+  "dossier_total": 125,
+  "sources_total": 127,
+  "next_geometry_work": "28 now has stronger independent ridge/saddle evidence. Use existing OSM/DEM to investigate approach crossing and separate lower/northern summit top-out before exporting a single complete planning GPX.29 alternate lower cell is not a surveyed entry.25/26/27 exits remain unlocated.12 historical report is opposite order, not Grey Friar proof.",
+  "short_source_syntheses": 23,
+  "total_source_syntheses": 26,
+  "factual_scaffolds": 99,
+  "walking_quality_issue": {
+    "affected_circuits": [
+      "09",
+      "15"
+    ],
+    "way": 517891075,
+    "finding": "Existing mapped walking geometry overlaps OSM way517891075, tagged in the retained dataset as a public right-of-way alignment absent on the ground. This is not a verified physical path. Review the Great Moss crossing/continuation with the guide and current map; do not assume the stored alignment is visible underfoot. Original GPX and geometry retained pending a separately reviewed revision.",
+    "false_positive_excluded": "1301134718 smoothness=impassable relates to rolling/vehicle surface; foot=yes and rough climbers path do not alone establish foot impassability."
+  },
+  "cockly_candidate": {
+    "initial_approach_m": 2920,
+    "initial_rejected_reason": "Used517891075 tagged absent on ground",
+    "revised_approach_m": 3538,
+    "entry_gap_m": 155,
+    "upper_mapped_continuation_m": 1299,
+    "upper_landmark_to_mapped_path_m": 114,
+    "state": "Working GIS candidate only, not a reviewed/exported circuit. Existing local OSM/DEM reused; no dataset download. Inspect crossings, approach slope and lower/northern summit transition before publication.",
+    "work_files": [
+      "work/cockly_walking_candidates_v2.json",
+      "work/p5_cockly_candidate_v2.py"
+    ]
+  }
+}

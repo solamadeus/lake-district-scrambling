@@ -1,7 +1,7 @@
 [
   {
     "path": "CHANGELOG.md",
-    "bytes": 9792
+    "bytes": 11641
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -13,11 +13,11 @@
   },
   {
     "path": "NEXT_CHAT_PROMPT.md",
-    "bytes": 3921
+    "bytes": 9423
   },
   {
     "path": "PROJECT_STATUS.md",
-    "bytes": 5159
+    "bytes": 10661
   },
   {
     "path": "README.md",
@@ -29,11 +29,11 @@
   },
   {
     "path": "assets/atlas.css",
-    "bytes": 8761
+    "bytes": 11137
   },
   {
     "path": "assets/atlas.js",
-    "bytes": 20988
+    "bytes": 21381
   },
   {
     "path": "assets/climbing-v2.js",
@@ -41,11 +41,11 @@
   },
   {
     "path": "assets/discovery-v2.js",
-    "bytes": 10865
+    "bytes": 14519
   },
   {
     "path": "assets/dossiers-v2.js",
-    "bytes": 3348
+    "bytes": 3440
   },
   {
     "path": "assets/images/marker-icon-2x.png",
@@ -69,11 +69,11 @@
   },
   {
     "path": "assets/mobile.css",
-    "bytes": 7825
+    "bytes": 9579
   },
   {
     "path": "assets/mobile.js",
-    "bytes": 9914
+    "bytes": 9990
   },
   {
     "path": "assets/multidirectional_relief.png",
@@ -81,7 +81,7 @@
   },
   {
     "path": "assets/planning-v2.js",
-    "bytes": 4898
+    "bytes": 9594
   },
   {
     "path": "assets/topo/-35_678.json",
@@ -349,7 +349,7 @@
   },
   {
     "path": "assets/weather-v2.js",
-    "bytes": 7031
+    "bytes": 15332
   },
   {
     "path": "data/access_checks.csv",
@@ -357,7 +357,7 @@
   },
   {
     "path": "data/atlas.js",
-    "bytes": 2751836
+    "bytes": 2768787
   },
   {
     "path": "data/circuit_comparison.csv",
@@ -373,7 +373,7 @@
   },
   {
     "path": "data/circuits.json",
-    "bytes": 2192676
+    "bytes": 2208724
   },
   {
     "path": "data/climbing_venues.json",
@@ -393,7 +393,7 @@
   },
   {
     "path": "data/dossiers/SC003.json",
-    "bytes": 3635
+    "bytes": 3792
   },
   {
     "path": "data/dossiers/SC004.json",
@@ -469,7 +469,7 @@
   },
   {
     "path": "data/dossiers/SC055.json",
-    "bytes": 2706
+    "bytes": 3676
   },
   {
     "path": "data/dossiers/SC057.json",
@@ -477,7 +477,7 @@
   },
   {
     "path": "data/dossiers/SC060.json",
-    "bytes": 3320
+    "bytes": 4333
   },
   {
     "path": "data/dossiers/SC066.json",
@@ -489,7 +489,7 @@
   },
   {
     "path": "data/dossiers/SC069.json",
-    "bytes": 2630
+    "bytes": 3550
   },
   {
     "path": "data/dossiers/SC071.json",
@@ -497,7 +497,7 @@
   },
   {
     "path": "data/dossiers/SC076.json",
-    "bytes": 3190
+    "bytes": 4162
   },
   {
     "path": "data/dossiers/SC078.json",
@@ -533,7 +533,7 @@
   },
   {
     "path": "data/dossiers/SC105.json",
-    "bytes": 3379
+    "bytes": 4482
   },
   {
     "path": "data/dossiers/SC107.json",
@@ -577,7 +577,7 @@
   },
   {
     "path": "data/dossiers/SC141.json",
-    "bytes": 3366
+    "bytes": 5106
   },
   {
     "path": "data/dossiers/SC142.json",
@@ -585,7 +585,7 @@
   },
   {
     "path": "data/dossiers/SC143.json",
-    "bytes": 3439
+    "bytes": 4332
   },
   {
     "path": "data/dossiers/SC144.json",
@@ -609,7 +609,7 @@
   },
   {
     "path": "data/dossiers/SC156.json",
-    "bytes": 3454
+    "bytes": 4440
   },
   {
     "path": "data/dossiers/SC157.json",
@@ -685,7 +685,7 @@
   },
   {
     "path": "data/dossiers/SC188.json",
-    "bytes": 3471
+    "bytes": 4296
   },
   {
     "path": "data/dossiers/SC190.json",
@@ -697,7 +697,7 @@
   },
   {
     "path": "data/dossiers/SC205.json",
-    "bytes": 3389
+    "bytes": 4955
   },
   {
     "path": "data/dossiers/SC207.json",
@@ -821,7 +821,7 @@
   },
   {
     "path": "data/dossiers/SC329.json",
-    "bytes": 3364
+    "bytes": 4291
   },
   {
     "path": "data/dossiers/SC338.json",
@@ -893,7 +893,7 @@
   },
   {
     "path": "data/priority_dossiers.json",
-    "bytes": 392247
+    "bytes": 404319
   },
   {
     "path": "data/regional_atlases.json",
@@ -905,7 +905,7 @@
   },
   {
     "path": "data/route_inventory_v2.csv",
-    "bytes": 17187
+    "bytes": 23015
   },
   {
     "path": "data/scramble_inventory.csv",
@@ -913,15 +913,15 @@
   },
   {
     "path": "data/scrambles.json",
-    "bytes": 559122
+    "bytes": 560024
   },
   {
     "path": "data/source_register.csv",
-    "bytes": 40819
+    "bytes": 46099
   },
   {
     "path": "data/source_register.json",
-    "bytes": 22181
+    "bytes": 23969
   },
   {
     "path": "data/technical_variants.csv",
@@ -965,7 +965,7 @@
   },
   {
     "path": "docs/ROUTE_INVENTORY_CURRENT.md",
-    "bytes": 13033
+    "bytes": 13493
   },
   {
     "path": "docs/V1_NEXT_CHAT_PROMPT.md",
@@ -981,7 +981,7 @@
   },
   {
     "path": "docs/WEATHER_AND_PERSONAL_PLANNING.md",
-    "bytes": 1075
+    "bytes": 3438
   },
   {
     "path": "downloads/All_30_Review_Field_Sheets.zip",
@@ -1397,7 +1397,7 @@
   },
   {
     "path": "index.html",
-    "bytes": 6980
+    "bytes": 7170
   },
   {
     "path": "research/17_geometry_review.png",
@@ -1601,7 +1601,7 @@
   },
   {
     "path": "research/source_register_v2.csv",
-    "bytes": 20836
+    "bytes": 25194
   },
   {
     "path": "research/stage_c_summary.json",
@@ -1726,5 +1726,9 @@
   {
     "path": "research/wetherlam_revision.json",
     "bytes": 2054
+  },
+  {
+    "path": "downloads/Route_Evidence_Update_2027-01-01.pdf",
+    "bytes": 79045
   }
 ]
