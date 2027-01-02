@@ -1,0 +1,7 @@
+const A=require('node:assert/strict'),P=require('../assets/planning-core.js'),known=new Set(['circuit:21','scramble:SC003']);
+const parsed=P.backup(JSON.stringify({schema_version:2,plans:{'circuit:21':{todo:true,completed:false,compare:true},'scramble:SC003':{favourite:true},'circuit:999':{todo:true},'__proto__':{todo:true}}}),known);
+A.equal(parsed.objectives,2);A.equal(parsed.flags,3);A.equal(parsed.skipped,1);
+const before={'circuit:21':{completed:true,favourite:true},'scramble:SC003':{todo:true}},snapshot=JSON.stringify(before),merged=P.merge(before,parsed.plans);A.equal(JSON.stringify(before),snapshot);A(merged['circuit:21'].completed);A(merged['circuit:21'].todo);A(merged['scramble:SC003'].todo);A(merged['scramble:SC003'].favourite);A.equal(Object.getPrototypeOf(merged),null);
+for(const bad of ['{','[]','{}',JSON.stringify({schema_version:1,plans:{}}),JSON.stringify({schema_version:2,plans:[]}),JSON.stringify({schema_version:2,plans:{'circuit:21':{todo:'yes'}}}),JSON.stringify({schema_version:2,plans:{'scramble:SC003':{compare:true}}}),' '.repeat(1000001)])A.throws(()=>P.backup(bad,known));
+const proto=P.backup('{"schema_version":2,"plans":{"__proto__":{"todo":true},"constructor":{"todo":true}}}',known);A.equal(proto.objectives,0);A.equal(proto.skipped,2);A.equal({}.todo,undefined);
+console.log('PASS schema/size/flag validation, known IDs, skipped IDs, prototype keys, non-mutating merge and preservation of existing true flags');

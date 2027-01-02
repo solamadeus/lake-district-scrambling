@@ -14,4 +14,10 @@ Current primary API docs/terms checked1January2027: free non-commercial access u
 
 Tests: node tests/weather_core.cjs; node tests/weather_transport.cjs. Real provider payload and actual8/8 regional +2/2 route03 requests also verified in browser. Local-only deliberate failure fixture showed7/8 usable forecasts and individual retry; refresh-failure warning verified. Checked320px phone,844px landscape and1280px desktop. Hourly table scroll is contained within its card, including collapsed details. No captured current forecast or test failure fixture is published.
 
-Favourites/todo/completed/compare use lakeDistrictAtlas.planning.v2 in this browser, no backend. Shared links contain objective IDs only, not personal flags. JSON export preserves flags; daylight comparison is implemented (docs/DISCOVERY_AND_DAYLIGHT.md); import/merge remains Stage5 work. Shared selections do not mutate local flags.
+Favourites/todo/completed/compare use lakeDistrictAtlas.planning.v2 in this browser, no backend. Shared links contain objective IDs only, not personal flags. JSON export preserves flags; daylight comparison is implemented (docs/DISCOVERY_AND_DAYLIGHT.md); local JSON restore/merge is implemented. Shared selections do not mutate local flags.
+
+## Local backup restore /2January2027
+
+My planning list accepts the existing schema2 JSON export. The file is read locally, size/schema/IDs/boolean flags checked, and recognised/skipped counts shown before Merge backup. Unknown IDs are skipped; invalid flags reject the file. Merge retains existing true flags; false backup values do not clear them. This is merge/restore, not a destructive replacement or account sync. Export before clearing browser storage. Under1MB/1000entries; known atlas IDs only. Prototype keys cannot become planning IDs. Storage failures retain the page state and prompt an export.
+
+Tests/planning_backup.cjs checks malformed/schema/size/flag errors, unknown IDs, prototype keys, non-mutating merge and preservation. Browser checked valid preview, unknown-ID count, applying a zero-selected-flag synthetic backup, invalid flag rejection and readable phone controls; no selected personal flags changed. PWA/offline website caching and summit linking remain unimplemented; existing offline PDF/GPX pack is the supported offline option.

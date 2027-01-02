@@ -1,3 +1,7 @@
+## Local planning restore /2January2027
+
+Adds local schema2 JSON preview/merge to the existing export, with known-ID/boolean/size validation and preservation of existing selected flags. Browser and pure-function error/merge checks pass; no personal selections changed in QA. No backend/account or offline-PWA claim.
+
 ## Evidence and source-specific dossiers /1January2027
 
 Adds twelve dossier refinements, seven new factual syntheses, confirmed guide references, optional variant/entry distinctions and eleven circuit evidence notes. Small four-page companion retains original field maps. Source register127 entries;26 independent dossiers/99 scaffolds. GIS rejects an absent-on-ground legal alignment and flags its overlap in09/15. Cockly candidate saved for further crossing/summit map review. No technical geometry or GPX/PDF archive altered. Discovery/daylight37ed918 is published and verified in the actual public phone viewer.

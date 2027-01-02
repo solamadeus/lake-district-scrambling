@@ -1,0 +1,21 @@
+{
+  "state": "Local QA passed; publication pending",
+  "date": "2027-01-02",
+  "tests": [
+    "tests/planning_backup.cjs",
+    "tests/discovery_planning.cjs",
+    "tests/weather_core.cjs",
+    "tests/weather_transport.cjs",
+    "tests/preservation.py"
+  ],
+  "browser": [
+    "known-ID preview",
+    "unknown-ID skipped count",
+    "zero-selected-flag synthetic merge leaves no selected flags",
+    "invalid flag rejected",
+    "phone controls/no console errors"
+  ],
+  "privacy": "File read by browser locally; no upload endpoint or backend. Existing true flags retained.",
+  "personal_selected_flags_changed": false,
+  "pwa": "Not implemented; use existing PDF/GPX field pack."
+}
