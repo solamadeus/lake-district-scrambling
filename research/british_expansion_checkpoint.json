@@ -1,0 +1,16 @@
+{
+  "checkpoint": "atlas-before-british-expansion-2027-01-02",
+  "commit": "f4eba6e8e4093f9488d8818869a026b3ca952402",
+  "created_at_utc": "2027-01-02T09:41:01.609701+00:00",
+  "scrambles": 389,
+  "principal_circuits": 30,
+  "available_principal_gpx": 23,
+  "priority_dossiers": 125,
+  "source_register_rows": 127,
+  "data_sha256": {
+    "data/circuits.json": "930aa443287685f669d1d39d22591e7f13f2352583c2d24f5be2a60f8a85ff58",
+    "data/scrambles.json": "1f8e31c6da5b67c8ea03eef0c49d05c7d4d96c5d305ff114b6825052ac6671f0",
+    "data/priority_dossiers.json": "867eb07dc1e85eb6a9ce3fc2c8783634e8546fbc25e18ecc0d67cd3d344dc5a9"
+  },
+  "authority": "User brief3c2a1b0d-394f-4088-a760-562d12936c8b authorises one shared British atlas, tested incremental publication; no personal Komoot/paid services/unrelated repos."
+}
