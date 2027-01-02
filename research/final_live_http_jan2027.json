@@ -1,0 +1,246 @@
+{
+  "checked_at_utc": "2027-01-02T09:11:20.921977+00:00",
+  "tested_release": "4c39fa0783e6b19cbe2040d5cccdd53eb7d5760d",
+  "website": "https://solamadeus.github.io/lake-district-scrambling/",
+  "results": [
+    {
+      "path": "assets/leaflet.css?v=a783710282",
+      "method": "GET",
+      "status": 200,
+      "bytes": 14806,
+      "matches_local": true,
+      "sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6"
+    },
+    {
+      "path": "assets/atlas.css?v=0541aaf83a",
+      "method": "GET",
+      "status": 200,
+      "bytes": 11137,
+      "matches_local": true,
+      "sha256": "0541aaf83a145a169d12dc115df301a8fed71042145dc318231f8e2fa0bdca74"
+    },
+    {
+      "path": "assets/mobile.css?v=df0354edef",
+      "method": "GET",
+      "status": 200,
+      "bytes": 9579,
+      "matches_local": true,
+      "sha256": "df0354edef347d474c070243ab72549b168bc5d6b8110ea84d23369ae0f497d6"
+    },
+    {
+      "path": "assets/leaflet.js?v=db49d009c8",
+      "method": "GET",
+      "status": 200,
+      "bytes": 147552,
+      "matches_local": true,
+      "sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a"
+    },
+    {
+      "path": "data/atlas.js?v=d5d995b80d",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2768756,
+      "matches_local": true,
+      "sha256": "d5d995b80d92ded6076d1ba7091d1f17a12a97f2c83b45b3a8d54e2ffb7f5d2a"
+    },
+    {
+      "path": "assets/atlas.js?v=206a98b1ef",
+      "method": "GET",
+      "status": 200,
+      "bytes": 21381,
+      "matches_local": true,
+      "sha256": "206a98b1ef2e14c2ef6a7fd0acadc8ba6eee8e5cdb209bf4908b50759d37f20a"
+    },
+    {
+      "path": "assets/dossiers-v2.js?v=c1a986bc23",
+      "method": "GET",
+      "status": 200,
+      "bytes": 3440,
+      "matches_local": true,
+      "sha256": "c1a986bc238ed8252b3d27aa4e3904844f9e9fd30affef6528b1cf358c080aae"
+    },
+    {
+      "path": "assets/topography-v2.js?v=58c90072b5",
+      "method": "GET",
+      "status": 200,
+      "bytes": 4232,
+      "matches_local": true,
+      "sha256": "58c90072b5bd9c68ca8894e0e911080702779b609d0974b51512c0a6eacd9705"
+    },
+    {
+      "path": "assets/discovery-core.js?v=e555f52d2e",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1592,
+      "matches_local": true,
+      "sha256": "e555f52d2eb5a70378e54123d139a9e6270f6862c89adf4820e57c3704c830e7"
+    },
+    {
+      "path": "assets/discovery-v2.js?v=bbf45b317f",
+      "method": "GET",
+      "status": 200,
+      "bytes": 14519,
+      "matches_local": true,
+      "sha256": "bbf45b317fc9345ef8e69e363e433049f735c8ed6eacd8d074cca8549cf04616"
+    },
+    {
+      "path": "assets/climbing-v2.js?v=3166067f4c",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2800,
+      "matches_local": true,
+      "sha256": "3166067f4cfe293380e29994086db23f143f88c337e5e39501a3887b0a935245"
+    },
+    {
+      "path": "assets/weather-core.js?v=d460aaf809",
+      "method": "GET",
+      "status": 200,
+      "bytes": 4359,
+      "matches_local": true,
+      "sha256": "d460aaf80960455191f972b1faa17899b5960c4d39654972aedafe258d94825c"
+    },
+    {
+      "path": "assets/weather-v2.js?v=cf90492fe3",
+      "method": "GET",
+      "status": 200,
+      "bytes": 15332,
+      "matches_local": true,
+      "sha256": "cf90492fe3b391bf297b8bb7a2dc0bd9607e2027d713fe964787ab4f5a29b23b"
+    },
+    {
+      "path": "assets/planning-core.js?v=9a34b81542",
+      "method": "GET",
+      "status": 200,
+      "bytes": 3133,
+      "matches_local": true,
+      "sha256": "9a34b8154217a67d58fedbba9e951853121362ce35b9f647786ab0d24090fe36"
+    },
+    {
+      "path": "assets/planning-v2.js?v=abbd93b236",
+      "method": "GET",
+      "status": 200,
+      "bytes": 11377,
+      "matches_local": true,
+      "sha256": "abbd93b236c46fea600311ef4be421b3d9cf4b875879c1d81a0f7b9c070061ca"
+    },
+    {
+      "path": "assets/mobile.js?v=a232b65f8d",
+      "method": "GET",
+      "status": 200,
+      "bytes": 9990,
+      "matches_local": true,
+      "sha256": "a232b65f8d26065c85110f298ec2d354e9299974c06b315497661750301449c9"
+    },
+    {
+      "path": "data/weather_regions.json",
+      "method": "GET",
+      "status": 200,
+      "bytes": 5150,
+      "matches_local": true,
+      "sha256": "bb6377b7d3a4abf1e68e8258690c77d4577d59c8efe756bf9f988c4000c33266"
+    },
+    {
+      "path": "data/circuits.json",
+      "method": "GET",
+      "status": 200,
+      "bytes": 2208693,
+      "matches_local": true,
+      "sha256": "930aa443287685f669d1d39d22591e7f13f2352583c2d24f5be2a60f8a85ff58"
+    },
+    {
+      "path": "data/source_register.csv",
+      "method": "GET",
+      "status": 200,
+      "bytes": 46099,
+      "matches_local": true,
+      "sha256": "47a6d780ebfe0d8b14c17ba8def981208c28f9919b7857b32dcf3b739f15fca6"
+    },
+    {
+      "path": "data/dossiers/SC205.json",
+      "method": "GET",
+      "status": 200,
+      "bytes": 4955,
+      "matches_local": true,
+      "sha256": "d7ab5912a6f9e2c01ad16bb5c8e6c6c7e430c50fb37043ca411eb127399ab19b"
+    },
+    {
+      "path": "data/dossiers/SC105.json",
+      "method": "GET",
+      "status": 200,
+      "bytes": 4482,
+      "matches_local": true,
+      "sha256": "b2e284191b901b4c1ae7d010c9e3ea2b282abbfa75fe23fd8272503010d06d7e"
+    },
+    {
+      "path": "downloads/Route_Evidence_Update_2027-01-01.pdf",
+      "method": "GET",
+      "status": 200,
+      "bytes": 79045,
+      "matches_local": true,
+      "sha256": "9bea4934b397a9e5eaeac9cce612ad16c6d17aedd00101d9e2dbb2ca177799bd"
+    },
+    {
+      "path": "data/route_inventory_v2.csv",
+      "method": "GET",
+      "status": 200,
+      "bytes": 23015,
+      "matches_local": true,
+      "sha256": "975f7d647bb76bbde149c232f9e8e28055105a3d44b43ef8455d6807a6084889"
+    },
+    {
+      "path": "gpx/03_Crinkle_Gill_Crinkle_Crags_and_Bowfell_PLANNING_WITH_GAPS.gpx",
+      "method": "GET",
+      "status": 200,
+      "bytes": 115042,
+      "matches_local": true,
+      "sha256": "e015337864d9511d97a3b14f92e5c51ffd92bed262dd6b07523f5ab9a5efe689"
+    },
+    {
+      "path": "gpx/23_Scramble_Steel_Edge_Wetherlam_Edge_Grade_1_Planning.gpx",
+      "method": "GET",
+      "status": 200,
+      "bytes": 48312,
+      "matches_local": true,
+      "sha256": "a63c17f38d8070e2c5fb091636a07699bba555a8b7b8f946f1b39f2e6c77a1c0"
+    },
+    {
+      "path": "gpx/24_Scramble_Fleetwith_Edge_Grade_1_Planning.gpx",
+      "method": "GET",
+      "status": 200,
+      "bytes": 45500,
+      "matches_local": true,
+      "sha256": "1a87b3428ed1503b3c32f7f85a696340a754288664959664bc4a30698265cdbc"
+    },
+    {
+      "path": "gpx/Available_Planning_Circuit_GPXs.zip",
+      "method": "GET",
+      "status": 200,
+      "bytes": 294011,
+      "matches_local": true,
+      "sha256": "6940bb64d16bd2ff71951c98555f6b927e65731408f3feabdaf86f7451fb57b5"
+    },
+    {
+      "path": "downloads/Lake_District_Scrambling_Reference_Atlas.pdf",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "85155921",
+      "local_bytes": 85155921
+    },
+    {
+      "path": "downloads/Lake_District_Scrambling_Field_Atlas.pdf",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "17499475",
+      "local_bytes": 17499475
+    },
+    {
+      "path": "downloads/All_30_Review_Field_Sheets.zip",
+      "method": "HEAD",
+      "status": 200,
+      "content_length": "25636699",
+      "local_bytes": 25636699
+    }
+  ],
+  "all_get_bytes_match": true,
+  "requests": 30
+}

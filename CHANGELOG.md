@@ -1,3 +1,7 @@
+## Final phone cleanup and checkpoint /2January2027
+
+Route-only section jumps no longer appear on shared planning lists after in-page navigation. Browser regression checked. Saved current route inventory, compact field pack, publication/validation reports and targeted GIS continuation notes. No original route files or personal selections changed.
+
 ## Guide-reference preservation correction /2January2027
 
 Restores Esk Gorge’s established South2021 page226 after evidence annotation incorrectly labelled it supplementary. Adds a regression check preserving every existing numeric guide page. No geometry or original file change.

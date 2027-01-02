@@ -1,7 +1,7 @@
 [
   {
     "path": "CHANGELOG.md",
-    "bytes": 12242
+    "bytes": 12592
   },
   {
     "path": "DEPLOYMENT_INSTRUCTIONS.md",
@@ -13,11 +13,11 @@
   },
   {
     "path": "NEXT_CHAT_PROMPT.md",
-    "bytes": 9423
+    "bytes": 6392
   },
   {
     "path": "PROJECT_STATUS.md",
-    "bytes": 10661
+    "bytes": 6392
   },
   {
     "path": "README.md",
@@ -73,7 +73,7 @@
   },
   {
     "path": "assets/mobile.js",
-    "bytes": 9990
+    "bytes": 10008
   },
   {
     "path": "assets/multidirectional_relief.png",
@@ -957,7 +957,7 @@
   },
   {
     "path": "docs/QA.md",
-    "bytes": 2821
+    "bytes": 3512
   },
   {
     "path": "docs/REVIEW_GUIDE.md",

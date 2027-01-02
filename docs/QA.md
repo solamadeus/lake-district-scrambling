@@ -13,3 +13,7 @@ Live Open-Meteo comparison retrieved Helvellyn/Glenridding successfully on2026-1
 The public Komoot example was inspected signed out by publisher/waypoint list. Exact climbing geometry is not fully visually verified. No personal Komoot account mutation, no new uploads/deletions/comments, no third-party GPX/photo/topo fetches in v2. Original licensing/access caveats remain. Current restrictions still require a trip-specific source check.
 
 Not a release clearance:seven proposals are map/notes-only, Blencathra17 retains a long uncertain access segment,107 of125 dossiers need deeper independent narrative research, the crag layer is a seed and geology is linked externally. The local development build is ready for review, not asserted to complete every research ambition or to be ready for merge.
+
+##2January2027 continuation validation
+
+Weather/core transport/DST/missing data; discovery presets/archive; departure/daylight; JSON backup validation/merge; protected catalogue/geometry/GPX/PDF/source preservation all pass.30public asset/download requests match tested4c39fa0 (27GET,3HEAD). Actual Pages browser confirms evidence/path warning, correctedEskGorgeSouth226 and backup control. Final small phone cleanup prevents route-jump buttons appearing on a shared selection after SPA navigation; local route-to-shared browser regression passed. No selected personal flags/Komoot mutations. See final HTTP/publication reports and current checkpoint for remaining GIS/offline limitations.

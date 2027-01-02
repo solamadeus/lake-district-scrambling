@@ -1,0 +1,25 @@
+{
+  "state": "4c39fa0 live browser verified; final phone cleanup release verification follows",
+  "checked_on": "2027-01-02",
+  "verified_release": "4c39fa0783e6b19cbe2040d5cccdd53eb7d5760d",
+  "http_report": "research/final_live_http_jan2027.json",
+  "http_requests": 30,
+  "actual_public_browser": [
+    "09warning and currentPDF link",
+    "EskGorgeSouth226",
+    "planningRestorecontrol",
+    "regionalweather8/8",
+    "phone daylight09:00 update",
+    "29active/30retained"
+  ],
+  "local_cleanup": "Route\u2192shared selection has0route-only section-jump controls.",
+  "remaining": [
+    "GIS28and09/15false walking alignment",
+    "map-only25\u201329",
+    "99dossier scaffolds",
+    "offline/PWAwebsite",
+    "optional summit linking"
+  ],
+  "personal_komoot_changes": 0,
+  "purchases": 0
+}
